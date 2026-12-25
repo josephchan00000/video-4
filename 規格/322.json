@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serving into the net? Stop hitting down."
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1340,
     1447
-   ]
+   ],
+   "en": "The bride's about to throw the bouquet."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1344,
     1444
-   ]
+   ],
+   "en": "He's all the way in the back row."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1353,
     1434
-   ]
+   ],
+   "en": "Throw it down, and the front row gets it."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     305,
     1435
-   ]
+   ],
+   "en": "Throw it flat, and it lands at 8 meters."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     305,
     1436
-   ]
+   ],
+   "en": "But the net is 12 meters away."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1349,
     1439
-   ]
+   ],
+   "en": "Swing down, and it goes down."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1353,
     1434
-   ]
+   ],
+   "en": "Reach up, and it flies."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1353,
     1434
-   ]
+   ],
+   "en": "Same effort. Different direction."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1349,
     1439
-   ]
+   ],
+   "en": "Only the upward one clears the net."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1349,
     1439
-   ]
+   ],
+   "en": "Your serve is the same motion."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1357,
     1431
-   ]
+   ],
+   "en": "Swing up at the ball, not down."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1362,
     1425
-   ]
+   ],
+   "en": "Try this: throw ten balls from the baseline."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1349,
     1439
-   ]
+   ],
+   "en": "Throw up, and get every one over."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1353,
     1434
-   ]
+   ],
+   "en": "Whoever catches it serves next."
   }
  ],
  "labels": [],
@@ -312,7 +327,7 @@
    58.96
   ]
  ],
- "ig": "新娘要丟捧花了💐\n他排在，最後一排。\n\n往下丟，第一排就沒了。\n平平丟，8 公尺就落地。\n可是網子，在 12 公尺。\n\n要丟到最後一排，手就要往上伸。發球也是一樣：拍子往上揮，不是往下打。\n\n今天就練，不用拿拍子：站在底線，用丟的，把十顆球丟過網，丟進對面的發球區。\n\n接到捧花的人，下一個發球。\n\n你發球比較常掛網，還是比較常出界？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "新娘要丟捧花了💐\n他排在，最後一排。\n\n往下丟，第一排就沒了。\n平平丟，8 公尺就落地。\n可是網子，在 12 公尺。\n\n要丟到最後一排，手就要往上伸。發球也是一樣：拍子往上揮，不是往下打。\n\n今天就練，不用拿拍子：站在底線，用丟的，把十顆球丟過網，丟進對面的發球區。\n\n接到捧花的人，下一個發球。\n\n你發球比較常掛網，還是比較常出界？\n\nTo reach the back row, the bride has to throw up, not down 💐 Your serve works the same way: swing up at the ball. Whoever catches the bouquet serves next.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球其實很像丟捧花：要丟到最後一排，就要往上丟。\n\n平平丟，8 公尺就落地，可是網子在 12 公尺。\n今天不用拿拍子，站底線往上丟十顆球過網就好。\n\n你發球都掛網還是都出界？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -331,5 +346,10 @@
    "練習：站在底線，把球丟過網、丟進發球區",
    "tennis.com〈Drills for a topspin serve〉的 Long Ball 練習：球要高高過網"
   ]
- ]
+ ],
+ "zh": "87d2d00de067fb938c70d54246781089bf13067a",
+ "en": {
+  "title": "Serving into the net? Stop hitting down.",
+  "ig": "To reach the back row, the bride has to throw up, not down 💐 Your serve works the same way: swing up at the ball. Whoever catches the bouquet serves next."
+ }
 }
