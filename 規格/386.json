@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One second late kills the bonus. Press!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "跳到九點以前，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold before it hits nine."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不要等到最後一刻。",
-   "y": null
+   "y": null,
+   "en": "Don't wait until the last second."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他碰到球，腳就離地。",
-   "y": null
+   "y": null,
+   "en": "They hit, your feet leave the ground."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 4,
    "text": "今天放假。",
-   "y": null
+   "y": null,
+   "en": "It's Sunday."
   }
  ],
  "labels": [
@@ -380,7 +385,7 @@
    54.04
   ]
  ],
- "ig": "八點五十九分五十九秒，打卡！⏰\n\n看準跳到九點以前的那一格，按住螢幕。\nIG 按住會停，Threads 點一下會停。\n越接近九點分數越高，\n但是一跳到 09:00:00，就是 0 分，全勤飛走。\n\n一共五關：用走的、用跑的、等電梯、\n卡刷不過，最後一關連鐘都沒電，自己在心裡數。\n\n打網球剛好相反，不要等到最後一刻。\n對手的拍子碰到球，你的腳就要離開地面，\n輕輕跳一下，落地剛好往球的方向跑。\n等看清楚了再跳，就晚了。\n\n你最高幾分？有沒有當過壓線王？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "八點五十九分五十九秒，打卡！⏰\n\n看準跳到九點以前的那一格，按住螢幕。\nIG 按住會停，Threads 點一下會停。\n越接近九點分數越高，\n但是一跳到 09:00:00，就是 0 分，全勤飛走。\n\n一共五關：用走的、用跑的、等電梯、\n卡刷不過，最後一關連鐘都沒電，自己在心裡數。\n\n打網球剛好相反，不要等到最後一刻。\n對手的拍子碰到球，你的腳就要離開地面，\n輕輕跳一下，落地剛好往球的方向跑。\n等看清楚了再跳，就晚了。\n\n你最高幾分？有沒有當過壓線王？\n\n8:59:59. Clock in! ⏰ Hold the screen as close to nine as you dare. The closer, the more points, but at 09:00:00 it's zero.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "打卡！遲到一秒，全勤就沒了。\n\n看準跳到九點以前的那一格，按住螢幕。\n越接近分數越高，跳過去就是 0 分。\n\n五關，最後一關鐘沒電，要自己數。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -391,5 +396,10 @@
    "跳到九點以前那一格 100 分",
    "鐘的數字是真的時間（一格 1/24 秒），剛剛好那一格是 08:59:59.96，下一格就是 09:00:00；早一格少 8 分，過了就是 0"
   ]
- ]
+ ],
+ "zh": "5f876e415adeb6d1655aba33da5476a9923240f5",
+ "en": {
+  "title": "One second late kills the bonus. Press!",
+  "ig": "8:59:59. Clock in! ⏰ Hold the screen as close to nine as you dare. The closer, the more points, but at 09:00:00 it's zero."
+ }
 }
