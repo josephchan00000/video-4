@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Faster and faster. Can you keep up?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球到圈圈，拍大腿。",
-   "y": null
+   "y": null,
+   "en": "Ball in the ring? Slap your thigh."
   },
   {
    "t": [
@@ -105,7 +107,8 @@
    "need": 2.25,
    "words": 7,
    "text": "紅球是假的，別拍。",
-   "y": null
+   "y": null,
+   "en": "Red balls are fake. Don't slap."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第六關，機器瘋了。",
-   "y": null
+   "y": null,
+   "en": "Level six: the machine lost it."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球場上，也是兩拍。",
-   "y": null
+   "y": null,
+   "en": "On court, it's just two beats."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "落地是彈，碰到是打。",
-   "y": null
+   "y": null,
+   "en": "It lands: \"bounce.\" You hit: \"hit.\""
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球有拍子，你也要有。",
-   "y": null
+   "y": null,
+   "en": "The ball has a rhythm. So should you."
   }
  ],
  "labels": [
@@ -224,7 +231,7 @@
    40.46
   ]
  ],
- "ig": "跟著打，你撐得到第五關嗎？球掉進圈圈，就拍一下大腿。\n\n第一關每分鐘 80 拍，最後一關 171 拍，中間有休息，還有假的紅球。全部拍對，一共 40 下。\n\n打球也有這種拍子，而且只有兩拍：球落地，心裡喊「彈」；拍子碰到球，喊「打」。\n跟著喊，眼睛會一直黏在球上，也比較不會急著揮。\n\n下次熱身先喊十顆看看。\n\n你是第幾關開始亂掉的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "跟著打，你撐得到第五關嗎？球掉進圈圈，就拍一下大腿。\n\n第一關每分鐘 80 拍，最後一關 171 拍，中間有休息，還有假的紅球。全部拍對，一共 40 下。\n\n打球也有這種拍子，而且只有兩拍：球落地，心裡喊「彈」；拍子碰到球，喊「打」。\n跟著喊，眼睛會一直黏在球上，也比較不會急著揮。\n\n下次熱身先喊十顆看看。\n\n你是第幾關開始亂掉的？\n\nFrom 80 beats a minute to 171, with fake red balls in between 🪩 On court there are only two beats: say \"bounce\" when it lands and \"hit\" when you hit. It keeps your eyes on the ball.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：跟著打，撐到第五關。\n\n球掉進圈圈就拍大腿，紅球是假的別拍。\n\n我到第四關手就打結了。\n\n打球其實也是兩拍：落地喊「彈」，碰到喊「打」。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -243,5 +250,10 @@
    "一共要拍 40 下（7＋6＋8＋8＋11）",
    "程式數的，見 ep/363.py 的 assert"
   ]
- ]
+ ],
+ "zh": "e317e5243f3d28256563c90f7bab47f87b785dd4",
+ "en": {
+  "title": "Faster and faster. Can you keep up?",
+  "ig": "From 80 beats a minute to 171, with fake red balls in between 🪩 On court there are only two beats: say \"bounce\" when it lands and \"hit\" when you hit. It keeps your eyes on the ball."
+ }
 }

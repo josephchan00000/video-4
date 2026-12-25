@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which line is crooked?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "有一條線，是歪的。",
-   "y": null
+   "y": null,
+   "en": "One of these lines is crooked."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "畫線的師傅，在看手機。",
-   "y": null
+   "y": null,
+   "en": "The line painter was on his phone."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後那條，換個位置看。",
-   "y": null
+   "y": null,
+   "en": "Now see that last one from another spot."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 5,
    "text": "歪得很清楚。",
-   "y": null
+   "y": null,
+   "en": "Clearly crooked."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "線審，就坐在這裡。",
-   "y": null
+   "y": null,
+   "en": "That's where the line judge sits."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看線，要站在線的尾巴。",
-   "y": null
+   "y": null,
+   "en": "To judge a line, stand at its end."
   }
  ],
  "labels": [
@@ -276,7 +283,7 @@
    44.0
   ]
  ],
- "ig": "哪一條線畫歪了？先選 A、B、C，再看答案。\n\n五座球場，每一座都有一條線是歪的：8 度、4 度、2 度、1 度，最後一關只歪半度。\n\n從天上看很難，換個位置就簡單了：蹲到那條線的尾巴，順著線看過去，歪一點點都藏不住。\n\n線審的椅子就是這樣擺的，放在線的延長線上。\n自己打球、自己喊界內界外的時候也一樣：站到線的尾巴那邊看，會準很多。\n\n你是第幾關開始用猜的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "哪一條線畫歪了？先選 A、B、C，再看答案。\n\n五座球場，每一座都有一條線是歪的：8 度、4 度、2 度、1 度，最後一關只歪半度。\n\n從天上看很難，換個位置就簡單了：蹲到那條線的尾巴，順著線看過去，歪一點點都藏不住。\n\n線審的椅子就是這樣擺的，放在線的延長線上。\n自己打球、自己喊界內界外的時候也一樣：站到線的尾巴那邊看，會準很多。\n\n你是第幾關開始用猜的？\n\nEight degrees, four, two, one, then half 📐 From above it's hard to see. Crouch at the end of the line and look along it, and nothing can hide. That's why line judges sit there.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：哪一條線畫歪了？\n\n五關，最後一關只歪半度。\n\n我自己出的題，我第四關就用猜的。\n\n看線有個訣竅：站到線的尾巴，順著看過去。線審就坐在那裡。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -295,5 +302,10 @@
    "半度有多歪",
    "邊線長 23.77 公尺，轉半度，兩端各差約 10 公分"
   ]
- ]
+ ],
+ "zh": "e317e5243f3d28256563c90f7bab47f87b785dd4",
+ "en": {
+  "title": "Which line is crooked?",
+  "ig": "Eight degrees, four, two, one, then half 📐 From above it's hard to see. Crouch at the end of the line and look along it, and nothing can hide. That's why line judges sit there."
+ }
 }
