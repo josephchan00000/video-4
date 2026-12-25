@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Do they pass through, or bounce off?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 1.8,
    "words": 5,
    "text": "看好，選一個。",
-   "y": null
+   "y": null,
+   "en": "Watch, then pick one."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "現在，把球塗上顏色。",
-   "y": null
+   "y": null,
+   "en": "Now let's paint the balls."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "穿過去。五次都是。",
-   "y": null
+   "y": null,
+   "en": "They passed through. All five times."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "同一段畫面，只多一聲。",
-   "y": null
+   "y": null,
+   "en": "Same clip, plus one sound."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "聲音，是他弄的。",
-   "y": null
+   "y": null,
+   "en": "He made the sound."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 3.0,
    "words": 10,
    "text": "對手一叫，球好像比較遠。",
-   "y": null
+   "y": null,
+   "en": "When they grunt, the ball seems deeper."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 3.5,
    "words": 12,
    "text": "他叫得很大聲，球沒有比較快。",
-   "y": null
+   "y": null,
+   "en": "A louder grunt isn't a faster ball."
   }
  ],
  "labels": [
@@ -343,7 +351,7 @@
    50.46
   ]
  ],
- "ig": "兩顆球，是穿過去，還是撞回來？🎩\n\n開聲音看，每一關都先選好，再看答案。\n\n第一關跟第二關，是同一段畫面。\n只多了一聲「啵」，很多人就看成撞回來。\n\n眼睛看到什麼，耳朵會偷偷改。\n\n打網球也一樣：對手叫得越大聲，你越會以為球飛得比較遠。\n下次他一叫，看球就好，別聽他的。\n\n你第二關選哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "兩顆球，是穿過去，還是撞回來？🎩\n\n開聲音看，每一關都先選好，再看答案。\n\n第一關跟第二關，是同一段畫面。\n只多了一聲「啵」，很多人就看成撞回來。\n\n眼睛看到什麼，耳朵會偷偷改。\n\n打網球也一樣：對手叫得越大聲，你越會以為球飛得比較遠。\n下次他一叫，看球就好，別聽他的。\n\n你第二關選哪一個？\n\nTwo balls: do they pass through or bounce off? 🎩 Sound on. Rounds one and two are the same clip with one extra pop, and that's enough to change what most people see. Next time an opponent grunts, watch the ball.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🎩 記得開聲音。\n\n兩顆球，穿過去還是撞回來？\n第一關跟第二關是同一段畫面，只多了一聲「啵」。\n\n對手叫很大聲的時候，你的眼睛也是這樣被騙的。\n\n你第二關選哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +370,10 @@
    "沙漏人在布幕後面拔通樂",
    "劇情"
   ]
- ]
+ ],
+ "zh": "988fea3a2e8e3eaa79eb43cd9d328b5de03bf72c",
+ "en": {
+  "title": "Do they pass through, or bounce off?",
+  "ig": "Two balls: do they pass through or bounce off? 🎩 Sound on. Rounds one and two are the same clip with one extra pop, and that's enough to change what most people see. Next time an opponent grunts, watch the ball."
+ }
 }

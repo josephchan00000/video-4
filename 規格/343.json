@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three balls land. Which bounces highest?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球，也要量身高。",
-   "y": null
+   "y": null,
+   "en": "Balls get their height checked too."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 2.0,
    "words": 6,
    "text": "哪一顆彈最高？",
-   "y": null
+   "y": null,
+   "en": "Which one bounces highest?"
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.0,
    "words": 6,
    "text": "B，只高十公分。",
-   "y": null
+   "y": null,
+   "en": "B, by just 10 cm."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 4,
    "text": "冠軍有獎。",
-   "y": null
+   "y": null,
+   "en": "The winner gets a prize."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……被吃掉了。",
-   "y": null
+   "y": null,
+   "en": "…It got eaten."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "從高高掉下來的球，",
-   "y": null
+   "y": null,
+   "en": "When a ball drops from way up high,"
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先退半步，等它。",
-   "y": null
+   "y": null,
+   "en": "step back half a step and wait."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 2.5,
    "words": 8,
    "text": "掉得越陡，彈得越高。",
-   "y": null
+   "y": null,
+   "en": "The steeper it falls, the higher it bounces."
   }
  ],
  "labels": [],
@@ -227,7 +236,7 @@
    36.46
   ]
  ],
- "ig": "三顆球一起落地，哪一顆彈最高？🦒\n\n你選 A、B 還是 C？先選好，再看長頸鹿。\n\n一共五關，從差一大截，到只差十公分。\n\n很多人看的是哪一顆比較快。\n可是球彈多高，看的是它掉下來有多陡、多急。\n\n下次對面打一顆高高的球過來，\n先退半步，等它彈起來再掉下來，就會落在你最好打的高度。\n\n你是第幾關選錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三顆球一起落地，哪一顆彈最高？🦒\n\n你選 A、B 還是 C？先選好，再看長頸鹿。\n\n一共五關，從差一大截，到只差十公分。\n\n很多人看的是哪一顆比較快。\n可是球彈多高，看的是它掉下來有多陡、多急。\n\n下次對面打一顆高高的球過來，\n先退半步，等它彈起來再掉下來，就會落在你最好打的高度。\n\n你是第幾關選錯的？\n\nThree balls land together. Which one bounces highest? 🦒 Most people pick the fastest one. What matters is how steeply it comes down. Next time you get a high one, take half a step back and let it come to you.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🦒\n\n三顆球一起落地，哪一顆彈最高？\n五關，最後一關只差十公分。\n\n掉得越陡，彈得越高。\n看到高高掉下來的球，先退半步等它。\n\n你選幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -250,5 +259,10 @@
    "長頸鹿把球吃掉",
    "劇情"
   ]
- ]
+ ],
+ "zh": "988fea3a2e8e3eaa79eb43cd9d328b5de03bf72c",
+ "en": {
+  "title": "Three balls land. Which bounces highest?",
+  "ig": "Three balls land together. Which one bounces highest? 🦒 Most people pick the fastest one. What matters is how steeply it comes down. Next time you get a high one, take half a step back and let it come to you."
+ }
 }

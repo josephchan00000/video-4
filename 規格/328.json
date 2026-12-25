@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "網前要站多近_烤火的距離",
- "file": "影片/328_網前要站多近_烤火的距離.mp4",
- "cover": "首圖/328_網前要站多近_烤火的距離.jpg",
- "music": "音軌/328_網前要站多近_烤火的距離_音樂.m4a",
- "sfx": "音軌/328_網前要站多近_烤火的距離_音效.m4a",
- "key": "站多近",
+ "name": "網前站太近_一顆高球就過去了",
+ "file": "影片/328_網前站太近_一顆高球就過去了.mp4",
+ "cover": "首圖/328_網前站太近_一顆高球就過去了.jpg",
+ "music": "音軌/328_網前站太近_一顆高球就過去了_音樂.m4a",
+ "sfx": "音軌/328_網前站太近_一顆高球就過去了_音效.m4a",
+ "key": "站太近",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "太近會燙，太遠會冷／上網要站多近？",
+   "text": "網前站太近／一顆高球就過去了",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Too close to the net? One lob beats you."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "How close to the net? Think campfire."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "Too close: hot."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "One lob and it's over your head."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Too far: cold."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     23,
     1478
-   ]
+   ],
+   "en": "Every ball drops at your feet."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     29,
     1478
-   ]
+   ],
+   "en": "Three meters: just right."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "That's the middle of the service box."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1375,
     1473
-   ]
+   ],
+   "en": "Same ball: chest-high up close,"
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "ankle-high from far back."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     23,
     1469
-   ]
+   ],
+   "en": "Shift half a step toward the ball."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1386,
     1462
-   ]
+   ],
+   "en": "Today: touch the net, three big steps back."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Stop. Hit from here."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "The drumstick is done just right."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Snowman: I'm fine right here."
   }
  ],
  "labels": [
@@ -502,7 +517,7 @@
    48.33
   ]
  ],
- "ig": "上網要站多近？跟烤火一樣。\n\n太近，一顆高球就過頭了。太遠，每一球都掉在腳邊。\n\n離網三公尺，剛剛好，就是發球區的正中間。球往哪邊去，你就跟半步。\n\n今天練：拍子碰到網，退三大步，停，就在這裡打。\n\n你上網的時候，是站太近還是站太遠？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #截擊",
+ "ig": "上網要站多近？跟烤火一樣。\n\n太近，一顆高球就過頭了。太遠，每一球都掉在腳邊。\n\n離網三公尺，剛剛好，就是發球區的正中間。球往哪邊去，你就跟半步。\n\n今天練：拍子碰到網，退三大步，停，就在這裡打。\n\n你上網的時候，是站太近還是站太遠？\n\nHow close should you stand at the net? Like a campfire 🔥 Too close and one lob beats you. Too far and every ball is at your feet. Touch the net, take three big steps back, and stop there.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #截擊",
  "threads": "上網站多近，想像網子是營火：\n\n太近會燙：高球過頭。\n太遠會冷：球都掉在腳邊。\n三公尺，剛剛好。\n\n你是哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -529,5 +544,10 @@
    "同一顆球在三公尺和六公尺的高度",
    "自己算的：過網後往下掉的上旋球，時速 87 公里"
   ]
- ]
+ ],
+ "zh": "91d95f809feec1e104f6c87b158fa8d7e082001c",
+ "en": {
+  "title": "Too close to the net? One lob beats you.",
+  "ig": "How close should you stand at the net? Like a campfire 🔥 Too close and one lob beats you. Too far and every ball is at your feet. Touch the net, take three big steps back, and stop there."
+ }
 }
