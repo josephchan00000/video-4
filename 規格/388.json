@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The 3-second rule: still safe to eat?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "碰到地板，就按！",
-   "y": null
+   "y": null,
+   "en": "Press the moment it lands!"
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，餅乾。",
-   "y": null
+   "y": null,
+   "en": "Round 1: a cookie."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，雞塊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: a nugget."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，布丁。",
-   "y": null
+   "y": null,
+   "en": "Round 3: pudding."
   },
   {
    "t": [
@@ -129,7 +134,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四關，冰淇淋。",
-   "y": null
+   "y": null,
+   "en": "Round 4: ice cream."
   },
   {
    "t": [
@@ -140,7 +146,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一關，手機。",
-   "y": null
+   "y": null,
+   "en": "Last round: your phone."
   },
   {
    "t": [
@@ -151,7 +158,8 @@
    "need": 2.5,
    "words": 8,
    "text": "三秒？一碰到就有了。",
-   "y": null
+   "y": null,
+   "en": "Three seconds? Germs jump on at once."
   },
   {
    "t": [
@@ -162,7 +170,8 @@
    "need": 2.75,
    "words": 9,
    "text": "低球到腳邊才蹲，太晚。",
-   "y": null
+   "y": null,
+   "en": "Bending when it's at your feet? Too late."
   },
   {
    "t": [
@@ -173,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先蹲好，再等它來。",
-   "y": null
+   "y": null,
+   "en": "Get low first, then wait for it."
   },
   {
    "t": [
@@ -184,7 +194,8 @@
    "need": 2.0,
    "words": 6,
    "text": "底下……還有一片？",
-   "y": null
+   "y": null,
+   "en": "Is there another one down there?"
   },
   {
    "t": [
@@ -195,7 +206,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我掉了三天了。",
-   "y": null
+   "y": null,
+   "en": "I fell three days ago."
   }
  ],
  "labels": [
@@ -538,7 +550,7 @@
    52.75
   ]
  ],
- "ig": "東西碰到地板的那一格，按住螢幕。🍪\n\n早按還在空中，晚按就來不及了。\n剛剛好那一格，一百分。\n\n一共五關：\n① 餅乾\n② 雞塊，會先掉在椅子上\n③ 布丁，黏著不肯下來\n④ 冰淇淋，快到地板突然變慢\n⑤ 手機，螢幕朝下\n\n大家都說「三秒內撿起來就可以吃」。\n有人真的做過實驗：不到一秒，細菌就上去了，越濕的東西越多。\n\n打網球的低球也不能等。球到腳邊你才蹲，就太晚了。先蹲好，再等它來。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "東西碰到地板的那一格，按住螢幕。🍪\n\n早按還在空中，晚按就來不及了。\n剛剛好那一格，一百分。\n\n一共五關：\n① 餅乾\n② 雞塊，會先掉在椅子上\n③ 布丁，黏著不肯下來\n④ 冰淇淋，快到地板突然變慢\n⑤ 手機，螢幕朝下\n\n大家都說「三秒內撿起來就可以吃」。\n有人真的做過實驗：不到一秒，細菌就上去了，越濕的東西越多。\n\n打網球的低球也不能等。球到腳邊你才蹲，就太晚了。先蹲好，再等它來。\n\n你按到幾分？\n\nHold the screen the moment it touches the floor 🍪 A cookie, a nugget, pudding, ice cream, and finally a phone, face down. The three-second rule? In a real experiment the germs got on in under a second.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "碰到地板那一格，按住螢幕🍪\n\n「三秒內撿起來就可以吃」是真的嗎？\n\n有人做過實驗，不到一秒細菌就上去了，越濕的越多。\n\n最後一關是手機，螢幕朝下，你敢翻嗎？\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -557,5 +569,10 @@
    "每一格的分數",
    "遊戲算的：剛好那一格 100 分，差一格少 8 分"
   ]
- ]
+ ],
+ "zh": "5f876e415adeb6d1655aba33da5476a9923240f5",
+ "en": {
+  "title": "The 3-second rule: still safe to eat?",
+  "ig": "Hold the screen the moment it touches the floor 🍪 A cookie, a nugget, pudding, ice cream, and finally a phone, face down. The three-second rule? In a real experiment the germs got on in under a second."
+ }
 }
