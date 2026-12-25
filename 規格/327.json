@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "上網第一顆，不用得分",
- "file": "影片/327_上網第一顆，不用得分.mp4",
- "cover": "首圖/327_上網第一顆，不用得分.jpg",
- "music": "音軌/327_上網第一顆，不用得分_音樂.m4a",
- "sfx": "音軌/327_上網第一顆，不用得分_音效.m4a",
- "key": "不能殺",
+ "name": "衝到網前_為什麼一殺就掛網",
+ "file": "影片/327_衝到網前_為什麼一殺就掛網.mp4",
+ "cover": "首圖/327_衝到網前_為什麼一殺就掛網.jpg",
+ "music": "音軌/327_衝到網前_為什麼一殺就掛網_音樂.m4a",
+ "sfx": "音軌/327_衝到網前_為什麼一殺就掛網_音效.m4a",
+ "key": "一殺就掛網",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "上網第一顆／為什麼不能殺？",
+   "text": "衝到網前／為什麼一殺就掛網？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why does your first volley hit the net?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1392,
     1471
-   ]
+   ],
+   "en": "First ball at the net. Going for the kill?"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     345,
     1485
-   ]
+   ],
+   "en": "Smash the first one: into the net."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "In beach volleyball you set, then spike."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1381,
     1482
-   ]
+   ],
+   "en": "First ball: deep and down the middle."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Step in and get set."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Second ball: now put it away."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Try it today, in sets of two:"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1395,
     1465
-   ]
+   ],
+   "en": "one past the service line, then finish."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "\"Here you go. Wait for me.\""
   }
  ],
  "labels": [
@@ -352,7 +362,7 @@
    44.67
   ]
  ],
- "ig": "上網第一顆，你是不是就想殺？\n\n第一顆就殺：掛網。\n\n沙灘排球，都是先舉球，再殺球。\n第一顆，打深、打中間。\n往前踩，站穩。\n第二顆，再殺。\n（第一顆要是又高又軟，當然可以直接打掉。）\n\n今天就練：兩顆一組，第一顆過發球線，第二顆才准殺，十組。\n\n你上網第一顆，最常掛網還是出界？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球截擊 #上網",
+ "ig": "上網第一顆，你是不是就想殺？\n\n第一顆就殺：掛網。\n\n沙灘排球，都是先舉球，再殺球。\n第一顆，打深、打中間。\n往前踩，站穩。\n第二顆，再殺。\n（第一顆要是又高又軟，當然可以直接打掉。）\n\n今天就練：兩顆一組，第一顆過發球線，第二顆才准殺，十組。\n\n你上網第一顆，最常掛網還是出界？\n\nTrying to kill the first volley usually puts it in the net 🏐 In beach volleyball you set first, then spike. First volley deep and down the middle, step in, then finish the second one.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球截擊 #上網",
  "threads": "上網第一顆不用得分。\n\n第一顆打深、打中間，站穩了，第二顆再殺。\n\n沒有人打沙灘排球第一下就殺球的。\n\n你忍得住嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -367,5 +377,10 @@
    "第一顆截擊用來佈局，第二顆比較容易得分；常見的錯是第一顆想打得太完美",
    "MyTennisHQ，How to Serve and Volley Effectively"
   ]
- ]
+ ],
+ "zh": "1ac99799f2a1d4bc5e2c1821b53fc0798f3738fd",
+ "en": {
+  "title": "Why does your first volley hit the net?",
+  "ig": "Trying to kill the first volley usually puts it in the net 🏐 In beach volleyball you set first, then spike. First volley deep and down the middle, step in, then finish the second one."
+ }
 }
