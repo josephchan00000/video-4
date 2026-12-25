@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Down on one knee. Is it a proposal?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他，單膝跪下了。",
-   "y": null
+   "y": null,
+   "en": "He goes down on one knee."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盒子裡，是一顆球。",
-   "y": null
+   "y": null,
+   "en": "In the box: a tennis ball."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 2.75,
    "words": 9,
    "text": "跪著平平打，球就掛網。",
-   "y": null
+   "y": null,
+   "en": "Hit flat from your knee, and it nets."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     432,
     687
-   ]
+   ],
+   "en": "Flat, you get a 2-degree window."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     441,
     678
-   ]
+   ],
+   "en": "Brush up, and it's 4 degrees."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍子往前推，球不會轉。",
-   "y": null
+   "y": null,
+   "en": "Push forward, and the ball won't spin."
   },
   {
    "t": [
@@ -157,7 +164,8 @@
    "need": 2.75,
    "words": 9,
    "text": "從下往上刷，手往外翻。",
-   "y": null
+   "y": null,
+   "en": "Brush up from below. Let the hand turn out."
   },
   {
    "t": [
@@ -168,7 +176,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球先往上飛，再掉進去。",
-   "y": null
+   "y": null,
+   "en": "The ball goes up first, then drops in."
   },
   {
    "t": [
@@ -179,7 +188,8 @@
    "need": 3.25,
    "words": 11,
    "text": "今天就練：跪著發，過網十顆。",
-   "y": null
+   "y": null,
+   "en": "Try this: ten serves over the net, kneeling."
   },
   {
    "t": [
@@ -190,7 +200,8 @@
    "need": 2.5,
    "words": 8,
    "text": "站起來，照樣往上刷。",
-   "y": null
+   "y": null,
+   "en": "Then stand up, and brush up the same way."
   },
   {
    "t": [
@@ -201,7 +212,8 @@
    "need": 2.25,
    "words": 7,
    "text": "……他只是在練發球。",
-   "y": null
+   "y": null,
+   "en": "…He's just practicing his serve."
   }
  ],
  "labels": [
@@ -292,7 +304,7 @@
    53.54
   ]
  ],
- "ig": "他單膝跪下，打開盒子，裡面是一顆球。\n\n跪著發球看起來很怪，但很有效：沒有腿可以用，球要過網，只能往上刷。\n\n同樣的力氣，平平打只有 2 度的空間能進；從下往上刷，變成 4 度，多一倍。\n\n今天就練：單膝跪在底線發，過網十顆。站起來，照樣往上刷，手往外翻。\n\n（她的手還伸著。他只是在練發球。）\n\n你會跪著練，還是怕被誤會？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #求婚",
+ "ig": "他單膝跪下，打開盒子，裡面是一顆球。\n\n跪著發球看起來很怪，但很有效：沒有腿可以用，球要過網，只能往上刷。\n\n同樣的力氣，平平打只有 2 度的空間能進；從下往上刷，變成 4 度，多一倍。\n\n今天就練：單膝跪在底線發，過網十顆。站起來，照樣往上刷，手往外翻。\n\n（她的手還伸著。他只是在練發球。）\n\n你會跪著練，還是怕被誤會？\n\nHe goes down on one knee, opens the box, and it's a tennis ball 💍 Serving from your knees teaches you to brush up: at the same power, the window doubles from 2 degrees to 4. Would you practice this in public?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #求婚",
  "threads": "在底線單膝跪下，不一定是求婚。\n\n跪著發球沒有腿可以用，球要過網只能往上刷。\n平打只有 2 度能進，往上刷有 4 度。\n\n你敢在球場跪著練發球嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -311,5 +323,10 @@
    "站著的打球點大約是身高的 1.5 倍",
    "Howard Brody 在 TennisONE 引用 Bruce Elliott 的研究；跪下來少了小腿的高度，約 2 公尺"
   ]
- ]
+ ],
+ "zh": "69317ed4e0f6fff22bb1bb1472b8274366ecaa67",
+ "en": {
+  "title": "Down on one knee. Is it a proposal?",
+  "ig": "He goes down on one knee, opens the box, and it's a tennis ball 💍 Serving from your knees teaches you to brush up: at the same power, the window doubles from 2 degrees to 4. Would you practice this in public?"
+ }
 }
