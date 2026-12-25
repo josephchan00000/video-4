@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shots on the run go out? Blame one foot."
   },
   {
    "t": [
@@ -92,7 +93,8 @@
    "y": [
     1369,
     1476
-   ]
+   ],
+   "en": "Today I'll teach you to drift."
   },
   {
    "t": [
@@ -106,7 +108,8 @@
    "y": [
     1370,
     1470
-   ]
+   ],
+   "en": "Run straight at the ball and you crash."
   },
   {
    "t": [
@@ -120,7 +123,8 @@
    "y": [
     1379,
     1466
-   ]
+   ],
+   "en": "Hit first, brake later? You fly off the road."
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "y": [
     281,
     1465
-   ]
+   ],
+   "en": "One, turn in: run to the side of the ball."
   },
   {
    "t": [
@@ -148,7 +153,8 @@
    "y": [
     280,
     1470
-   ]
+   ],
+   "en": "Two, grip: plant your outside foot."
   },
   {
    "t": [
@@ -162,7 +168,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Plant it, then hit."
   },
   {
    "t": [
@@ -176,7 +183,8 @@
    "y": [
     280,
     1470
-   ]
+   ],
+   "en": "Three, exit: push off it to get back."
   },
   {
    "t": [
@@ -190,7 +198,8 @@
    "y": [
     532,
     1466
-   ]
+   ],
+   "en": "The one who planted is already home."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "y": [
     1385,
     1460
-   ]
+   ],
+   "en": "Today: three steps, plant, hold one second."
   },
   {
    "t": [
@@ -218,7 +228,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Exit the corner, then refuel."
   }
  ],
  "labels": [
@@ -360,7 +371,7 @@
    52.12
   ]
  ],
- "ig": "邊跑邊打，球老是飛出去？你少踩了外面那隻腳。\n\n一，入彎：跑到球的旁邊，不要對著球跑。\n二，踩穩：最後一步，用外面那隻腳踩住，再打。\n三，出彎：用那隻腳推回中間。\n\n外面那隻腳，就是你的輪胎。\n\n今天就練這個：不用球，跑三步，踩住停一秒，左右各十次。\n\n你是會踩煞車的，還是會衝出去的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "邊跑邊打，球老是飛出去？你少踩了外面那隻腳。\n\n一，入彎：跑到球的旁邊，不要對著球跑。\n二，踩穩：最後一步，用外面那隻腳踩住，再打。\n三，出彎：用那隻腳推回中間。\n\n外面那隻腳，就是你的輪胎。\n\n今天就練這個：不用球，跑三步，踩住停一秒，左右各十次。\n\n你是會踩煞車的，還是會衝出去的？\n\nHitting on the run is like taking a corner: run to the side of the ball, plant your outside foot, then hit and push back to the middle 🏁 Three steps, plant, hold one second. Ten times each side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "邊跑邊打總是飛出界，是少踩了外面那隻腳。\n\n跑到球旁邊、踩穩再打、推回中間。你是會煞車的，還是會衝出去的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -375,5 +386,10 @@
    "一支球拍的距離、停一秒、左右各十次",
    "教練式的練習口訣，不是研究數字"
   ]
- ]
+ ],
+ "zh": "38f11d0893f4d10fd9875faf18626023e4c58c68",
+ "en": {
+  "title": "Shots on the run go out? Blame one foot.",
+  "ig": "Hitting on the run is like taking a corner: run to the side of the ball, plant your outside foot, then hit and push back to the middle 🏁 Three steps, plant, hold one second. Ten times each side."
+ }
 }
