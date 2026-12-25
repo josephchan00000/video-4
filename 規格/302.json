@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Rushing every shot? Racket back sooner."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     231,
     337
-   ]
+   ],
+   "en": "The ball comes in like a subway train."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Three beeps and the doors close."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "He waits for the bounce to take it back."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Too late. Doors closed."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "He's rushing every ball."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Beep one: they hit it."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "Beep two: it's over the net."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     226,
     342
-   ]
+   ],
+   "en": "Beep three: it bounces."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     235,
     335
-   ]
+   ],
+   "en": "Have your racket back before beep two."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     235,
     332
-   ]
+   ],
+   "en": "Then all the time left is for the hit."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     242,
     322
-   ]
+   ],
+   "en": "Pros get about one second between shots."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Racket ready first, or you can't keep up."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     245,
     323
-   ]
+   ],
+   "en": "Today: say \"beep\" when it clears the net."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     235,
     328
-   ]
+   ],
+   "en": "Your racket should already be back."
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Next train in three minutes."
   }
  ],
  "labels": [
@@ -359,7 +375,7 @@
    55.08
   ]
  ],
- "ig": "球彈起來才拉拍，就像聽到嗶嗶聲才開始跑捷運。🚇\n\n第一聲：他打到球。\n第二聲：球過網。\n第三聲：球彈地。\n\n拍子在第二聲以前就要在後面。\n第三聲才拉，門已經要關了，每一球都在趕。\n\n職業選手兩拍中間只有一秒左右，沒有時間等球彈起來再想。\n\n今天就練：找一個人餵球，球一過網就喊「嗶」。\n喊的那一刻，拍子要已經在後面。\n\n下一班，還有三分鐘。\n\n你是第幾聲才拉拍的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
+ "ig": "球彈起來才拉拍，就像聽到嗶嗶聲才開始跑捷運。🚇\n\n第一聲：他打到球。\n第二聲：球過網。\n第三聲：球彈地。\n\n拍子在第二聲以前就要在後面。\n第三聲才拉，門已經要關了，每一球都在趕。\n\n職業選手兩拍中間只有一秒左右，沒有時間等球彈起來再想。\n\n今天就練：找一個人餵球，球一過網就喊「嗶」。\n喊的那一刻，拍子要已經在後面。\n\n下一班，還有三分鐘。\n\n你是第幾聲才拉拍的？\n\nTaking your racket back after the bounce is like running for the train when it's already beeping 🚇 Be ready before the ball crosses the net. Today: say \"beep\" when it clears, racket already back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
  "threads": "球彈起來才拉拍，每一球都在趕。\n\n第一聲他打到球，第二聲球過網，第三聲球彈地。\n拍子在第二聲以前就要在後面。🚇\n\n今天練：球一過網就喊「嗶」，喊的時候拍子要拉好了。\n\n你是第幾聲才拉的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -374,5 +390,10 @@
    "球一過網就喊「嗶」",
    "練習建議，不是統計。至少要在彈地前拉好的說法：PlayYourCourt「Get your racket back before the ball bounces」"
   ]
- ]
+ ],
+ "zh": "60dbfb7c767328e4b486ab6fc1616706857eb3e6",
+ "en": {
+  "title": "Rushing every shot? Racket back sooner.",
+  "ig": "Taking your racket back after the bounce is like running for the train when it's already beeping 🚇 Be ready before the ball crosses the net. Today: say \"beep\" when it clears, racket already back."
+ }
 }
