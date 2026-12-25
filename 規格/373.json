@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lost at doubles? Who stood wrong?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "四個人，一個站錯。",
-   "y": null
+   "y": null,
+   "en": "Four players. One is in the wrong spot."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 5,
    "text": "B，離太遠了。",
-   "y": null
+   "y": null,
+   "en": "B is too far away."
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 5,
    "text": "C，差了三格。",
-   "y": null
+   "y": null,
+   "en": "C is off by three squares."
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 1.8,
    "words": 5,
    "text": "A，差了兩格。",
-   "y": null
+   "y": null,
+   "en": "A is off by two."
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 5,
    "text": "B，沒跟過去。",
-   "y": null
+   "y": null,
+   "en": "B didn't move over."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 5,
    "text": "D，只差一格。",
-   "y": null
+   "y": null,
+   "en": "D is off by just one."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他們真的綁了繩子。",
-   "y": null
+   "y": null,
+   "en": "They really tied a rope."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他去喝水，隊友也去。",
-   "y": null
+   "y": null,
+   "en": "He goes for water. So does his partner."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球往哪邊，兩個都往哪邊。",
-   "y": null
+   "y": null,
+   "en": "Both of you move with the ball."
   },
   {
    "t": [
@@ -215,7 +225,8 @@
    "need": 2.75,
    "words": 9,
    "text": "中間大概留三公尺半。",
-   "y": null
+   "y": null,
+   "en": "Keep about 3.5 meters between you."
   },
   {
    "t": [
@@ -226,7 +237,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩個人，一條繩子。",
-   "y": null
+   "y": null,
+   "en": "Two players, one rope."
   }
  ],
  "labels": [
@@ -312,7 +324,7 @@
    41.04
   ]
  ],
- "ig": "雙打四個人，誰站錯了？\n\n從上面看，五關，每關選一個。\n最後一關只差一格，選好再看答案。\n\n記一句就好：你跟隊友中間有一條繩子。球往左，兩個人都往左；隊友被拉開，你也要跟。\n繩子大概三公尺半，拉太長，中間就是洞。\n\n你跟你的雙打隊友，誰比較常站錯？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球雙打",
+ "ig": "雙打四個人，誰站錯了？\n\n從上面看，五關，每關選一個。\n最後一關只差一格，選好再看答案。\n\n記一句就好：你跟隊友中間有一條繩子。球往左，兩個人都往左；隊友被拉開，你也要跟。\n繩子大概三公尺半，拉太長，中間就是洞。\n\n你跟你的雙打隊友，誰比較常站錯？\n\nFour doubles players. Who's in the wrong spot? ♟️ Pick one on every level, and the last one is only one square off. Imagine a rope between you and your partner: when the ball goes left, you both go left. About 3.5 meters is enough. Stretch it, and there's your hole. Which one of you is out of place more often?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球雙打",
  "threads": "雙打，四個人，有一個站錯了。\n\n我第四關選錯，因為我只看網前那兩個。\n\n記一句就好：兩個人中間綁一條繩子，球往哪邊，兩個都往哪邊。\n\n你跟隊友誰比較常站錯？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -331,5 +343,10 @@
    "場地",
    "雙打場寬 10.97 m、單打 8.23 m、長 23.77 m（ITF 規則第 1 條），棋盤照比例畫"
   ]
- ]
+ ],
+ "zh": "33530ad8fa76b2628b5235c534a7635c7f2fb9f6",
+ "en": {
+  "title": "Lost at doubles? Who stood wrong?",
+  "ig": "Four doubles players. Who's in the wrong spot? ♟️ Pick one on every level, and the last one is only one square off. Imagine a rope between you and your partner: when the ball goes left, you both go left. About 3.5 meters is enough. Stretch it, and there's your hole. Which one of you is out of place more often?"
+ }
 }
