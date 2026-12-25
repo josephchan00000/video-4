@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The umpire's asleep. What's the score?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪邊亮，哪邊得一分。",
-   "y": null
+   "y": null,
+   "en": "The side that lights up wins the point."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "上一局，已經打完了。",
-   "y": null
+   "y": null,
+   "en": "That last game was already over."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "……比賽，開始。／裁判",
-   "y": null
+   "y": null,
+   "en": "\"…Let the match begin.\""
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "發球的人，先報分。",
-   "y": null
+   "y": null,
+   "en": "The server calls the score first."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 3.0,
    "words": 10,
    "text": "每分報一次，就不會吵架。",
-   "y": null
+   "y": null,
+   "en": "Call it every point, and nobody argues."
   }
  ],
  "labels": [
@@ -283,7 +289,7 @@
    49.46
   ]
  ],
- "ig": "裁判睡著了，計分板也壞了。\n現在，換你記分🔴🔵\n\n紅燈亮，紅方得一分。藍燈亮，藍方得一分。\n五關，一關比一關快。\n\n最後一關先提醒你：小心，別只顧著往上加。\n\n其實大部分的比賽都沒有裁判。\n規矩很簡單：發球的人，每一分都先大聲報一次比分。\n兩個人都聽到，就不會打完才在吵。\n\n你是從第幾關開始亂掉的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "裁判睡著了，計分板也壞了。\n現在，換你記分🔴🔵\n\n紅燈亮，紅方得一分。藍燈亮，藍方得一分。\n五關，一關比一關快。\n\n最後一關先提醒你：小心，別只顧著往上加。\n\n其實大部分的比賽都沒有裁判。\n規矩很簡單：發球的人，每一分都先大聲報一次比分。\n兩個人都聽到，就不會打完才在吵。\n\n你是從第幾關開始亂掉的？\n\nThe umpire is asleep, and the scoreboard is broken. You keep score now 🔴🔵 Red lights up, red gets the point. Blue lights up, blue gets it. Most matches don't have an umpire anyway, so the server should call the score out loud before every point. At which level did you lose count?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "裁判睡著了，計分板也壞了。\n換你記分，撐得到第五關嗎？\n\n（鼻涕泡泡越來越大，沒有人敢叫他。）\n\n沒有裁判的比賽，發球的人每一分都要先報分。\n你上次為了幾比幾吵架，是什麼時候？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -302,5 +308,10 @@
    "裁判被鼻涕泡泡吊起來",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c29e7009a52f6e0b663272257d2c01084a8e9fd0",
+ "en": {
+  "title": "The umpire's asleep. What's the score?",
+  "ig": "The umpire is asleep, and the scoreboard is broken. You keep score now 🔴🔵 Red lights up, red gets the point. Blue lights up, blue gets it. Most matches don't have an umpire anyway, so the server should call the score out loud before every point. At which level did you lose count?"
+ }
 }
