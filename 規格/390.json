@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "30 seconds on one leg. Can you do it?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "One leg. Hold it for 30 seconds."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "He keeps staring at his foot,"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "and down he goes."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Eyes on one spot in front of you."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Bend your knee just a little."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Eyes open: 43 seconds, on average."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Eyes closed: down to 9."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "When you run far to hit a ball,"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "you often finish on one leg."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Today: while you brush your teeth,"
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "30 seconds on each leg."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Second one down."
   }
  ],
  "labels": [
@@ -317,7 +330,7 @@
    47.46
   ]
  ],
- "ig": "單腳站三十秒，你可以嗎？現在就站起來試試看🦩\n\n1. 眼睛看前面一個不會動的點，別看腳。\n2. 膝蓋微微彎，別鎖死。\n3. 張開眼睛站穩了，再試試閉上眼睛。\n\n18～39 歲的健康大人，平均睜眼站 43 秒（測到 45 秒就停），\n閉上眼睛平均只剩 9 秒。\n\n跑很遠去打一顆球，打完常常只剩一隻腳在撐。\n站得住，才回得來。\n\n今天就練：刷牙的時候，左右腳各三十秒。\n（旁邊要有東西可以扶，腳或膝蓋不舒服先別做。）\n\n你撐了幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #平衡",
+ "ig": "單腳站三十秒，你可以嗎？現在就站起來試試看🦩\n\n1. 眼睛看前面一個不會動的點，別看腳。\n2. 膝蓋微微彎，別鎖死。\n3. 張開眼睛站穩了，再試試閉上眼睛。\n\n18～39 歲的健康大人，平均睜眼站 43 秒（測到 45 秒就停），\n閉上眼睛平均只剩 9 秒。\n\n跑很遠去打一顆球，打完常常只剩一隻腳在撐。\n站得住，才回得來。\n\n今天就練：刷牙的時候，左右腳各三十秒。\n（旁邊要有東西可以扶，腳或膝蓋不舒服先別做。）\n\n你撐了幾秒？\n\n30 seconds on one leg? Healthy adults average 43 with their eyes open and only 9 with them closed 🦩 Tennis often leaves you on one foot, so practice while you brush your teeth, next to something you can hold.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #平衡",
  "threads": "單腳站三十秒，你可以嗎？\n\n健康大人平均睜眼 43 秒，閉上眼睛只剩 9 秒。\n\n打完遠的球，常常只剩一隻腳在撐，所以這個真的要練。\n刷牙的時候練，左右各三十秒。\n\n你撐了幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -332,5 +345,10 @@
    "八週平衡訓練後，大學網球選手的靜態、動態平衡都進步",
    "Rev Bras Med Esporte（scielo.br，24 位男選手）"
   ]
- ]
+ ],
+ "zh": "e0540eeb2a49dcfa47cf10c90ecfa9ee6876d183",
+ "en": {
+  "title": "30 seconds on one leg. Can you do it?",
+  "ig": "30 seconds on one leg? Healthy adults average 43 with their eyes open and only 9 with them closed 🦩 Tennis often leaves you on one foot, so practice while you brush your teeth, next to something you can hold."
+ }
 }
