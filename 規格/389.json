@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Low ball at the net? Don't bend over"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "It's this low. How do you get it?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Bend at the waist, and you miss."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Lunge with your legs."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "He has no waist, so his form is perfect."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     357,
     1434
-   ]
+   ],
+   "en": "Bend your knees, not your back."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Keep your knee over your foot."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Plant your back foot."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Ten on each side."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1293,
     1463
-   ]
+   ],
+   "en": "Valid."
   }
  ],
  "labels": [
@@ -293,7 +304,7 @@
    48.46
   ]
  ],
- "ig": "網前的低球，你是怎麼撿的？🤺\n\n最常見的錯：腿站直，腰彎下去。\n手伸到底了，球還是差一點。\n\n看西洋劍怎麼做：\n👉 一步刺出去，用腿下去\n👉 上半身直直的\n👉 前面的膝蓋停在腳上面\n👉 後面那隻腳踩好\n\n今天就練：左右各十下，慢慢下、慢慢上。膝蓋不舒服就不要蹲那麼低。\n\n法棍沒有腰，所以他最標準🥖\n\n你撿低球，是彎膝蓋還是彎腰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #步法",
+ "ig": "網前的低球，你是怎麼撿的？🤺\n\n最常見的錯：腿站直，腰彎下去。\n手伸到底了，球還是差一點。\n\n看西洋劍怎麼做：\n👉 一步刺出去，用腿下去\n👉 上半身直直的\n👉 前面的膝蓋停在腳上面\n👉 後面那隻腳踩好\n\n今天就練：左右各十下，慢慢下、慢慢上。膝蓋不舒服就不要蹲那麼低。\n\n法棍沒有腰，所以他最標準🥖\n\n你撿低球，是彎膝蓋還是彎腰？\n\nHow do you get a low ball at the net? 🤺 Do it like a fencer: one long lunge, legs down, back straight, front knee over your foot, back foot planted. Ten on each side, slowly, and don't go so low if your knees hurt. A baguette has no waist, so his form is perfect 🥖 Do you bend your knees or your back?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #步法",
  "threads": "網前低球，彎膝蓋，不要彎腰。\n\n一步刺出去，背打直，前面的膝蓋停在腳上面。\n左右各十下，今天就能練。\n\n示範的是一根法棍。他沒有腰，所以特別標準。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -308,5 +319,10 @@
    "法棍沒有腰",
    "劇情"
   ]
- ]
+ ],
+ "zh": "acdae2b78aaf9d421a721228763a9acad856063f",
+ "en": {
+  "title": "Low ball at the net? Don't bend over",
+  "ig": "How do you get a low ball at the net? 🤺 Do it like a fencer: one long lunge, legs down, back straight, front knee over your foot, back foot planted. Ten on each side, slowly, and don't go so low if your knees hurt. A baguette has no waist, so his form is perfect 🥖 Do you bend your knees or your back?"
+ }
 }
