@@ -46,7 +46,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You saw four shots. Where's the fifth?"
   },
   {
    "t": [
@@ -57,7 +58,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看四球，猜第五球。",
-   "y": null
+   "y": null,
+   "en": "Watch four shots. Guess the fifth."
   },
   {
    "t": [
@@ -79,7 +81,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第五球，打哪？",
-   "y": null
+   "y": null,
+   "en": "Where does the fifth one go?"
   },
   {
    "t": [
@@ -90,7 +93,8 @@
    "need": 1.8,
    "words": 1,
    "text": "左。",
-   "y": null
+   "y": null,
+   "en": "Left."
   },
   {
    "t": [
@@ -112,7 +116,8 @@
    "need": 1.8,
    "words": 5,
    "text": "輪流打，換左。",
-   "y": null
+   "y": null,
+   "en": "He's alternating, so left."
   },
   {
    "t": [
@@ -134,7 +139,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩左一右，所以左。",
-   "y": null
+   "y": null,
+   "en": "Two left, one right. So, left."
   },
   {
    "t": [
@@ -156,7 +162,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這關，看比分。",
-   "y": null
+   "y": null,
+   "en": "This round, watch the score."
   },
   {
    "t": [
@@ -170,7 +177,8 @@
    "y": [
     790,
     842
-   ]
+   ],
+   "en": "When he's behind, he goes right."
   },
   {
    "t": [
@@ -192,7 +200,8 @@
    "need": 1.8,
    "words": 2,
    "text": "掛網。",
-   "y": null
+   "y": null,
+   "en": "Into the net."
   },
   {
    "t": [
@@ -203,7 +212,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他自己也不知道。",
-   "y": null
+   "y": null,
+   "en": "He doesn't know either."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "need": 2.0,
    "words": 6,
    "text": "五格掛網，大獎。",
-   "y": null
+   "y": null,
+   "en": "Five nets in a row. Jackpot."
   },
   {
    "t": [
@@ -225,7 +236,8 @@
    "need": 3.0,
    "words": 10,
    "text": "規律一換，高手也會猜錯。",
-   "y": null
+   "y": null,
+   "en": "Change the pattern and even experts miss."
   },
   {
    "t": [
@@ -236,7 +248,8 @@
    "need": 3.0,
    "words": 10,
    "text": "記他最常打哪邊，就夠了。",
-   "y": null
+   "y": null,
+   "en": "Just remember which side he likes most."
   }
  ],
  "labels": [
@@ -278,7 +291,7 @@
    50.87
   ]
  ],
- "ig": "看四球，猜第五球🎰\n\n一共五關，你先選好，再看答案。\n\n第一關很簡單，第四關要看比分，\n第五關……連打的人自己都不知道。\n\n有一個研究剛好就是這樣做：先看四次進攻，再猜第五次。結果有規律的時候，新手跟高手都會被前面四次帶著走，規律一換就猜錯。\n\n所以比賽的時候，不要猜「他這球要打哪」。\n記一件事就好：他最常打哪邊。\n\n回去看機器旁邊那兩根管子，二十五球裡，他有十七球打左邊。\n答案從頭到尾都在那裡。\n\n你是第幾關猜錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球戰術",
+ "ig": "看四球，猜第五球🎰\n\n一共五關，你先選好，再看答案。\n\n第一關很簡單，第四關要看比分，\n第五關……連打的人自己都不知道。\n\n有一個研究剛好就是這樣做：先看四次進攻，再猜第五次。結果有規律的時候，新手跟高手都會被前面四次帶著走，規律一換就猜錯。\n\n所以比賽的時候，不要猜「他這球要打哪」。\n記一件事就好：他最常打哪邊。\n\n回去看機器旁邊那兩根管子，二十五球裡，他有十七球打左邊。\n答案從頭到尾都在那裡。\n\n你是第幾關猜錯的？\n\nWatch four shots, then guess the fifth 🎰 In a study built just like this, beginners and experts both got fooled once the pattern changed. In a match, don't guess every ball. Remember the side they use most.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球戰術",
  "threads": "看四球，猜第五球🎰\n\n第四關要看比分，第五關連他自己都不知道。\n\n規律一換，高手也會猜錯。\n比賽時記一件事就好：他最常打哪邊。\n\n你是第幾關猜錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -297,5 +310,10 @@
    "五格掛網就是大獎",
    "劇情。這台機器只玩眼力，不賭錢"
   ]
- ]
+ ],
+ "zh": "dbdaefd2db795d28e5004f1f6d3312d83f3babd7",
+ "en": {
+  "title": "You saw four shots. Where's the fifth?",
+  "ig": "Watch four shots, then guess the fifth 🎰 In a study built just like this, beginners and experts both got fooled once the pattern changed. In a match, don't guess every ball. Remember the side they use most."
+ }
 }

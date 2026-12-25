@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hit A, B or C. Where is he too late?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打哪一塊，他最來不及？",
-   "y": null
+   "y": null,
+   "en": "Which spot is hardest for him to reach?"
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "報告，我們也在沙盤上。",
-   "y": null
+   "y": null,
+   "en": "Sir, we're on the map table too."
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他往回跑，就打他身後。",
-   "y": null
+   "y": null,
+   "en": "He's running back? Hit behind him."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打他剛離開的地方。",
-   "y": null
+   "y": null,
+   "en": "Aim at the spot he just left."
   }
  ],
  "labels": [
@@ -324,7 +329,7 @@
    39.54
   ]
  ],
- "ig": "輪到你打了：A、B、C，打哪一塊，他最來不及？\n\n五關，先看他往哪跑，再選。\n答案用秒數算：球到要幾秒，他跑到要幾秒。\n\n最空的地方，不一定最好。\n他正要往回跑的時候，打他剛離開的地方，他要先煞車才能轉身，反而差最多。最後一關，離他最近的那面旗子才是答案。\n\n今天就練：打之前先看一眼，他的腳往哪邊跑。\n\n你最後一關選哪個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球戰術",
+ "ig": "輪到你打了：A、B、C，打哪一塊，他最來不及？\n\n五關，先看他往哪跑，再選。\n答案用秒數算：球到要幾秒，他跑到要幾秒。\n\n最空的地方，不一定最好。\n他正要往回跑的時候，打他剛離開的地方，他要先煞車才能轉身，反而差最多。最後一關，離他最近的那面旗子才是答案。\n\n今天就練：打之前先看一眼，他的腳往哪邊跑。\n\n你最後一關選哪個？\n\nYour shot: A, B or C. Which one will he reach last? 🚩 The biggest gap isn't always the best answer. When he's running back to the middle, hit where he just came from. He has to brake before he can turn.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球戰術",
  "threads": "眼力挑戰\n\nA、B、C，打哪一塊他最來不及？\n最後一關，離他最近的那個才是答案。\n\n空檔不是看多大，是看他往哪跑。\n\n你對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -339,5 +344,10 @@
    "打他剛離開的地方",
    "同一個程式：第三、四、五關他正在跑，要先煞車再回頭，所以身後那一塊反而最晚到"
   ]
- ]
+ ],
+ "zh": "dbdaefd2db795d28e5004f1f6d3312d83f3babd7",
+ "en": {
+  "title": "Hit A, B or C. Where is he too late?",
+  "ig": "Your shot: A, B or C. Which one will he reach last? 🚩 The biggest gap isn't always the best answer. When he's running back to the middle, hit where he just came from. He has to brake before he can turn."
+ }
 }
