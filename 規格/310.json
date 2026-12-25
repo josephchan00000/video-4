@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The more you flick, the wilder it flies"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "The harder you pull, the wilder he gets."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1386,
     1476
-   ]
+   ],
+   "en": "Same with your wrist. Flick it, lose it."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1386,
     1476
-   ]
+   ],
+   "en": "Loosen the leash, and he follows."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Turn your body. The hand follows."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "The racket head comes last."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "Racket face 5° off, ball 2 meters off."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "Let it follow. Same shot every time."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Try this today: loosen your grip."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "Turn 20 times. The racket will come."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Don't pull. He'll come."
   }
  ],
  "labels": [
@@ -281,7 +292,7 @@
    45.75
   ]
  ],
- "ig": "遛狗的時候，你越用力拉，牠越亂跑。\n拍頭就是走在你後面的那隻狗。\n\n用手腕甩拍頭，拍面只要歪 5 度，球飛到對面底線就偏了 2 公尺。\n不甩，它自己會來：身體先轉，手跟著，拍頭最後才到。\n\n今天就練：\n① 握鬆一點，十分力只用三分\n② 不打球，只轉身，二十下\n③ 感覺拍頭是被你帶過來的\n\n不要拉，牠會來。\n\n你打正拍，是手先動還是身體先動？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球正拍 #遛狗日常",
+ "ig": "遛狗的時候，你越用力拉，牠越亂跑。\n拍頭就是走在你後面的那隻狗。\n\n用手腕甩拍頭，拍面只要歪 5 度，球飛到對面底線就偏了 2 公尺。\n不甩，它自己會來：身體先轉，手跟著，拍頭最後才到。\n\n今天就練：\n① 握鬆一點，十分力只用三分\n② 不打球，只轉身，二十下\n③ 感覺拍頭是被你帶過來的\n\n不要拉，牠會來。\n\n你打正拍，是手先動還是身體先動？\n\nYour racket head is a dog on a leash 🐕 Yank it and it runs wild. Turn your body, keep a loose grip, and it follows you all by itself.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球正拍 #遛狗日常",
  "threads": "遛狗的時候，你越用力拉，牠越亂跑。拍頭也一樣。\n\n手腕一甩，拍面歪 5 度，球就偏 2 公尺。\n握鬆一點，身體先轉，拍頭自己會跟上。\n\n你打正拍，是手先動還是身體先動？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -300,5 +311,10 @@
    "小的部位要鬆，跟在大的後面",
    "Essential Tennis Podcast 385：手和手腕應該放鬆，跟在身體後面"
   ]
- ]
+ ],
+ "zh": "5d7885c073e31ad4b8d3699e05ef1901eb335e78",
+ "en": {
+  "title": "The more you flick, the wilder it flies",
+  "ig": "Your racket head is a dog on a leash 🐕 Yank it and it runs wild. Turn your body, keep a loose grip, and it follows you all by itself."
+ }
 }
