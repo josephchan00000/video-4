@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "64 frogs. Who has it upside down?"
   },
   {
    "t": [
@@ -64,7 +65,8 @@
    "y": [
     1083,
     1180
-   ]
+   ],
+   "en": "One frog has its racket upside down."
   },
   {
    "t": [
@@ -130,7 +132,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等等，牠沒有拿反。",
-   "y": null
+   "y": null,
+   "en": "Wait. It's not upside down."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "need": 1.8,
    "words": 4,
    "text": "牠在划船。",
-   "y": null
+   "y": null,
+   "en": "It's rowing."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍面立著，跟球拍握手。",
-   "y": null
+   "y": null,
+   "en": "Racket on edge, then shake hands with it."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先看手，再揮拍。",
-   "y": null
+   "y": null,
+   "en": "Check your hand, then swing."
   }
  ],
  "labels": [
@@ -290,7 +296,7 @@
    52.67
   ]
  ],
- "ig": "六十四隻青蛙，有一隻把球拍拿反了🐸\n\n一共五關：九隻、十六隻、二十五隻、三十六隻、六十四隻。\n你找得到嗎？\n\n好啦，牠沒有拿反，牠在划船。\n\n但是你開打前，真的要先看一眼自己的手：\n① 拍面立起來，跟球拍握手\n② 食指根部貼在握把第 3 面（右手，從球拍尾巴看）\n這是最好上手的正拍握法。\n\n你是第幾關找不到的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球握拍",
+ "ig": "六十四隻青蛙，有一隻把球拍拿反了🐸\n\n一共五關：九隻、十六隻、二十五隻、三十六隻、六十四隻。\n你找得到嗎？\n\n好啦，牠沒有拿反，牠在划船。\n\n但是你開打前，真的要先看一眼自己的手：\n① 拍面立起來，跟球拍握手\n② 食指根部貼在握把第 3 面（右手，從球拍尾巴看）\n這是最好上手的正拍握法。\n\n你是第幾關找不到的？\n\n64 frogs, and one is holding its racket upside down 🐸 Okay, it was rowing. But do check your own hand before you play: racket on edge, shake hands with it, and put the base of your index finger on side 3. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球握拍",
  "threads": "眼力挑戰🐸\n\n六十四隻青蛙，有一隻把球拍拿反了。\n五關，一關比一關多。\n\n開打前先看自己的手：拍面立起來，跟球拍握手，就是最好上手的正拍握法。\n\n你是第幾關找不到的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -305,5 +311,10 @@
    "牠在划船",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f87d3d95db0315d21a80668b9718c77667d35b25",
+ "en": {
+  "title": "64 frogs. Who has it upside down?",
+  "ig": "64 frogs, and one is holding its racket upside down 🐸 Okay, it was rowing. But do check your own hand before you play: racket on edge, shake hands with it, and put the base of your index finger on side 3. Which level got you?"
+ }
 }
