@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The ball's rising. Hit now, or wait?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     290,
     369
-   ]
+   ],
+   "en": "When toast pops up, do you grab it right away?"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "Wait till it drops, and it's cold."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     279,
     380
-   ]
+   ],
+   "en": "Catch it going up, and it's still hot."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     292,
     367
-   ]
+   ],
+   "en": "Tennis, too. Hit it while it's rising."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     287,
     1310
-   ]
+   ],
+   "en": "Wait, and you have to back up 4 meters."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     271,
     1310
-   ]
+   ],
+   "en": "Hit it rising: half a second faster."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     283,
     1454
-   ]
+   ],
+   "en": "Racket back before the ball bounces."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     275,
     384
-   ]
+   ],
+   "en": "As it comes up, hit forward."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     297,
     362
-   ]
+   ],
+   "en": "Today: say \"ding\" at the bounce, then hit."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     212,
     447
-   ]
+   ],
+   "en": "While it's hot."
   }
  ],
  "labels": [
@@ -421,7 +432,7 @@
    43.63
   ]
  ],
- "ig": "吐司彈起來，你會馬上接，還是等它掉下來？🍞\n\n球也一樣，趁它還在往上就打：\n・等它掉，你得往後退大概四公尺\n・往上就打，早了快半秒，對手還沒站好\n\n球落地以前，拍子先拉好。一彈起來，就往前打。\n\n今天就練：站在底線，背後放東西不准退。球落地喊「叮」，馬上打。\n\n趁熱。\n\n你平常是往上就打，還是等它掉？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正手拍",
+ "ig": "吐司彈起來，你會馬上接，還是等它掉下來？🍞\n\n球也一樣，趁它還在往上就打：\n・等它掉，你得往後退大概四公尺\n・往上就打，早了快半秒，對手還沒站好\n\n球落地以前，拍子先拉好。一彈起來，就往前打。\n\n今天就練：站在底線，背後放東西不准退。球落地喊「叮」，馬上打。\n\n趁熱。\n\n你平常是往上就打，還是等它掉？\n\nToast pops up. Do you grab it right away or wait till it drops? 🍞 Same with the ball: hit it while it's rising, and your opponent gets about half a second less. Racket back before the bounce, then hit forward. Which one do you usually do?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正手拍",
  "threads": "吐司彈起來要馬上接，等它掉下來就冷了。\n\n網球也是。等球掉你得退四公尺，往上就打，早了快半秒。球落地喊「叮」，馬上打。\n\n你平常是哪一種？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -440,5 +451,10 @@
    "背後放東西，練習不退後",
    "Sportplan「Hitting on the Rise」：Cones are set behind the player"
   ]
- ]
+ ],
+ "zh": "5fd1bfd98f38d7c45ae4796bedc4d24b8e1354c0",
+ "en": {
+  "title": "The ball's rising. Hit now, or wait?",
+  "ig": "Toast pops up. Do you grab it right away or wait till it drops? 🍞 Same with the ball: hit it while it's rising, and your opponent gets about half a second less. Racket back before the bounce, then hit forward. Which one do you usually do?"
+ }
 }
