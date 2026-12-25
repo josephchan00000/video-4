@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two-hander feels off? Mind the gap."
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1391,
     1476
-   ]
+   ],
+   "en": "A good burger has no gaps."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     193,
     1483
-   ]
+   ],
+   "en": "A two-handed backhand is a burger, too."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1388,
     1480
-   ]
+   ],
+   "en": "Bottom hand: hold it like a hammer."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1391,
     1477
-   ]
+   ],
+   "en": "Top hand: hit a left-handed forehand."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     947,
     1480
-   ]
+   ],
+   "en": "Hands together, no gap in between."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1383,
     1485
-   ]
+   ],
+   "en": "With a gap, your hands fight each other."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     297,
     1479
-   ]
+   ],
+   "en": "Try this: left hand only, ten balls."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1383,
     1485
-   ]
+   ],
+   "en": "Then add the right hand, ten more."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1382,
     1489
-   ]
+   ],
+   "en": "Leave a gap, and the filling falls out."
   }
  ],
  "labels": [
@@ -393,7 +403,7 @@
    51.42
   ]
  ],
- "ig": "雙手反拍打不順？看看你兩隻手中間有沒有縫🍔\n\n握拍跟疊漢堡一樣，一層一層，中間不能有縫。\n\n① 下面那隻手（右手）：像拿鐵鎚那樣握\n② 上面那隻手（左手）：像用左手打正拍那樣握\n③ 兩隻手貼緊，不留縫，也不要疊在一起\n\n中間一有縫，兩隻手就會各推各的，拍子就晃。\n\n今天就練：\n先把右手拿開，只用左手打十顆。\n再把右手貼上來，雙手打十顆。\n你會發現，雙手反拍其實就是左手的正拍。\n\n（這是右手拿拍的人；左撇子兩手反過來）\n\n你的雙手反拍，是右手出力，還是左手出力？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙手反拍",
+ "ig": "雙手反拍打不順？看看你兩隻手中間有沒有縫🍔\n\n握拍跟疊漢堡一樣，一層一層，中間不能有縫。\n\n① 下面那隻手（右手）：像拿鐵鎚那樣握\n② 上面那隻手（左手）：像用左手打正拍那樣握\n③ 兩隻手貼緊，不留縫，也不要疊在一起\n\n中間一有縫，兩隻手就會各推各的，拍子就晃。\n\n今天就練：\n先把右手拿開，只用左手打十顆。\n再把右手貼上來，雙手打十顆。\n你會發現，雙手反拍其實就是左手的正拍。\n\n（這是右手拿拍的人；左撇子兩手反過來）\n\n你的雙手反拍，是右手出力，還是左手出力？\n\nA two-handed backhand is like a burger: no gaps 🍔 Bottom hand like a hammer, top hand like a lefty forehand, and keep them touching. Hit ten with the left hand only, then add the right. (Lefties, swap hands.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙手反拍",
  "threads": "雙手反拍打不順？看看你兩隻手中間有沒有縫🍔\n\n下面那隻手，像拿鐵鎚。\n上面那隻手，像打左手的正拍。\n兩手貼緊，中間不留縫。\n\n今天練：只用左手十顆，右手再貼上來十顆。\n\n你是右手出力，還是左手出力？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -412,5 +422,10 @@
    "練習：先只用左手打，再加上右手",
    "USTA〈The Driving Force in Your Two-Handed Backhand〉：左手放在上面打左手正拍，跟雙手反拍輪流打"
   ]
- ]
+ ],
+ "zh": "de12bade6040a361fef10c334d26c1aafee2fcb1",
+ "en": {
+  "title": "Two-hander feels off? Mind the gap.",
+  "ig": "A two-handed backhand is like a burger: no gaps 🍔 Bottom hand like a hammer, top hand like a lefty forehand, and keep them touching. Hit ten with the left hand only, then add the right. (Lefties, swap hands.)"
+ }
 }
