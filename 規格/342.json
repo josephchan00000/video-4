@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same speed. Which ball suddenly drops?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "上旋，就是往前滾著飛。",
-   "y": null
+   "y": null,
+   "en": "Topspin means it rolls forward as it flies."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三道流星，選上旋那道。",
-   "y": null
+   "y": null,
+   "en": "Three shooting stars. Pick the topspin one."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，看縫線。",
-   "y": null
+   "y": null,
+   "en": "Round one: watch the seams."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，看球路。",
-   "y": null
+   "y": null,
+   "en": "Round two: watch the path."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三關，球更快了。",
-   "y": null
+   "y": null,
+   "en": "Round three: faster."
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第四關，只看彈起來。",
-   "y": null
+   "y": null,
+   "en": "Round four: bounce only."
   },
   {
    "t": [
@@ -160,7 +170,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -171,7 +182,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，只剩影子。",
-   "y": null
+   "y": null,
+   "en": "Last round: just shadows."
   },
   {
    "t": [
@@ -182,7 +194,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -193,7 +206,8 @@
    "need": 1.8,
    "words": 3,
    "text": "快，許願。",
-   "y": null
+   "y": null,
+   "en": "Quick, make a wish."
   },
   {
    "t": [
@@ -204,7 +218,8 @@
    "need": 1.8,
    "words": 4,
    "text": "願望，退回。",
-   "y": null
+   "y": null,
+   "en": "Wish returned to sender."
   },
   {
    "t": [
@@ -218,7 +233,8 @@
    "y": [
     804,
     869
-   ]
+   ],
+   "en": "The one that drops first is topspin."
   },
   {
    "t": [
@@ -229,7 +245,8 @@
    "need": 3.0,
    "words": 10,
    "text": "看到它往下彎，先退一步。",
-   "y": null
+   "y": null,
+   "en": "See it curve down? Take a step back."
   }
  ],
  "labels": [
@@ -463,7 +480,7 @@
    49.21
   ]
  ],
- "ig": "三顆球一起打出去，哪一顆是上旋？🌠\n\n五關：看縫線、看球路、球變快、只看彈起來、只剩影子。\n每一關先選 A、B、C，再看答案。\n\n怎麼分：\n比較早掉下來的，就是上旋。\n彈起來以後，它還會往前衝。\n下旋會飄比較久，彈起來就慢下來了。\n\n所以打球的時候，看到球往下彎，先退一步，不要等它彈起來才退。\n\n最後那位先生許的願望，請不要問。\n\n你過了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三顆球一起打出去，哪一顆是上旋？🌠\n\n五關：看縫線、看球路、球變快、只看彈起來、只剩影子。\n每一關先選 A、B、C，再看答案。\n\n怎麼分：\n比較早掉下來的，就是上旋。\n彈起來以後，它還會往前衝。\n下旋會飄比較久，彈起來就慢下來了。\n\n所以打球的時候，看到球往下彎，先退一步，不要等它彈起來才退。\n\n最後那位先生許的願望，請不要問。\n\n你過了幾關？\n\nThree balls, same speed. Which one is topspin? 🌠 It drops sooner, then jumps forward off the bounce. Slice floats longer and slows down. When you see a ball curve down, step back before it bounces.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🌠\n\n三顆球一起打出去，力氣一樣、角度一樣，只有轉的方向不一樣。\n五關，最後一關只剩影子。\n\n先掉下來的就是上旋。看到它往下彎，先退一步。\n\n你過了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -486,5 +503,10 @@
    "許願被打回去",
    "劇情"
   ]
- ]
+ ],
+ "zh": "a2fb43a2c0621900163498418501aa7ce8fbb792",
+ "en": {
+  "title": "Same speed. Which ball suddenly drops?",
+  "ig": "Three balls, same speed. Which one is topspin? 🌠 It drops sooner, then jumps forward off the bounce. Slice floats longer and slows down. When you see a ball curve down, step back before it bounces."
+ }
 }

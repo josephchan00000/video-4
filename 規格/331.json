@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "12 balls. Which three are bombs?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "記住會冒煙的。",
-   "y": null
+   "y": null,
+   "en": "Remember the smoking ones."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停。哪兩顆？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which two?"
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停。哪兩顆？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which two?"
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停。哪三顆？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which three?"
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停。哪三顆？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which three?"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停。哪四顆？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which four?"
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等等，他也在冒煙。",
-   "y": null
+   "y": null,
+   "en": "Wait, he's smoking too."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.75,
    "words": 9,
    "text": "不要一顆一顆跳著看。",
-   "y": null
+   "y": null,
+   "en": "Don't jump from ball to ball."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 3.25,
    "words": 11,
    "text": "眼睛放中間，三顆都看得到。",
-   "y": null
+   "y": null,
+   "en": "Look at the middle and you'll see all three."
   }
  ],
  "labels": [
@@ -288,7 +298,7 @@
    51.75
   ]
  ],
- "ig": "十二顆球，哪三顆是炸彈？💣\n\n會冒煙的只給你看一秒，之後全部長一樣。\n你選幾號？先選好，再看答案。\n\n一共五關，最後一關十六顆裡有四顆。\n\n剛剛會跟丟，通常是因為一顆一顆跳著看。\n研究發現：同時盯好幾個會動的東西，眼睛放在它們的中間，跟得比較準。\n\n雙打也是這樣：不要在球和兩個對手之間跳來跳去，眼睛放中間，三個都看得到。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "十二顆球，哪三顆是炸彈？💣\n\n會冒煙的只給你看一秒，之後全部長一樣。\n你選幾號？先選好，再看答案。\n\n一共五關，最後一關十六顆裡有四顆。\n\n剛剛會跟丟，通常是因為一顆一顆跳著看。\n研究發現：同時盯好幾個會動的東西，眼睛放在它們的中間，跟得比較準。\n\n雙打也是這樣：不要在球和兩個對手之間跳來跳去，眼睛放中間，三個都看得到。\n\n你是第幾關跟丟的？\n\n12 balls, and three of them are bombs 💣 You see the smoke for one second, then they all look the same. Don't jump from one to the next: rest your eyes in the middle of them. Works for doubles too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰💣\n\n會冒煙的那幾顆，記住它們就好。五關，越來越快。\n\n跟丟的人多半是一顆一顆跳著看。把眼睛放在中間，三顆反而都看得到，雙打也一樣。\n\n你是第幾關跟丟的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -311,5 +321,10 @@
    "雙打時把眼睛放在球和對面兩個人的中間",
    "由上面的研究延伸到打球，是建議，不是研究直接測網球"
   ]
- ]
+ ],
+ "zh": "a2fb43a2c0621900163498418501aa7ce8fbb792",
+ "en": {
+  "title": "12 balls. Which three are bombs?",
+  "ig": "12 balls, and three of them are bombs 💣 You see the smoke for one second, then they all look the same. Don't jump from one to the next: rest your eyes in the middle of them. Works for doubles too."
+ }
 }
