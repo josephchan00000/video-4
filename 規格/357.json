@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Did she save it? One bounce or two?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "救到了，還是兩下？",
-   "y": null
+   "y": null,
+   "en": "Saved it, or two bounces?"
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 2,
    "text": "救到！",
-   "y": null
+   "y": null,
+   "en": "Saved!"
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 2,
    "text": "兩下！",
-   "y": null
+   "y": null,
+   "en": "Two bounces!"
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 1.8,
    "words": 2,
    "text": "兩下！",
-   "y": null
+   "y": null,
+   "en": "Two bounces!"
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 2,
    "text": "救到！",
-   "y": null
+   "y": null,
+   "en": "Saved!"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 2,
    "text": "兩下！",
-   "y": null
+   "y": null,
+   "en": "Two bounces!"
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……我，兩下。",
-   "y": null
+   "y": null,
+   "en": "…That was two. My call."
   },
   {
    "t": [
@@ -196,7 +204,8 @@
    "y": [
     799,
     913
-   ]
+   ],
+   "en": "Touch it before the second bounce."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球知道，你也知道。",
-   "y": null
+   "y": null,
+   "en": "The ball knows. So do you."
   }
  ],
  "labels": [
@@ -436,7 +446,7 @@
    49.33
   ]
  ],
- "ig": "這一球救到了嗎？彈一下，還是兩下？\n\n五關都是正常速度，先選好，再看慢動作。\n最後一關只差 0.03 秒。\n\n規則很簡單：球第二次落地以前碰到，就算。\n難的是下一步：自己打球沒有裁判，\n這一球是你救的，就由你自己說。\n\n球知道，你也知道。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這一球救到了嗎？彈一下，還是兩下？\n\n五關都是正常速度，先選好，再看慢動作。\n最後一關只差 0.03 秒。\n\n規則很簡單：球第二次落地以前碰到，就算。\n難的是下一步：自己打球沒有裁判，\n這一球是你救的，就由你自己說。\n\n球知道，你也知道。\n\n你答對幾關？\n\nDid she save it? One bounce or two? 🩰 Five levels at real speed, then slow motion. The last one is only 0.03 seconds off. The rule is simple: touch it before the second bounce. The hard part is that with no umpire, you have to call it on yourself. How many did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰\n\n拍子先到，還是第二下先到？\n五關，正常速度，先選再看慢動作。\n\n最後一關差 0.03 秒。\n\n自己打球沒裁判，救球的人自己最清楚。\n你會自己說「兩下」嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -455,5 +465,10 @@
    "五關差幾秒",
    "由程式設定：早 0.16、晚 0.10、晚 0.08、早 0.06（0.055）、晚 0.03 秒；五次的動作一模一樣，只有早到或晚到"
   ]
- ]
+ ],
+ "zh": "8abb921338b2326f047e950805f7039b8792ed6d",
+ "en": {
+  "title": "Did she save it? One bounce or two?",
+  "ig": "Did she save it? One bounce or two? 🩰 Five levels at real speed, then slow motion. The last one is only 0.03 seconds off. The rule is simple: touch it before the second bounce. The hard part is that with no umpire, you have to call it on yourself. How many did you get?"
+ }
 }

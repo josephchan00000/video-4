@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serve and volley. Steps before you stop?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1382,
     1479
-   ]
+   ],
+   "en": "Serve and volley is like hopscotch."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Keep running, hit on the run,"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1375,
     1486
-   ]
+   ],
+   "en": "and it's in the net."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Serve, then hop three squares."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "On the fourth, stop on both feet."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "The moment they hit the ball,"
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "your feet should be landing."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1382,
     1479
-   ]
+   ],
+   "en": "A serve takes about one second."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "Just enough time for three squares."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Stop first, then step to the ball."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "And this one goes over."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1377,
     1483
-   ]
+   ],
+   "en": "Today: count out loud as you go."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "\"You stepped on the line. Again.\""
   }
  ],
  "labels": [
@@ -290,7 +304,7 @@
    47.79
   ]
  ],
- "ig": "發球上網，就是跳格子。\n\n一、二、三，停。\n\n一路衝到底、邊跑邊打，球就掛網。\n對手打到球的那一下，兩隻腳剛好落地站穩，再往球的方向走過去。\n\n發球飛到對手那邊，大約一秒，剛好夠跳三格。\n\n今天練二十次：發完自己喊出來，一、二、三、停。沒停住的，不算。\n\n你小時候跳格子，都是踩線還是跌倒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #跳格子",
+ "ig": "發球上網，就是跳格子。\n\n一、二、三，停。\n\n一路衝到底、邊跑邊打，球就掛網。\n對手打到球的那一下，兩隻腳剛好落地站穩，再往球的方向走過去。\n\n發球飛到對手那邊，大約一秒，剛好夠跳三格。\n\n今天練二十次：發完自己喊出來，一、二、三、停。沒停住的，不算。\n\n你小時候跳格子，都是踩線還是跌倒？\n\nServe and volley is like hopscotch: one, two, three, stop 🦶 Run all the way in and hit on the move, and it's in the net. Land on both feet just as they hit the ball, then step to it. Do twenty, counting out loud. As a kid, did you step on the lines or fall over?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #跳格子",
  "threads": "發球上網就是跳格子：一、二、三，停。\n\n一路衝到底的，球都掛網。\n\n你小時候跳格子，都是踩線還是跌倒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -309,5 +323,10 @@
    "不用衝到發球線才停",
    "TennisOne Strategy 17：什麼時候停只看對手什麼時候打"
   ]
- ]
+ ],
+ "zh": "8abb921338b2326f047e950805f7039b8792ed6d",
+ "en": {
+  "title": "Serve and volley. Steps before you stop?",
+  "ig": "Serve and volley is like hopscotch: one, two, three, stop 🦶 Run all the way in and hit on the move, and it's in the net. Land on both feet just as they hit the ball, then step to it. Do twenty, counting out loud. As a kid, did you step on the lines or fall over?"
+ }
 }
