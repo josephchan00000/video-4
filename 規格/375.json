@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same speed. Who hits the ball first?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.0,
    "words": 6,
    "text": "三個人，一樣快。",
-   "y": null
+   "y": null,
+   "en": "Three players, same speed."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰先打到球？",
-   "y": null
+   "y": null,
+   "en": "Who gets to the ball first?"
   },
   {
    "t": [
@@ -145,7 +148,8 @@
    "y": [
     1046,
     1273
-   ]
+   ],
+   "en": "Too high. Go around behind it."
   },
   {
    "t": [
@@ -156,7 +160,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一名，是球。",
-   "y": null
+   "y": null,
+   "en": "First place: the ball."
   },
   {
    "t": [
@@ -167,7 +172,8 @@
    "need": 2.25,
    "words": 7,
    "text": "同一顆球，兩條路。",
-   "y": null
+   "y": null,
+   "en": "Same ball, two paths."
   },
   {
    "t": [
@@ -178,7 +184,8 @@
    "need": 2.75,
    "words": 9,
    "text": "近半公尺，早 0.4 秒。",
-   "y": null
+   "y": null,
+   "en": "Half a meter shorter, 0.4 seconds sooner."
   },
   {
    "t": [
@@ -189,7 +196,8 @@
    "need": 2.0,
    "words": 6,
    "text": "往前切，比較近。",
-   "y": null
+   "y": null,
+   "en": "Cut forward. It's shorter."
   }
  ],
  "labels": [
@@ -393,7 +401,7 @@
    47.75
   ]
  ],
- "ig": "三個人一樣快，同時出發，誰先打到球？🏁\n\nA、B、C，先選好，再看他們跑。\n\n球往外面飛的時候，橫著追，會越追越遠。\n斜斜往前切，路比較短，球也比較早碰到。\n\n但是切太前面，會來不及。\n又高又深的球，就要往後繞。\n\n下次球往邊邊去，第一步往斜前方踩。\n\n你是第幾關選錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三個人一樣快，同時出發，誰先打到球？🏁\n\nA、B、C，先選好，再看他們跑。\n\n球往外面飛的時候，橫著追，會越追越遠。\n斜斜往前切，路比較短，球也比較早碰到。\n\n但是切太前面，會來不及。\n又高又深的球，就要往後繞。\n\n下次球往邊邊去，第一步往斜前方踩。\n\n你是第幾關選錯的？\n\nThree players, same speed, same start. Who hits the ball first? 🏁 Pick A, B or C, then watch. When the ball flies wide, chasing it sideways takes longer and longer. Cut in at an angle and you meet it sooner, but not if it's high and deep. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🏁\n\n三個人一樣快，同時出發，誰先打到球？\n\n球往外面飛，橫著追會越追越遠。\n斜斜往前切，近半公尺，早 0.4 秒。\n\n又高又深的球，才往後繞。\n\n你選幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -412,5 +420,10 @@
    "第一名是球",
    "劇情；球的時速 78 到 98 公里，人每秒 4.8 公尺等於時速 17 公里"
   ]
- ]
+ ],
+ "zh": "33623a66a804610b44367f30b5e7a7ade2fb0696",
+ "en": {
+  "title": "Same speed. Who hits the ball first?",
+  "ig": "Three players, same speed, same start. Who hits the ball first? 🏁 Pick A, B or C, then watch. When the ball flies wide, chasing it sideways takes longer and longer. Cut in at an angle and you meet it sooner, but not if it's high and deep. Which level got you?"
+ }
 }

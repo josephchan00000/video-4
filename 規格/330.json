@@ -4,12 +4,12 @@
  "ep": 145,
  "cap": 2,
  "color": "#00F0FF",
- "name": "打完用側併步回來",
- "file": "影片/330_打完用側併步回來.mp4",
- "cover": "首圖/330_打完用側併步回來.jpg",
- "music": "音軌/330_打完用側併步回來_音樂.m4a",
- "sfx": "音軌/330_打完用側併步回來_音效.m4a",
- "key": "不轉身",
+ "name": "打完別轉身跑_學螃蟹橫著回來",
+ "file": "影片/330_打完別轉身跑_學螃蟹橫著回來.mp4",
+ "cover": "首圖/330_打完別轉身跑_學螃蟹橫著回來.jpg",
+ "music": "音軌/330_打完別轉身跑_學螃蟹橫著回來_音樂.m4a",
+ "sfx": "音軌/330_打完別轉身跑_學螃蟹橫著回來_音效.m4a",
+ "key": "學螃蟹",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "螃蟹為什麼／從來不轉身？",
+   "text": "打完別轉身跑／學螃蟹橫著回來",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't turn and run. Go back like a crab"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "螃蟹，從來不轉身。",
-   "y": null
+   "y": null,
+   "en": "Crabs never turn around."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.5,
    "words": 8,
    "text": "眼睛，永遠看著前面。",
-   "y": null
+   "y": null,
+   "en": "Their eyes always face forward."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 3.5,
    "words": 12,
    "text": "打完轉過去跑，看不到下一球。",
-   "y": null
+   "y": null,
+   "en": "Turn and run, and you miss the next ball."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 3.0,
    "words": 10,
    "text": "打網球，七成移動是左右。",
-   "y": null
+   "y": null,
+   "en": "70% of tennis movement is sideways."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "y": [
     484,
     540
-   ]
+   ],
+   "en": "So keep your chest to the net."
   },
   {
    "t": [
@@ -139,7 +145,8 @@
    "need": 3.0,
    "words": 10,
    "text": "外側腳一推，兩腳不交叉。",
-   "y": null
+   "y": null,
+   "en": "Push off the outside foot. Don't cross."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先打開，再併起來。",
-   "y": null
+   "y": null,
+   "en": "Step apart, then together."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 3.0,
    "words": 10,
    "text": "胸口對著網子，滑回中間。",
-   "y": null
+   "y": null,
+   "en": "Chest to the net, slide back to the middle."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 3.0,
    "words": 10,
    "text": "今天就練：打完，側併四步。",
-   "y": null
+   "y": null,
+   "en": "Today: after each shot, four side steps."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛不離開對面。",
-   "y": null
+   "y": null,
+   "en": "Eyes on the other side."
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 2.5,
    "words": 8,
    "text": "牠今天，也沒有轉身。",
-   "y": null
+   "y": null,
+   "en": "He didn't turn around today, either."
   }
  ],
  "labels": [
@@ -394,7 +406,7 @@
    48.92
   ]
  ],
- "ig": "螃蟹從來不轉身，因為牠要看著前面。\n\n打完球轉過去用跑的回中間，下一球從背後飛過去，你根本看不到。\n\n職業選手的移動，有七成是左右。所以回來的時候，胸口留給網子：外側腳一推，先打開，再併起來，兩腳不交叉。\n\n今天就練：每打完一球，側併四步回中間，眼睛不離開對面。\n\n（牠後面那位，等很久了。牠今天，也沒有轉身。）\n\n你打完都怎麼回來，跑的還是滑的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #步法 #側併步",
+ "ig": "螃蟹從來不轉身，因為牠要看著前面。\n\n打完球轉過去用跑的回中間，下一球從背後飛過去，你根本看不到。\n\n職業選手的移動，有七成是左右。所以回來的時候，胸口留給網子：外側腳一推，先打開，再併起來，兩腳不交叉。\n\n今天就練：每打完一球，側併四步回中間，眼睛不離開對面。\n\n（牠後面那位，等很久了。牠今天，也沒有轉身。）\n\n你打完都怎麼回來，跑的還是滑的？\n\nA crab never turns around, because it wants to see what's in front 🦀 Turn and run after your shot, and the next ball flies right past you. Keep your chest to the net, push off the outside foot, step apart, then together. Four side steps back to the middle. Do you run back or slide back?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #步法 #側併步",
  "threads": "打完球轉身跑回中間，下一球就看不到了。\n\n學螃蟹：胸口對著網子，先打開、再併起來，滑回去。\n\n你打完是跑回來，還是站著看球？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -413,5 +425,10 @@
    "大部分的螃蟹橫著走",
    "Taniguchi 等人，eLife 2026; 15:RP110015：觀察 50 種螃蟹，35 種橫著走"
   ]
- ]
+ ],
+ "zh": "33623a66a804610b44367f30b5e7a7ade2fb0696",
+ "en": {
+  "title": "Don't turn and run. Go back like a crab",
+  "ig": "A crab never turns around, because it wants to see what's in front 🦀 Turn and run after your shot, and the next ball flies right past you. Keep your chest to the net, push off the outside foot, step apart, then together. Four side steps back to the middle. Do you run back or slide back?"
+ }
 }
