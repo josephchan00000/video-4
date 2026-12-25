@@ -73,7 +73,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why does he always guess your shot?"
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Come on, guess where I'll hit it."
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1365,
     1481
-   ]
+   ],
+   "en": "Keep your eyes on it."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1365,
     1483
-   ]
+   ],
+   "en": "Ball one: crosscourt."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1365,
     1481
-   ]
+   ],
+   "en": "You got it!"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Ball two: crosscourt again."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1365,
     1483
-   ]
+   ],
+   "en": "Right again!"
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Ball three…"
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Empty."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Rewind. Watch the shoulders."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Two shots, same setup."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "The racket differs by just 16 degrees."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "y": [
     511,
     1479
-   ]
+   ],
+   "en": "The ball lands 6.5 meters apart."
   },
   {
    "t": [
@@ -255,7 +268,8 @@
    "y": [
     1365,
     1484
-   ]
+   ],
+   "en": "He cheated over. He can't get back."
   },
   {
    "t": [
@@ -269,7 +283,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Try it on ball one?"
   },
   {
    "t": [
@@ -283,7 +298,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "He hasn't fallen for it yet."
   },
   {
    "t": [
@@ -297,7 +313,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Feed him two first."
   },
   {
    "t": [
@@ -311,7 +328,8 @@
    "y": [
     1369,
     1475
-   ]
+   ],
+   "en": "Try it today, in sets of three:"
   },
   {
    "t": [
@@ -325,7 +343,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "crosscourt, crosscourt, down the line."
   },
   {
    "t": [
@@ -339,7 +358,8 @@
    "y": [
     1365,
     1479
-   ]
+   ],
+   "en": "Wrong! Want to go again?"
   }
  ],
  "labels": [
@@ -388,7 +408,7 @@
    57.0
   ]
  ],
- "ig": "來，猜我打哪邊🥤\n\n第一顆，斜線。猜對了。\n第二顆，還是斜線。又猜對。\n第三顆，他球還沒打就先跑了……空的。\n\n這招叫「先餵再騙」：\n① 繞到反拍那邊，用正拍打\n② 前兩顆都打斜線，讓他覺得你只會這樣\n③ 第三顆肩膀一模一樣，最後才把拍面轉過去，往同一邊直直打\n\n拍面只差 16 度，球到對面卻差了 6.5 公尺。他只要偷跑一步，就回不來了。\n\n第一顆就用沒有效，他還沒上當。\n\n今天就練：三顆一組，斜線、斜線、直線，請朋友站對面猜，看他幾次會猜錯。\n\n你們球場誰最好騙？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
+ "ig": "來，猜我打哪邊🥤\n\n第一顆，斜線。猜對了。\n第二顆，還是斜線。又猜對。\n第三顆，他球還沒打就先跑了……空的。\n\n這招叫「先餵再騙」：\n① 繞到反拍那邊，用正拍打\n② 前兩顆都打斜線，讓他覺得你只會這樣\n③ 第三顆肩膀一模一樣，最後才把拍面轉過去，往同一邊直直打\n\n拍面只差 16 度，球到對面卻差了 6.5 公尺。他只要偷跑一步，就回不來了。\n\n第一顆就用沒有效，他還沒上當。\n\n今天就練：三顆一組，斜線、斜線、直線，請朋友站對面猜，看他幾次會猜錯。\n\n你們球場誰最好騙？\n\nGuess where I'll hit it 🥤 Crosscourt. Crosscourt again. Then he leaves early, and the third one goes down the line. Same shoulders every time. The racket turns 16 degrees, and the ball lands 6.5 meters away.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球戰術",
  "threads": "你打哪邊，對手都猜得到嗎？🥤\n\n先打兩顆斜線餵他，第三顆肩膀一模一樣，最後才往直線打。\n拍面只差 16 度，球差了 6.5 公尺。\n\n練的時候三顆一組：斜線、斜線、直線。你球友第幾顆會上當？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -412,5 +432,10 @@
    "用算的：擊球點離中線 3 公尺、底線前 0.7 公尺；兩個落點在對面底線、離中線各 3.25 公尺，方向差 15.8 度，落點差 6.5 公尺"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "55748c3f19e02ead6157fc14e330c37148f413e0",
+ "en": {
+  "title": "Why does he always guess your shot?",
+  "ig": "Guess where I'll hit it 🥤 Crosscourt. Crosscourt again. Then he leaves early, and the third one goes down the line. Same shoulders every time. The racket turns 16 degrees, and the ball lands 6.5 meters away."
+ }
 }
