@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Nine squares hit. Remember the order?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球砸哪一格，記住順序。",
-   "y": null
+   "y": null,
+   "en": "Remember the order the squares get hit."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 1.8,
    "words": 5,
    "text": "還有第十球。",
-   "y": null
+   "y": null,
+   "en": "There's a tenth ball."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……它忘了躲。",
-   "y": null
+   "y": null,
+   "en": "…He forgot to dodge."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一般人，大約記得六個。",
-   "y": null
+   "y": null,
+   "en": "Most people remember about six."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "三球一組，就記得住。",
-   "y": null
+   "y": null,
+   "en": "Go by threes: left, middle, right."
   }
  ],
  "labels": [
@@ -281,7 +287,7 @@
    53.96
   ]
  ],
- "ig": "球砸了九格，你記得住順序嗎？\n\n三顆、四顆、五顆、六顆，最後九顆。\n球停下來，用手指照順序點一遍，再看答案。\n\n一般人大約記得住六個，第九關卡住很正常。\n訣竅是三球編成一組：左、右、中，九個就變成三個。\n\n打比賽也一樣，不要想下一球，想下一組。\n\n你卡在第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球砸了九格，你記得住順序嗎？\n\n三顆、四顆、五顆、六顆，最後九顆。\n球停下來，用手指照順序點一遍，再看答案。\n\n一般人大約記得住六個，第九關卡住很正常。\n訣竅是三球編成一組：左、右、中，九個就變成三個。\n\n打比賽也一樣，不要想下一球，想下一組。\n\n你卡在第幾關？\n\nNine hits in a row, and most people remember about six 🕺 The trick is grouping by threes: left, middle, right. In a match, too, don't plan one ball. Plan a pattern.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "球砸了九格，用手指照順序點一遍。一般人大約記得住六個。\n\n你卡在第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -296,5 +302,10 @@
    "五關的順序（左上是 1，右下是 9）：1 5 9；9 4 2 7；5 3 7 1 6；2 9 4 3 8 1；1 3 8 4 6 2 7 9 5",
    "本片設定"
   ]
- ]
+ ],
+ "zh": "076a9286de6ff915493d7bed3f63e7620aa2f09d",
+ "en": {
+  "title": "Nine squares hit. Remember the order?",
+  "ig": "Nine hits in a row, and most people remember about six 🕺 The trick is grouping by threes: left, middle, right. In a match, too, don't plan one ball. Plan a pattern."
+ }
 }

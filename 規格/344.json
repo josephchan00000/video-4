@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four balls at once. Which lands first?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "同時打，誰先落地？",
-   "y": null
+   "y": null,
+   "en": "Hit together. Who lands first?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不是最快的先落地，",
-   "y": null
+   "y": null,
+   "en": "The fastest one doesn't land first."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "是飛最低的那顆。",
-   "y": null
+   "y": null,
+   "en": "The lowest one does."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "等等，還有一顆。",
-   "y": null
+   "y": null,
+   "en": "Wait, there's one more."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 3.25,
    "words": 11,
    "text": "打到五公尺高，多一點二秒。",
-   "y": null
+   "y": null,
+   "en": "Five meters high buys you 1.2 more seconds."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "來不及的時候，打高。",
-   "y": null
+   "y": null,
+   "en": "When you're late, hit it high."
   }
  ],
  "labels": [
@@ -845,7 +852,7 @@
    58.5
   ]
  ],
- "ig": "四顆球同時打出去，哪一顆先落地？🏇\n\nA、B、C、D，每一關先押一個，再看答案。\n\n很多人都押最快的那顆。\n可是從第二關開始，最快的一次都沒贏。\n\n先落地的，每一次都是飛得最低的那顆。\n\n打球就能用：你被拉到場外、來不及回位，別硬打快。\n打高一點，打到五公尺高，球在空中會多 1.2 秒，剛好讓你走回中間。\n\n你五關對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "四顆球同時打出去，哪一顆先落地？🏇\n\nA、B、C、D，每一關先押一個，再看答案。\n\n很多人都押最快的那顆。\n可是從第二關開始，最快的一次都沒贏。\n\n先落地的，每一次都是飛得最低的那顆。\n\n打球就能用：你被拉到場外、來不及回位，別硬打快。\n打高一點，打到五公尺高，球在空中會多 1.2 秒，剛好讓你走回中間。\n\n你五關對了幾關？\n\nMost people bet on the fastest ball. After round one it never wins: the lowest one always lands first 🏇 Out of position? Hit it high. Five meters up buys you 1.2 extra seconds to get back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🏇\n\n四顆球同時出發，哪顆先落地？\n很多人押最快的，結果是飛最低的那顆。\n\n所以來不及回位的時候，打高。球在空中多 1.2 秒，夠你走回來。\n\n你五關對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -864,5 +871,10 @@
    "遲到的那顆球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "076a9286de6ff915493d7bed3f63e7620aa2f09d",
+ "en": {
+  "title": "Four balls at once. Which lands first?",
+  "ig": "Most people bet on the fastest ball. After round one it never wins: the lowest one always lands first 🏇 Out of position? Hit it high. Five meters up buys you 1.2 extra seconds to get back."
+ }
 }
