@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Fried chicken 30 minutes before a match?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1410,
     1490
-   ]
+   ],
+   "en": "Your stomach is a rice cooker."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1401,
     1498
-   ]
+   ],
+   "en": "Whatever goes in takes time."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1413,
     1486
-   ]
+   ],
+   "en": "Fried chicken, 30 minutes before the match."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1401,
     1498
-   ]
+   ],
+   "en": "You're on court. It's still cooking."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1406,
     1493
-   ]
+   ],
+   "en": "Three hours before: rice or pasta."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1410,
     1490
-   ]
+   ],
+   "en": "In the last hour: one banana."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1399,
     1501
-   ]
+   ],
+   "en": "Right on time. Play!"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1410,
     1490
-   ]
+   ],
+   "en": "One's still cooking. One's fully charged."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1406,
     1493
-   ]
+   ],
+   "en": "Greasy food digests slowly. Skip it."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1401,
     1498
-   ]
+   ],
+   "en": "An empty stomach is no good either."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1399,
     1501
-   ]
+   ],
+   "en": "Nothing in the pot."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1102,
     1481
-   ]
+   ],
+   "en": "Today: count back three hours."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1399,
     1501
-   ]
+   ],
+   "en": "Play at five? Eat at two."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1399,
     1501
-   ]
+   ],
+   "en": "Let's eat!"
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     1401,
     1498
-   ]
+   ],
+   "en": "Now wait three hours."
   }
  ],
  "labels": [
@@ -440,7 +456,7 @@
    52.92
   ]
  ],
- "ig": "比賽前半小時才吃炸雞，上場的時候它還在煮🍗\n\n把肚子想成一個電鍋，東西放進去，要等。\n\n三小時前：吃飯或麵，少油。\n一小時內：補一根香蕉。\n空著肚子上場也不行，鍋子裡沒東西。\n\n今天就先算好：五點打，兩點吃飯，四點半一根香蕉。\n\n第一次別在比賽那天試，先找個練球日吃吃看。\n\n你比賽前都吃什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽飲食",
+ "ig": "比賽前半小時才吃炸雞，上場的時候它還在煮🍗\n\n把肚子想成一個電鍋，東西放進去，要等。\n\n三小時前：吃飯或麵，少油。\n一小時內：補一根香蕉。\n空著肚子上場也不行，鍋子裡沒東西。\n\n今天就先算好：五點打，兩點吃飯，四點半一根香蕉。\n\n第一次別在比賽那天試，先找個練球日吃吃看。\n\n你比賽前都吃什麼？\n\nYour stomach is a rice cooker: whatever you put in needs time 🍚 Rice or pasta three hours before, a banana in the last hour, and save the fried chicken for after.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #比賽飲食",
  "threads": "你的肚子是一個電鍋🍚\n\n半小時前才丟炸雞進去，上場它還在煮。\n三小時前放飯，一小時內補香蕉，開打的時候剛好跳起來。\n\n五點打，就兩點吃。\n\n你比賽前都吃什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -463,5 +479,10 @@
    "肚子是電鍋、香蕉跳進鍋子",
    "比喻和劇情"
   ]
- ]
+ ],
+ "zh": "5e1ace63abced9921a4318e0ef8333fa1d313be5",
+ "en": {
+  "title": "Fried chicken 30 minutes before a match?",
+  "ig": "Your stomach is a rice cooker: whatever you put in needs time 🍚 Rice or pasta three hours before, a banana in the last hour, and save the fried chicken for after."
+ }
 }

@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two double faults in a row. Now what?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "雙誤，連兩次。",
-   "y": null
+   "y": null,
+   "en": "Two double faults in a row."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拉起來，再繞一圈。",
-   "y": null
+   "y": null,
+   "en": "Pull up and go around again."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "y": [
     259,
     315
-   ]
+   ],
+   "en": "​  ​"
   },
   {
    "t": [
@@ -116,7 +120,8 @@
    "y": [
     321,
     377
-   ]
+   ],
+   "en": "​  ​"
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "need": 1.8,
    "words": 4,
    "text": "不瞄邊線，",
-   "y": null
+   "y": null,
+   "en": "Don't aim for the lines."
   },
   {
    "t": [
@@ -138,7 +144,8 @@
    "need": 2.25,
    "words": 7,
    "text": "瞄發球區正中間。",
-   "y": null
+   "y": null,
+   "en": "Aim for the middle of the box."
   },
   {
    "t": [
@@ -149,7 +156,8 @@
    "need": 2.25,
    "words": 7,
    "text": "放慢推，球下不來。",
-   "y": null
+   "y": null,
+   "en": "Push it slowly and it won't drop in."
   },
   {
    "t": [
@@ -163,7 +171,8 @@
    "y": [
     445,
     501
-   ]
+   ],
+   "en": "​  ​"
   },
   {
    "t": [
@@ -174,7 +183,8 @@
    "need": 2.75,
    "words": 9,
    "text": "能進的角度，大約兩倍。",
-   "y": null
+   "y": null,
+   "en": "About twice the margin."
   },
   {
    "t": [
@@ -185,7 +195,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天練十顆這一種。",
-   "y": null
+   "y": null,
+   "en": "Today: hit ten of these."
   },
   {
    "t": [
@@ -196,7 +207,8 @@
    "need": 3.0,
    "words": 10,
    "text": "各位旅客，我們再試一次。",
-   "y": null
+   "y": null,
+   "en": "Folks, we'll be trying that again."
   }
  ],
  "labels": [
@@ -250,7 +262,7 @@
    46.79
   ]
  ],
- "ig": "雙誤，連兩次。下一顆怎麼發？✈️\n\n飛機沒降好，就拉起來再繞一圈，不丟臉。發球也是。\n\n重飛檢查表：\n☑ 吐一口氣\n☑ 多彈兩下\n☑ 瞄發球區正中間，不瞄邊線\n☑ 拍子照樣揮快，只是多轉一點\n\n放慢推，球上得去、下不來。\n揮快又有轉，能進的角度大約變兩倍。\n\n今天就練十顆這一種，先不管速度。\n\n你雙誤以後，第一件事會做什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "雙誤，連兩次。下一顆怎麼發？✈️\n\n飛機沒降好，就拉起來再繞一圈，不丟臉。發球也是。\n\n重飛檢查表：\n☑ 吐一口氣\n☑ 多彈兩下\n☑ 瞄發球區正中間，不瞄邊線\n☑ 拍子照樣揮快，只是多轉一點\n\n放慢推，球上得去、下不來。\n揮快又有轉，能進的角度大約變兩倍。\n\n今天就練十顆這一種，先不管速度。\n\n你雙誤以後，第一件事會做什麼？\n\nWhen a landing goes wrong, pilots pull up and go around. Do the same after two double faults ✈️ Breathe out, bounce it twice more, aim for the middle, swing fast with more spin.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "雙誤連兩次，不要硬降，拉起來再繞一圈✈️\n\n吐一口氣，多彈兩下，\n瞄發球區正中間，\n拍子照樣揮快，只是多轉一點。\n\n放慢推，球反而下不來。\n\n你雙誤以後，第一件事會做什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -265,5 +277,10 @@
    "吐氣、彈球",
    "PlayYourCourt〈How to develop a great second serve〉：一次深呼吸、彈兩三下、每次一樣"
   ]
- ]
+ ],
+ "zh": "5e1ace63abced9921a4318e0ef8333fa1d313be5",
+ "en": {
+  "title": "Two double faults in a row. Now what?",
+  "ig": "When a landing goes wrong, pilots pull up and go around. Do the same after two double faults ✈️ Breathe out, bounce it twice more, aim for the middle, swing fast with more spin."
+ }
 }
