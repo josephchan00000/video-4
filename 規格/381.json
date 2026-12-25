@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball right at your body? Do this"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Excuse me, coming through!"
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1377,
     1490
-   ]
+   ],
+   "en": "Too late to dodge. All tangled up."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1374,
     1493
-   ]
+   ],
+   "en": "A ball at your belly does the same."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1377,
     1490
-   ]
+   ],
+   "en": "Forehand: your elbow has no room."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     284,
     1485
-   ]
+   ],
+   "en": "Your real center is your racket hand."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     739,
     1497
-   ]
+   ],
+   "en": "The backhand covers 70 percent."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1384,
     1483
-   ]
+   ],
+   "en": "One small step to your racket side."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Don't swing. Just block."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "Step aside, block."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "Again. And again."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1367,
     1500
-   ]
+   ],
+   "en": "Later, he joined in too."
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Excuse me, excuse me."
   }
  ],
  "labels": [
@@ -288,7 +301,7 @@
    51.04
   ]
  ],
- "ig": "球往身體打過來，手就打結，對吧？\n\n因為你的中間不是肚臍，是拿拍的那隻手。\n往拿拍那邊讓一小步，把反拍立在身體前面，不用揮，它自己會彈回去。\n\n菜市場的菜籃車也是這樣躲的。\n\n你被追身球打過哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球",
+ "ig": "球往身體打過來，手就打結，對吧？\n\n因為你的中間不是肚臍，是拿拍的那隻手。\n往拿拍那邊讓一小步，把反拍立在身體前面，不用揮，它自己會彈回去。\n\n菜市場的菜籃車也是這樣躲的。\n\n你被追身球打過哪裡？\n\nBalls at your body jam you because your real center is your racket hand 🛒 Take a small step to that side, put the backhand in front, and just block.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球",
  "threads": "球往身體來，正拍一定卡，因為手肘沒地方去。\n\n往拿拍那邊讓一小步，用反拍擋。不用揮。\n\n跟早市躲菜籃車一模一樣。\n\n你都往哪邊躲？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -311,5 +324,10 @@
    "後來他也加入了",
    "劇情"
   ]
- ]
+ ],
+ "zh": "87d2d00de067fb938c70d54246781089bf13067a",
+ "en": {
+  "title": "Ball right at your body? Do this",
+  "ig": "Balls at your body jam you because your real center is your racket hand 🛒 Take a small step to that side, put the backhand in front, and just block."
+ }
 }
