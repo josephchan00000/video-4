@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is it going out? Dare to let it go?"
   },
   {
    "t": [
@@ -97,7 +98,8 @@
    "need": 2.75,
    "words": 9,
    "text": "過門那一刻：讓，還是打？",
-   "y": null
+   "y": null,
+   "en": "At the gate: leave it, or hit it?"
   },
   {
    "t": [
@@ -163,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "放掉的球，在這裡領。",
-   "y": null
+   "y": null,
+   "en": "Pick up the balls you let go here."
   },
   {
    "t": [
@@ -174,7 +177,8 @@
    "need": 2.25,
    "words": 7,
    "text": "又高又平，讓它走。",
-   "y": null
+   "y": null,
+   "en": "High and flat? Let it go."
   },
   {
    "t": [
@@ -188,7 +192,8 @@
    "y": [
     891,
     980
-   ]
+   ],
+   "en": "Flat and above your shoulder: mostly out."
   }
  ],
  "labels": [
@@ -274,7 +279,7 @@
    42.79
   ]
  ],
- "ig": "你站在網前，球飛過來了：讓它過，還是打下來？\n\n五顆球，過安檢門那一刻停住。先選好，再看它落在哪。\n第一顆差兩公尺，最後一顆只差三公分。\n\n球路全部是算出來的真球路，空氣阻力和旋轉都有。\n\n有一條線可以記：又高又平的球，讓它走。\n時速 110 公里的平球，過網前如果高過肩膀，多半會自己出去。看起來很高、但是往下彎的，就要小心，會掉進來。\n\n今天就練：站網前，先喊「讓」或「打」，再看它落在哪。\n\n你對幾顆？最後那顆你選什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "你站在網前，球飛過來了：讓它過，還是打下來？\n\n五顆球，過安檢門那一刻停住。先選好，再看它落在哪。\n第一顆差兩公尺，最後一顆只差三公分。\n\n球路全部是算出來的真球路，空氣阻力和旋轉都有。\n\n有一條線可以記：又高又平的球，讓它走。\n時速 110 公里的平球，過網前如果高過肩膀，多半會自己出去。看起來很高、但是往下彎的，就要小心，會掉進來。\n\n今天就練：站網前，先喊「讓」或「打」，再看它落在哪。\n\n你對幾顆？最後那顆你選什麼？\n\nYou're at the net and here it comes. Hit it or let it go? 🛂 The first one is two meters out, the last one three centimeters. One rule helps: if it's flat and above your shoulder, it's probably going out.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰\n\n球過安檢門那一刻：讓它過，還是打下來？\n最後一顆只差三公分。\n\n忍住不打，也是一種分數。\n\n你對幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -289,5 +294,10 @@
    "底線算界內",
    "ITF 網球規則：球碰到線就算界內；底線離網 11.885 公尺"
   ]
- ]
+ ],
+ "zh": "8abb921338b2326f047e950805f7039b8792ed6d",
+ "en": {
+  "title": "Is it going out? Dare to let it go?",
+  "ig": "You're at the net and here it comes. Hit it or let it go? 🛂 The first one is two meters out, the last one three centimeters. One rule helps: if it's flat and above your shoulder, it's probably going out."
+ }
 }
