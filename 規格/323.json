@@ -4,12 +4,12 @@
  "ep": 138,
  "cap": 2,
  "color": "#00F0FF",
- "name": "發球是傳球_第三拍才是灌籃",
- "file": "影片/323_發球是傳球_第三拍才是灌籃.mp4",
- "cover": "首圖/323_發球是傳球_第三拍才是灌籃.jpg",
- "music": "音軌/323_發球是傳球_第三拍才是灌籃_音樂.m4a",
- "sfx": "音軌/323_發球是傳球_第三拍才是灌籃_音效.m4a",
- "key": "誰來灌籃",
+ "name": "發球只是助攻_下一拍才得分",
+ "file": "影片/323_發球只是助攻_下一拍才得分.mp4",
+ "cover": "首圖/323_發球只是助攻_下一拍才得分.jpg",
+ "music": "音軌/323_發球只是助攻_下一拍才得分_音樂.m4a",
+ "sfx": "音軌/323_發球只是助攻_下一拍才得分_音效.m4a",
+ "key": "下一拍才得分",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "發球是傳球／誰來灌籃？",
+   "text": "發球只是助攻／下一拍才得分",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The serve just sets up your next shot"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1379,
     1480
-   ]
+   ],
+   "en": "An alley-oop: one guy passes,"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "one guy dunks."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     603,
     1484
-   ]
+   ],
+   "en": "Your serve is the pass."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Serve wide to pull him off the court."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Now this side is open."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1389,
     1474
-   ]
+   ],
+   "en": "Second shot: slam it into the open side."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1384,
     1479
-   ]
+   ],
+   "en": "Admire your serve, and you're late."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "Serve, then get set right away."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     419,
     1479
-   ]
+   ],
+   "en": "Make that second shot a forehand."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     364,
     479
-   ]
+   ],
+   "en": "Practice this today"
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     518,
     1468
-   ]
+   ],
+   "en": "Serve plus forehand is one set. Do ten."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1356,
     1507
-   ]
+   ],
+   "en": "Two shots, one set."
   }
  ],
  "labels": [
@@ -332,7 +345,7 @@
    48.29
   ]
  ],
- "ig": "發球不用自己得分。它是傳球，下一拍才是灌籃。\n\n先發外角，把對手拉到場外，另一邊就空了。他打回來，你用正拍灌進空的那一邊。\n\n重點在中間那半秒：發完不要站著欣賞，落地就站好，準備打第二下。\n\n男子職業比賽裡，發完球第一拍用正拍打，贏下那一分的比例是 57.5%，用反拍是 50.9%。\n\n今天就練這個：發球加正拍算一組，打十組。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
+ "ig": "發球不用自己得分。它是傳球，下一拍才是灌籃。\n\n先發外角，把對手拉到場外，另一邊就空了。他打回來，你用正拍灌進空的那一邊。\n\n重點在中間那半秒：發完不要站著欣賞，落地就站好，準備打第二下。\n\n男子職業比賽裡，發完球第一拍用正拍打，贏下那一分的比例是 57.5%，用反拍是 50.9%。\n\n今天就練這個：發球加正拍算一組，打十組。\n\nYour serve doesn't have to win the point. It's the pass, and the next shot is the dunk 🏀 Serve wide, get set as soon as you land, then hit a forehand into the open side. Today: ten sets.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #網球教學",
  "threads": "發球是傳球，第二下才是灌籃。\n\n發完在那邊欣賞自己的，球都從你頭上過去了。\n\n兩拍，一組。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -351,5 +364,10 @@
    "「十組」是練習建議，不是規定",
    "說明"
   ]
- ]
+ ],
+ "zh": "c29e7009a52f6e0b663272257d2c01084a8e9fd0",
+ "en": {
+  "title": "The serve just sets up your next shot",
+  "ig": "Your serve doesn't have to win the point. It's the pass, and the next shot is the dunk 🏀 Serve wide, get set as soon as you land, then hit a forehand into the open side. Today: ten sets."
+ }
 }
