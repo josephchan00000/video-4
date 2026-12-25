@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Count his bounces. He forgot one thing"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "數青蛙拍了幾下。",
-   "y": null
+   "y": null,
+   "en": "Count the frog's bounces."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 2,
    "text": "五下。",
-   "y": null
+   "y": null,
+   "en": "Five."
   },
   {
    "t": [
@@ -94,7 +97,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二關，只數青蛙。",
-   "y": null
+   "y": null,
+   "en": "Level 2: count only the frog."
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "need": 1.8,
    "words": 2,
    "text": "六下。",
-   "y": null
+   "y": null,
+   "en": "Six."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "need": 1.8,
    "words": 2,
    "text": "七下。",
-   "y": null
+   "y": null,
+   "en": "Seven."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "need": 2.0,
    "words": 6,
    "text": "有一下是假的。",
-   "y": null
+   "y": null,
+   "en": "One of them was fake."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "need": 1.8,
    "words": 2,
    "text": "九下。",
-   "y": null
+   "y": null,
+   "en": "Nine."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "need": 2.0,
    "words": 6,
    "text": "終於要發球了。",
-   "y": null
+   "y": null,
+   "en": "Finally, he's going to serve."
   },
   {
    "t": [
@@ -193,7 +202,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他忘了帶球拍。",
-   "y": null
+   "y": null,
+   "en": "He forgot his racket."
   },
   {
    "t": [
@@ -204,7 +214,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這是開燈的按鈕。",
-   "y": null
+   "y": null,
+   "en": "It works like an \"on\" switch."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "need": 3.0,
    "words": 10,
    "text": "兩分之間，最多二十五秒。",
-   "y": null
+   "y": null,
+   "en": "You get 25 seconds between points."
   },
   {
    "t": [
@@ -226,7 +238,8 @@
    "need": 3.0,
    "words": 10,
    "text": "幾下都可以，每次要一樣。",
-   "y": null
+   "y": null,
+   "en": "Any number works. Keep it the same."
   }
  ],
  "labels": [],
@@ -252,7 +265,7 @@
    41.92
   ]
  ],
- "ig": "他發球前，一共拍了幾下？\n\n只要數青蛙就好，旁邊的人很會搗蛋。\n第四關有一下是假的，第五關有二十個人一起拍。\n\n其實拍幾下都沒關係，重要的是每次都一樣。那是給自己開燈的按鈕：拍完，就開始。\n只是別拍太久，兩分之間最多二十五秒。\n\n你數到第幾關就亂了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他發球前，一共拍了幾下？\n\n只要數青蛙就好，旁邊的人很會搗蛋。\n第四關有一下是假的，第五關有二十個人一起拍。\n\n其實拍幾下都沒關係，重要的是每次都一樣。那是給自己開燈的按鈕：拍完，就開始。\n只是別拍太久，兩分之間最多二十五秒。\n\n你數到第幾關就亂了？\n\nHow many times did the frog bounce it? Ignore everyone else on stage 🐸 Any number of bounces is fine. Just make it the same every time, so your body knows it's time to serve.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "只數青蛙，看他發球前拍了幾下。\n\n第四關有一下是假的，我就是在那裡數錯。\n\n拍幾下都可以，每次一樣就好。\n\n你發球前都拍幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -271,5 +284,10 @@
    "像開燈的按鈕、忘了帶球拍",
    "比喻、劇情"
   ]
- ]
+ ],
+ "zh": "8f5ae830b64f64585546481f37c8ab3b1e155a0b",
+ "en": {
+  "title": "Count his bounces. He forgot one thing",
+  "ig": "How many times did the frog bounce it? Ignore everyone else on stage 🐸 Any number of bounces is fine. Just make it the same every time, so your body knows it's time to serve."
+ }
 }
