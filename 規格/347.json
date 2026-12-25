@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is the louder ball really faster?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "選快的那一顆。",
-   "y": null
+   "y": null,
+   "en": "Pick the faster one."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第二顆！",
-   "y": null
+   "y": null,
+   "en": "The second one!"
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第一顆！",
-   "y": null
+   "y": null,
+   "en": "The first one!"
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第一顆！",
-   "y": null
+   "y": null,
+   "en": "The first one!"
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第二顆！",
-   "y": null
+   "y": null,
+   "en": "The second one!"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "一樣快！",
-   "y": null
+   "y": null,
+   "en": "Same speed!"
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第二顆，只是比較大聲。",
-   "y": null
+   "y": null,
+   "en": "The second one was just louder."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這位，也很大聲。",
-   "y": null
+   "y": null,
+   "en": "This guy's pretty loud, too."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 3.0,
    "words": 10,
    "text": "看它過網到落地，花多久。",
-   "y": null
+   "y": null,
+   "en": "Time it from the net to the bounce."
   },
   {
    "t": [
@@ -215,7 +225,8 @@
    "need": 2.0,
    "words": 6,
    "text": "大聲，不等於快。",
-   "y": null
+   "y": null,
+   "en": "Loud doesn't mean fast."
   }
  ],
  "labels": [
@@ -316,7 +327,7 @@
    52.25
   ]
  ],
- "ig": "兩顆發球一前一後，哪一顆比較快？\n\n差四十公里 → 二十 → 十 → 五 → 最後一關。\n先選好，再看測速。\n\n最後那一關，如果你選第二顆，你是被耳朵騙的。\n研究也發現：同樣的球，有擊球聲的時候，大家會覺得比較快。\n\n下次接發球，別聽它多大聲。\n看它過網到落地，花多久。\n\n你是第幾關選錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "兩顆發球一前一後，哪一顆比較快？\n\n差四十公里 → 二十 → 十 → 五 → 最後一關。\n先選好，再看測速。\n\n最後那一關，如果你選第二顆，你是被耳朵騙的。\n研究也發現：同樣的球，有擊球聲的時候，大家會覺得比較快。\n\n下次接發球，別聽它多大聲。\n看它過網到落地，花多久。\n\n你是第幾關選錯的？\n\nTwo serves, one after the other. Which one is faster? 🐢 The gap goes from 40 km/h down to 5, and then comes the last level. If you picked the second ball there, your ears fooled you. When you return a serve, don't go by the sound. Watch how long it takes from the net to the bounce. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰\n\n兩顆發球，選快的那一顆。\n差四十公里、二十、十、五……最後一關你一定會懷疑人生。\n\n提示：開聲音玩。\n\n你錯在第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -339,5 +350,10 @@
    "過網到落地的秒數",
    "同一個算法：時速 100 與 140 的兩顆，數字由程式算出來直接顯示"
   ]
- ]
+ ],
+ "zh": "2e326a42a7ee9be38c4c639796dfa0cff0bad8fc",
+ "en": {
+  "title": "Is the louder ball really faster?",
+  "ig": "Two serves, one after the other. Which one is faster? 🐢 The gap goes from 40 km/h down to 5, and then comes the last level. If you picked the second ball there, your ears fooled you. When you return a serve, don't go by the sound. Watch how long it takes from the net to the bounce. Which level got you?"
+ }
 }
