@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold the screen. Can you hit dead center?"
   },
   {
    "t": [
@@ -72,7 +73,8 @@
    "y": [
     1618,
     1666
-   ]
+   ],
+   "en": "Hold the screen and the ball stops."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停在甜區，中大獎。",
-   "y": null
+   "y": null,
+   "en": "Stop in the sweet spot for the big prize."
   },
   {
    "t": [
@@ -149,7 +152,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你按了暫停。",
-   "y": null
+   "y": null,
+   "en": "You hit pause."
   },
   {
    "t": [
@@ -160,7 +164,8 @@
    "need": 1.8,
    "words": 4,
    "text": "老闆沒有。",
-   "y": null
+   "y": null,
+   "en": "The owner didn't."
   },
   {
    "t": [
@@ -171,7 +176,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球黏在線上，只有這麼久。",
-   "y": null
+   "y": null,
+   "en": "This is how long it's on the strings."
   },
   {
    "t": [
@@ -185,7 +191,8 @@
    "y": [
     369,
     471
-   ]
+   ],
+   "en": "Cut across it and you get an instant."
   },
   {
    "t": [
@@ -199,7 +206,8 @@
    "y": [
     369,
     471
-   ]
+   ],
+   "en": "Go along it: plenty of time."
   },
   {
    "t": [
@@ -210,7 +218,8 @@
    "need": 2.75,
    "words": 9,
    "text": "現在再按，怎麼停都中。",
-   "y": null
+   "y": null,
+   "en": "Press now and you can't miss."
   },
   {
    "t": [
@@ -221,7 +230,8 @@
    "need": 3.0,
    "words": 10,
    "text": "不用剛剛好，路線對就好。",
-   "y": null
+   "y": null,
+   "en": "Forget perfect timing. Get the path right."
   }
  ],
  "labels": [
@@ -293,7 +303,7 @@
    58.29
   ]
  ],
- "ig": "按住螢幕，球就會停。\n停在甜區，大獎你的🧸\n\n一共五關，越來越快。\n最後一關，甜區只有兩格畫面。\n\n小心老闆。你按了暫停，他沒有。\n\n打球其實更難：球黏在拍線上只有大約 0.005 秒，\n沒有人抓得到那一刻。\n\n所以不要去抓那一刻。\n讓拍子順著球要去的方向，走長一點，\n早一點、晚一點都還打得到。\n\n下次練習：打完以後，拍子再往目標送一顆球的距離，才收拍。\n\n你停到第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "按住螢幕，球就會停。\n停在甜區，大獎你的🧸\n\n一共五關，越來越快。\n最後一關，甜區只有兩格畫面。\n\n小心老闆。你按了暫停，他沒有。\n\n打球其實更難：球黏在拍線上只有大約 0.005 秒，\n沒有人抓得到那一刻。\n\n所以不要去抓那一刻。\n讓拍子順著球要去的方向，走長一點，\n早一點、晚一點都還打得到。\n\n下次練習：打完以後，拍子再往目標送一顆球的距離，才收拍。\n\n你停到第幾關？\n\nHold the screen to stop the ball in the sweet spot 🧸 Watch the owner, he doesn't pause when you do. A real ball is on the strings for about 0.005 seconds, so don't chase that instant. Swing along the ball's path.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "按住螢幕，停在甜區就中獎🎯\n\n最後一關，甜區只有兩格畫面。\n然後小心老闆，你暫停了他沒有。\n\n打球更誇張，球黏在線上只有 0.005 秒。\n所以別抓那一刻，讓拍子順著球的路走長一點就好。\n\n你停到第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -316,5 +326,10 @@
    "老闆偷挪球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "6bd41729806bda58cdd7f46b5ac87b46af541ec6",
+ "en": {
+  "title": "Hold the screen. Can you hit dead center?",
+  "ig": "Hold the screen to stop the ball in the sweet spot 🧸 Watch the owner, he doesn't pause when you do. A real ball is on the strings for about 0.005 seconds, so don't chase that instant. Swing along the ball's path."
+ }
 }

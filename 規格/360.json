@@ -98,7 +98,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't look, just listen. Is he coming?"
   },
   {
    "t": [
@@ -109,7 +110,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不能回頭，用聽的。",
-   "y": null
+   "y": null,
+   "en": "No looking back. Use your ears."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他衝上來了。",
-   "y": null
+   "y": null,
+   "en": "He's rushing the net."
   },
   {
    "t": [
@@ -153,7 +156,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他沒有過來。",
-   "y": null
+   "y": null,
+   "en": "He stayed back."
   },
   {
    "t": [
@@ -175,7 +179,8 @@
    "need": 1.8,
    "words": 5,
    "text": "回音騙你的。",
-   "y": null
+   "y": null,
+   "en": "The echo fooled you."
   },
   {
    "t": [
@@ -197,7 +202,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他還往後退。",
-   "y": null
+   "y": null,
+   "en": "He even backed up."
   },
   {
    "t": [
@@ -219,7 +225,8 @@
    "need": 1.8,
    "words": 4,
    "text": "原地踏步。",
-   "y": null
+   "y": null,
+   "en": "He was running in place."
   },
   {
    "t": [
@@ -230,7 +237,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他追這麼久，",
-   "y": null
+   "y": null,
+   "en": "All that chasing,"
   },
   {
    "t": [
@@ -241,7 +249,8 @@
    "need": 2.0,
    "words": 6,
    "text": "只是要還你球。",
-   "y": null
+   "y": null,
+   "en": "just to give your ball back."
   },
   {
    "t": [
@@ -252,7 +261,8 @@
    "need": 3.25,
    "words": 11,
    "text": "腳步越來越大聲，再吊一顆。",
-   "y": null
+   "y": null,
+   "en": "Steps getting louder? Lob again."
   },
   {
    "t": [
@@ -263,7 +273,8 @@
    "need": 2.5,
    "words": 8,
    "text": "沒有變大聲，就打深。",
-   "y": null
+   "y": null,
+   "en": "Not getting louder? Hit it deep."
   },
   {
    "t": [
@@ -274,7 +285,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看不到的時候，用聽的。",
-   "y": null
+   "y": null,
+   "en": "When you can't see, listen."
   }
  ],
  "labels": [],
@@ -300,7 +312,7 @@
    37.92
   ]
  ],
- "ig": "不能回頭，他有沒有衝上來？\n打開聲音，用聽的。（沒開聲音也能玩，看耳朵旁邊那排格子。）\n\n你在追一顆高吊球，背對球場，看不到對手。\n只剩他的腳步。\n\n越來越大聲：他衝上網了，再吊一顆。\n沒有變大聲：他還在後面，打深一點，先把自己救回來。\n\n小心回音、觀眾，還有原地踏步的。\n\n你是第幾關聽錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "不能回頭，他有沒有衝上來？\n打開聲音，用聽的。（沒開聲音也能玩，看耳朵旁邊那排格子。）\n\n你在追一顆高吊球，背對球場，看不到對手。\n只剩他的腳步。\n\n越來越大聲：他衝上網了，再吊一顆。\n沒有變大聲：他還在後面，打深一點，先把自己救回來。\n\n小心回音、觀眾，還有原地踏步的。\n\n你是第幾關聽錯的？\n\nYou're chasing a lob with your back to the net. Is he coming in? Sound on, no looking back 🐺 Louder steps mean he's rushing the net, so lob again. If they don't get louder, he's still back, so go deep.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "不能回頭，他有沒有衝上來？\n\n兔子在追球，後面是狼人。\n五關，只能用聽的。\n\n結果他追那麼久，只是要還你球。\n\n你聽錯幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -319,5 +331,10 @@
    "狼人要還球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2e326a42a7ee9be38c4c639796dfa0cff0bad8fc",
+ "en": {
+  "title": "Don't look, just listen. Is he coming?",
+  "ig": "You're chasing a lob with your back to the net. Is he coming in? Sound on, no looking back 🐺 Louder steps mean he's rushing the net, so lob again. If they don't get louder, he's still back, so go deep."
+ }
 }
