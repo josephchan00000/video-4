@@ -3,12 +3,12 @@
  "series": "霓虹網球教室",
  "ep": 119,
  "color": "#00F0FF",
- "name": "低球_用膝蓋撿，不要用腰撿",
- "file": "影片/304_低球_用膝蓋撿，不要用腰撿.mp4",
- "cover": "首圖/304_低球_用膝蓋撿，不要用腰撿.jpg",
- "music": "音軌/304_低球_用膝蓋撿，不要用腰撿_音樂.m4a",
- "sfx": "音軌/304_低球_用膝蓋撿，不要用腰撿_音效.m4a",
- "key": "哪裡",
+ "name": "低球老是掛網_屁股往下坐",
+ "file": "影片/304_低球老是掛網_屁股往下坐.mp4",
+ "cover": "首圖/304_低球老是掛網_屁股往下坐.jpg",
+ "music": "音軌/304_低球老是掛網_屁股往下坐_音樂.m4a",
+ "sfx": "音軌/304_低球老是掛網_屁股往下坐_音效.m4a",
+ "key": "往下坐",
  "size": [
   1080,
   1920
@@ -69,11 +69,12 @@
    ],
    "need": 3.5,
    "words": 12,
-   "text": "球比膝蓋還低，／你彎的是哪裡？",
+   "text": "低球老是掛網？／屁股往下坐",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Low balls into the net? Sit down into it."
   },
   {
    "t": [
@@ -87,7 +88,8 @@
    "y": [
     1382,
     1478
-   ]
+   ],
+   "en": "\"Safety rule number one.\""
   },
   {
    "t": [
@@ -101,7 +103,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "Bend your back, and it spills."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Bend your knees, and not a drop is lost."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Low balls are the same."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     1377,
     1484
-   ]
+   ],
+   "en": "Bend at the waist, and the racket droops."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "The ball's at 30 cm. The net's at 91."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "y": [
     1382,
     1479
-   ]
+   ],
+   "en": "It still has to climb 61 centimeters."
   },
   {
    "t": [
@@ -185,7 +193,8 @@
    "y": [
     480,
     1486
-   ]
+   ],
+   "en": "Bend your knees. Keep the racket level."
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "And the ball climbs right over."
   },
   {
    "t": [
@@ -213,7 +223,8 @@
    "y": [
     1385,
     1474
-   ]
+   ],
+   "en": "Today, 10 balls: don't tip the bottle."
   },
   {
    "t": [
@@ -227,7 +238,8 @@
    "y": [
     1385,
     1474
-   ]
+   ],
+   "en": "\"Lift with your knees, not your back.\""
   }
  ],
  "labels": [
@@ -299,7 +311,7 @@
    52.08
   ]
  ],
- "ig": "本工地已連續 128 天，沒有人閃到腰。\n\n低球跟搬重物，是同一個姿勢。\n\n彎腰伸手，拍頭會垂下去，球就掛網。\n膝蓋彎下去，拍子放水平，球才爬得過去。\n\n球在 30 公分，網子中間 91.4 公分，還差 61 公分。\n\n今天練十顆低球：把自己當成一瓶打開的酒，一滴都不能倒出來。\n\n你上次閃到腰，是在撿什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #工安宣導",
+ "ig": "本工地已連續 128 天，沒有人閃到腰。\n\n低球跟搬重物，是同一個姿勢。\n\n彎腰伸手，拍頭會垂下去，球就掛網。\n膝蓋彎下去，拍子放水平，球才爬得過去。\n\n球在 30 公分，網子中間 91.4 公分，還差 61 公分。\n\n今天練十顆低球：把自己當成一瓶打開的酒，一滴都不能倒出來。\n\n你上次閃到腰，是在撿什麼？\n\n128 days on this site without a back injury 👷 A low ball is like lifting a heavy box. Bend at the waist, and the racket droops into the net. Bend your knees and keep the racket level, and the ball climbs over. Play ten low balls as if you were an open bottle. What did you lift when you last hurt your back?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #工安宣導",
  "threads": "低球不要用腰撿，用膝蓋撿。\n\n把自己當成一瓶打開的酒，彎腰就會倒出來。\n\n你上次閃到腰，是在撿什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -319,5 +331,10 @@
    "英國 HSE Good handling technique、美國 Texas TDI Lifting Techniques"
   ]
  ],
- "cap": 2
+ "cap": 2,
+ "zh": "988fea3a2e8e3eaa79eb43cd9d328b5de03bf72c",
+ "en": {
+  "title": "Low balls into the net? Sit down into it.",
+  "ig": "128 days on this site without a back injury 👷 A low ball is like lifting a heavy box. Bend at the waist, and the racket droops into the net. Bend your knees and keep the racket level, and the ball climbs over. Play ten low balls as if you were an open bottle. What did you lift when you last hurt your back?"
+ }
 }
