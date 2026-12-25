@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same swing, times three. Who's faking it?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只有一個，會放小球。",
-   "y": null
+   "y": null,
+   "en": "Only one is going to hit a drop shot."
   },
   {
    "t": [
@@ -86,7 +88,8 @@
    "y": [
     1174,
     1301
-   ]
+   ],
+   "en": "B: short backswing."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "y": [
     1174,
     1301
-   ]
+   ],
+   "en": "C: open racket face."
   },
   {
    "t": [
@@ -136,7 +140,8 @@
    "y": [
     1174,
     1301
-   ]
+   ],
+   "en": "A: the racket slows down."
   },
   {
    "t": [
@@ -161,7 +166,8 @@
    "y": [
     1174,
     1301
-   ]
+   ],
+   "en": "C: the grip changed."
   },
   {
    "t": [
@@ -186,7 +192,8 @@
    "y": [
     1174,
     1301
-   ]
+   ],
+   "en": "B: opened at the last moment."
   },
   {
    "t": [
@@ -197,7 +204,8 @@
    "need": 2.75,
    "words": 9,
    "text": "這顆球，沒有再站起來。",
-   "y": null
+   "y": null,
+   "en": "That ball did not get back up."
   },
   {
    "t": [
@@ -208,7 +216,8 @@
    "need": 1.8,
    "words": 1,
    "text": "十。",
-   "y": null
+   "y": null,
+   "en": "Ten."
   },
   {
    "t": [
@@ -219,7 +228,8 @@
    "need": 2.5,
    "words": 8,
    "text": "短、開、慢、換，四個破綻。",
-   "y": null
+   "y": null,
+   "en": "Short, open, slow, switch: four tells."
   },
   {
    "t": [
@@ -230,7 +240,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍面一打開，就往前跑。",
-   "y": null
+   "y": null,
+   "en": "Racket face opens? Run forward."
   }
  ],
  "labels": [
@@ -378,7 +389,7 @@
    41.79
   ]
  ],
- "ig": "三個人同時揮拍，只有一個要放小球。\n\nA、B、C，你選誰？先選好，再看答案。\n\n一共五關，破綻越來越小。\n\n小球的破綻就這四個：\n短：拉拍變短\n開：拍面先打開\n慢：拍子慢下來\n換：握拍換了\n\n看到一個，就先往前跑。\n\n你是第幾關開始猜錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三個人同時揮拍，只有一個要放小球。\n\nA、B、C，你選誰？先選好，再看答案。\n\n一共五關，破綻越來越小。\n\n小球的破綻就這四個：\n短：拉拍變短\n開：拍面先打開\n慢：拍子慢下來\n換：握拍換了\n\n看到一個，就先往前跑。\n\n你是第幾關開始猜錯的？\n\nThree players, same swing, and only one is about to hit a drop shot 🥊 The four tells: short backswing, open racket face, a racket that slows down, a changed grip. See one and start running.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：三個人一起打，哪一個要放小球？\n\n破綻只有四個：短、開、慢、換。\n拉拍短、拍面開、拍子慢、握拍換。\n\n看到一個就往前跑，不要等球過網。\n\n你五關對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -401,5 +412,10 @@
    "五關的答案 B、C、A、C、B",
    "每一關只有一個人的動作不一樣：拉拍 30%、拍面多開約 48 度、最後一段慢 48%、拍面多開約 33 度、最後才開約 26 度；其他兩個人只有很小的個人差別"
   ]
- ]
+ ],
+ "zh": "c29e7009a52f6e0b663272257d2c01084a8e9fd0",
+ "en": {
+  "title": "Same swing, times three. Who's faking it?",
+  "ig": "Three players, same swing, and only one is about to hit a drop shot 🥊 The four tells: short backswing, open racket face, a racket that slows down, a changed grip. See one and start running."
+ }
 }
