@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "24 rackets. Which has a broken string?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "二十四支，一支斷線。",
-   "y": null
+   "y": null,
+   "en": "Twenty-four rackets, one broken string."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一排，第四支。",
-   "y": null
+   "y": null,
+   "en": "Row 1, number 4."
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四排，第三支。",
-   "y": null
+   "y": null,
+   "en": "Row 4, number 3."
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二排，第四支。",
-   "y": null
+   "y": null,
+   "en": "Row 2, number 4."
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三排，第五支。",
-   "y": null
+   "y": null,
+   "en": "Row 3, number 5."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二排，第三支。",
-   "y": null
+   "y": null,
+   "en": "Row 2, number 3."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.0,
    "words": 6,
    "text": "寶劍說：交給我。",
-   "y": null
+   "y": null,
+   "en": "Sword said, \"Leave it to me.\""
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他全部剪了。",
-   "y": null
+   "y": null,
+   "en": "He cut every single one."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 2.75,
    "words": 9,
    "text": "斷一條，旁邊的還在拉。",
-   "y": null
+   "y": null,
+   "en": "One snaps, and the others keep pulling."
   },
   {
    "t": [
@@ -215,7 +225,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拍框會慢慢歪掉。",
-   "y": null
+   "y": null,
+   "en": "The frame slowly warps."
   },
   {
    "t": [
@@ -226,7 +237,8 @@
    "need": 2.25,
    "words": 7,
    "text": "斷一條，就先剪掉。",
-   "y": null
+   "y": null,
+   "en": "One string breaks? Cut them all out."
   }
  ],
  "labels": [
@@ -334,7 +346,7 @@
    48.08
   ]
  ],
- "ig": "二十四支球拍，只有一支斷了一條線。\n\n你幾秒找到？\n\n一共五關：正面、斜的、在轉、疊在一起，最後只剩影子。\n\n線斷了一條，旁邊的線還在拉。拍框受力不平均，放久了會慢慢歪掉。\n\n所以斷一條，就先從中間往外剪掉，再拿去重穿。\n\n你是第幾關找不到的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "二十四支球拍，只有一支斷了一條線。\n\n你幾秒找到？\n\n一共五關：正面、斜的、在轉、疊在一起，最後只剩影子。\n\n線斷了一條，旁邊的線還在拉。拍框受力不平均，放久了會慢慢歪掉。\n\n所以斷一條，就先從中間往外剪掉，再拿去重穿。\n\n你是第幾關找不到的？\n\n24 rackets, one broken string. How fast can you find it? 🗡️ When a string snaps, the rest keep pulling and can bend the frame. Cut them out from the middle, then get it restrung.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：二十四支球拍，哪一支斷線了？\n\n最後一關只給你看影子。\n\n順便說：線斷一條，別放著。其他的線還在拉，拍框會慢慢歪掉。先從中間往外剪掉，再拿去重穿。\n\n你找到幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -349,5 +361,10 @@
    "五關的答案",
    "程式抽的：第一排第四支、第四排第三支、第二排第四支、第三排第五支、第二排第三支；每一關只有一支少一條直線的中間一段"
   ]
- ]
+ ],
+ "zh": "0154f17946366ae592a436a39613933af849950b",
+ "en": {
+  "title": "24 rackets. Which has a broken string?",
+  "ig": "24 rackets, one broken string. How fast can you find it? 🗡️ When a string snaps, the rest keep pulling and can bend the frame. Cut them out from the middle, then get it restrung."
+ }
 }
