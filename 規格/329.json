@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always late? Fix your first step."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "Ball to your side. Which foot goes first?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1333,
     1423
-   ]
+   ],
+   "en": "Two stomps on the spot, and it's past you."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "The far foot pushes."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "The near foot opens."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Same second, one big step ahead."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Push sideways, not up."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Try this today"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Say \"push,\" then go."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1298,
     1457
-   ]
+   ],
+   "en": "Go."
   }
  ],
  "labels": [
@@ -337,7 +347,7 @@
    48.54
   ]
  ],
- "ig": "球在旁邊，第一步先動哪隻腳？⛸️\n\n最常見的錯：原地踩兩下，才出發。踩完，球就過去了。\n\n今天就練這個：\n👉 離球遠的那隻腳：往旁邊蹬\n👉 離球近的那隻腳：先打開\n往右就是左腳蹬、右腳開；往左就換邊。\n\n力氣是往旁邊的，不是往上的。\n在家裡就能練：站好、膝蓋彎一點，喊「蹬」，再出發。左右各十次。\n\n……出發。⛄\n\n你是蹬的，還是踩的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #步法",
+ "ig": "球在旁邊，第一步先動哪隻腳？⛸️\n\n最常見的錯：原地踩兩下，才出發。踩完，球就過去了。\n\n今天就練這個：\n👉 離球遠的那隻腳：往旁邊蹬\n👉 離球近的那隻腳：先打開\n往右就是左腳蹬、右腳開；往左就換邊。\n\n力氣是往旁邊的，不是往上的。\n在家裡就能練：站好、膝蓋彎一點，喊「蹬」，再出發。左右各十次。\n\n……出發。⛄\n\n你是蹬的，還是踩的？\n\nBall to your side: the far foot pushes, the near foot opens ⛸️ Don't stomp on the spot first. Practice at home: say \"push,\" then go, ten times each way. Do you push or stomp?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #步法",
  "threads": "老是慢半拍，不是你跑得慢，是第一步踩錯了。\n\n離球遠的那隻腳往旁邊蹬，近的那隻腳先打開。\n往右是左腳蹬，往左就換邊。\n\n原地踩兩下再出發的人，球已經過去了。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -352,5 +362,10 @@
    "往旁邊的第一步要用對側的腳蹬",
    "playyourcourt.com 步法訓練"
   ]
- ]
+ ],
+ "zh": "b2a0a4fed98b4e3f95922aeb6b85bb4ad45ac5d5",
+ "en": {
+  "title": "Always late? Fix your first step.",
+  "ig": "Ball to your side: the far foot pushes, the near foot opens ⛸️ Don't stomp on the spot first. Practice at home: say \"push,\" then go, ten times each way. Do you push or stomp?"
+ }
 }
