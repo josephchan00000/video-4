@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He hasn't hit it yet. Where's it going?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他發球，你來猜。",
-   "y": null
+   "y": null,
+   "en": "He serves. You guess."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 1.8,
    "words": 4,
    "text": "碰到球，停。",
-   "y": null
+   "y": null,
+   "en": "He touches the ball. Stop."
   },
   {
    "t": [
@@ -109,7 +112,8 @@
    "need": 2.0,
    "words": 6,
    "text": "早零點一秒，停。",
-   "y": null
+   "y": null,
+   "en": "0.1 seconds earlier. Stop."
   },
   {
    "t": [
@@ -131,7 +135,8 @@
    "need": 2.0,
    "words": 6,
    "text": "早零點二秒，停。",
-   "y": null
+   "y": null,
+   "en": "0.2 seconds earlier. Stop."
   },
   {
    "t": [
@@ -153,7 +158,8 @@
    "need": 2.0,
    "words": 6,
    "text": "早零點三秒，停。",
-   "y": null
+   "y": null,
+   "en": "0.3 seconds earlier. Stop."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球剛離手，停。",
-   "y": null
+   "y": null,
+   "en": "Just out of his hand. Stop."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 3.0,
    "words": 10,
    "text": "看兩樣：拋球，和拿拍的手。",
-   "y": null
+   "y": null,
+   "en": "Watch the toss and his racket hand."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 2.75,
    "words": 9,
    "text": "職業選手，只差七公分。",
-   "y": null
+   "y": null,
+   "en": "With pros, it's only a 7 cm difference."
   },
   {
    "t": [
@@ -208,7 +217,8 @@
    "need": 2.25,
    "words": 7,
    "text": "「他要發外角！外角！」",
-   "y": null
+   "y": null,
+   "en": "\"He's going wide! Wide!\""
   },
   {
    "t": [
@@ -219,7 +229,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他一拋球，就說出來了。",
-   "y": null
+   "y": null,
+   "en": "His toss gave it away."
   }
  ],
  "labels": [
@@ -284,7 +295,7 @@
    47.83
   ]
  ],
- "ig": "球還沒打，你猜得到他發哪裡嗎？\n\n中間、身體、外角，先選好，再看答案。\n\n一共五關，一關比一關早停。\n最後一關，球才剛離開他的手。\n\n打球也是這樣：等球飛過來才動，永遠慢一步。\n下次接發球，只看兩樣：他把球拋到哪、拿拍的那隻手往哪邊揮。\n\n職業選手發外角跟發中間，碰球的位置只差七公分。\n片子裡我放大了五倍，不然我自己也猜不到。\n\n你五關猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球還沒打，你猜得到他發哪裡嗎？\n\n中間、身體、外角，先選好，再看答案。\n\n一共五關，一關比一關早停。\n最後一關，球才剛離開他的手。\n\n打球也是這樣：等球飛過來才動，永遠慢一步。\n下次接發球，只看兩樣：他把球拋到哪、拿拍的那隻手往哪邊揮。\n\n職業選手發外角跟發中間，碰球的位置只差七公分。\n片子裡我放大了五倍，不然我自己也猜不到。\n\n你五關猜對幾關？\n\nHe hasn't hit the serve yet. Where is it going? 🎾 T, body or wide: pick before the answer. Every level stops earlier, and in the last one the ball has only just left his hand. Watch his toss and his racket hand. For pros the difference is just 7 cm (we made it five times bigger). How many did you guess?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：球還沒打，猜他發哪裡。\n\n五關，一關比一關早停。\n最後一關，球才剛離手。\n\n祕密在拋球，他一拋就說出來了。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -303,5 +314,10 @@
    "五關的答案",
    "外角、中間、外角、身體、中間；停的時間是碰到球、早 0.1、0.2、0.3、0.74 秒（球離手後 0.17 秒）"
   ]
- ]
+ ],
+ "zh": "e4269f67c4a8ff18a75c778edd22e0c773dddcea",
+ "en": {
+  "title": "He hasn't hit it yet. Where's it going?",
+  "ig": "He hasn't hit the serve yet. Where is it going? 🎾 T, body or wide: pick before the answer. Every level stops earlier, and in the last one the ball has only just left his hand. Watch his toss and his racket hand. For pros the difference is just 7 cm (we made it five times bigger). How many did you guess?"
+ }
 }
