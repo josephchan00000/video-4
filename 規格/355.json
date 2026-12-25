@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "From where you stand, is it out?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先選，再飛上去看。",
-   "y": null
+   "y": null,
+   "en": "Pick first. Then we fly up and check."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "旁邊這位參觀的人，",
-   "y": null
+   "y": null,
+   "en": "And this visitor next to you?"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……也是。",
-   "y": null
+   "y": null,
+   "en": "…Painted, too."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 3.0,
    "words": 10,
    "text": "空中的球，看起來比較遠。",
-   "y": null
+   "y": null,
+   "en": "A ball in the air looks farther away."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看不清楚，就算進。",
-   "y": null
+   "y": null,
+   "en": "Can't tell? Then it's in."
   }
  ],
  "labels": [
@@ -343,7 +349,7 @@
    51.08
   ]
  ],
- "ig": "從你這邊看，它出界了嗎？\n\n先選好，再飛到正上方看答案。\n最後一關，連球都有問題。\n\n還在空中的球，看起來會比真正的位置遠。\n因為你的視線穿過球，落在更後面的地上。\n\n所以自己判線的時候：看不清楚，就算進。\n\n你對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "從你這邊看，它出界了嗎？\n\n先選好，再飛到正上方看答案。\n最後一關，連球都有問題。\n\n還在空中的球，看起來會比真正的位置遠。\n因為你的視線穿過球，落在更後面的地上。\n\n所以自己判線的時候：看不清楚，就算進。\n\n你對了幾關？\n\nFrom where you stand, is it out? 🎾 Pick first, then fly right above it for the answer. A ball in the air always looks deeper than it is, because you're looking through it at the ground behind. So when you call your own lines and can't tell, it's in. How many did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "從你這邊看，它出界了嗎？五關，最後一關連球都有問題。\n\n你對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +364,10 @@
    "五關答案：進（線內 12 公分）、出（10 公分）、出（4 公分）、進（壓到線）、都不是（畫在地上的）",
    "本片設定；線寬 6 公分、球放大成直徑 10 公分"
   ]
- ]
+ ],
+ "zh": "a2fb43a2c0621900163498418501aa7ce8fbb792",
+ "en": {
+  "title": "From where you stand, is it out?",
+  "ig": "From where you stand, is it out? 🎾 Pick first, then fly right above it for the answer. A ball in the air always looks deeper than it is, because you're looking through it at the ground behind. So when you call your own lines and can't tell, it's in. How many did you get?"
+ }
 }
