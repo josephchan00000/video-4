@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Left hand circles, right hand up and down."
   },
   {
    "t": [
@@ -64,7 +65,8 @@
    "y": [
     838,
     894
-   ]
+   ],
+   "en": "Follow me. Left hand: circles."
   },
   {
    "t": [
@@ -75,7 +77,8 @@
    "need": 2.0,
    "words": 6,
    "text": "右手，上下上下。",
-   "y": null
+   "y": null,
+   "en": "Right hand: up, down, up, down."
   },
   {
    "t": [
@@ -86,7 +89,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，慢慢來。",
-   "y": null
+   "y": null,
+   "en": "Level one. Nice and slow."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，快一點。",
-   "y": null
+   "y": null,
+   "en": "Level two. A little faster."
   },
   {
    "t": [
@@ -108,7 +113,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第三關，上下快兩倍。",
-   "y": null
+   "y": null,
+   "en": "Level three. Right hand, double speed."
   },
   {
    "t": [
@@ -119,7 +125,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第四關，圈圈反過來。",
-   "y": null
+   "y": null,
+   "en": "Level four. Reverse the circle."
   },
   {
    "t": [
@@ -130,7 +137,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，發球的手。",
-   "y": null
+   "y": null,
+   "en": "Last level: serving hands."
   },
   {
    "t": [
@@ -144,7 +152,8 @@
    "y": [
     838,
     894
-   ]
+   ],
+   "en": "Left lifts slowly, right loops back."
   },
   {
    "t": [
@@ -155,7 +164,8 @@
    "need": 1.8,
    "words": 5,
    "text": "老師，先走了。",
-   "y": null
+   "y": null,
+   "en": "And the teacher's gone."
   },
   {
    "t": [
@@ -166,7 +176,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球，難就難在這裡。",
-   "y": null
+   "y": null,
+   "en": "This is why serving is hard."
   },
   {
    "t": [
@@ -177,7 +188,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先分開練，再合起來。",
-   "y": null
+   "y": null,
+   "en": "Practice each hand, then both."
   },
   {
    "t": [
@@ -188,7 +200,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩隻手，各做各的。",
-   "y": null
+   "y": null,
+   "en": "Two hands, two different jobs."
   }
  ],
  "labels": [
@@ -319,7 +332,7 @@
    59.96
   ]
  ],
- "ig": "左手畫圈，右手上下，你能撐到第幾關？🙆\n\n站起來，跟著老師做。\n第三關上下快兩倍，第四關圈圈反過來。\n\n最後一關其實是發球：\n左手慢慢往上送球，右手往後繞一大圈。\n\n發球難，就難在兩隻手要做不一樣的事。\n研究也看過：一手畫圈、一手畫線，圈會被拉扁，線會歪掉，每個人都一樣。\n\n今天就練：先單獨練拋球那隻手十次，再單獨練拿拍那隻手十次，最後合起來。\n\n（老師有事先走了。）\n\n你是第幾關開始打架的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "左手畫圈，右手上下，你能撐到第幾關？🙆\n\n站起來，跟著老師做。\n第三關上下快兩倍，第四關圈圈反過來。\n\n最後一關其實是發球：\n左手慢慢往上送球，右手往後繞一大圈。\n\n發球難，就難在兩隻手要做不一樣的事。\n研究也看過：一手畫圈、一手畫線，圈會被拉扁，線會歪掉，每個人都一樣。\n\n今天就練：先單獨練拋球那隻手十次，再單獨練拿拍那隻手十次，最後合起來。\n\n（老師有事先走了。）\n\n你是第幾關開始打架的？\n\nLeft hand draws circles, right hand goes up and down 🙆 Double speed at level three, reversed at level four, and the last level is a real serve. Which level broke you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "左手畫圈，右手上下。站起來做做看。\n\n五關，最後一關是發球的兩隻手。\n發球難就難在這裡：先分開練，再合起來。\n\n老師有事先走了。\n\n你是第幾關開始打架的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +355,10 @@
    "老師飛走了",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c23766bc6364d61066bae3ee458eb31f8bebbb7c",
+ "en": {
+  "title": "Left hand circles, right hand up and down.",
+  "ig": "Left hand draws circles, right hand goes up and down 🙆 Double speed at level three, reversed at level four, and the last level is a real serve. Which level broke you?"
+ }
 }
