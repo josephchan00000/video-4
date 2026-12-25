@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Yellow: shout \"Hit!\" Red: not a sound"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "紅的，一聲都別出。",
-   "y": null
+   "y": null,
+   "en": "Red ones: not a sound."
   },
   {
    "t": [
@@ -109,7 +111,8 @@
    "need": 1.8,
    "words": 5,
    "text": "橘的，也別喊。",
-   "y": null
+   "y": null,
+   "en": "Orange? Stay quiet, too."
   },
   {
    "t": [
@@ -131,7 +134,8 @@
    "need": 2.5,
    "words": 8,
    "text": "戴墨鏡的，還是黃的。",
-   "y": null
+   "y": null,
+   "en": "In sunglasses, it's still yellow."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這顆，也是黃的。",
-   "y": null
+   "y": null,
+   "en": "This one is yellow, too."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 2,
    "text": "合格。",
-   "y": null
+   "y": null,
+   "en": "Approved."
   },
   {
    "t": [
@@ -178,7 +184,8 @@
    "y": [
     471,
     563
-   ]
+   ],
+   "en": "​  ​"
   },
   {
    "t": [
@@ -189,7 +196,8 @@
    "need": 2.5,
    "words": 8,
    "text": "會出界的球，放它走。",
-   "y": null
+   "y": null,
+   "en": "If it's going out, let it go."
   },
   {
    "t": [
@@ -200,7 +208,8 @@
    "need": 2.5,
    "words": 8,
    "text": "忍住不打，也是技術。",
-   "y": null
+   "y": null,
+   "en": "Not hitting is a skill, too."
   }
  ],
  "labels": [
@@ -334,7 +343,7 @@
    50.21
   ]
  ],
- "ig": "黃色喊「打」，紅色閉嘴。你撐得到第五關嗎？\n\n球一顆一顆從隧道出來，黃的要喊，紅的、橘的一聲都不能出。後面還有戴墨鏡的，牠也是黃的。\n三十七顆，要喊二十三次。喊錯一次就算。\n\n喊出來很簡單，忍住比較難。打球也一樣：看起來會出界的球，手已經舉起來了還要收回去，放它走就得一分。\n\n2013 年有個實驗，找網球員、游泳選手和不運動的人來做「看到停止訊號就停」的測驗，網球員停得比較快。（後來也有研究沒看到這種差別，所以當參考就好，忍住還是要自己練。）\n\n你是第幾關喊錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "黃色喊「打」，紅色閉嘴。你撐得到第五關嗎？\n\n球一顆一顆從隧道出來，黃的要喊，紅的、橘的一聲都不能出。後面還有戴墨鏡的，牠也是黃的。\n三十七顆，要喊二十三次。喊錯一次就算。\n\n喊出來很簡單，忍住比較難。打球也一樣：看起來會出界的球，手已經舉起來了還要收回去，放它走就得一分。\n\n2013 年有個實驗，找網球員、游泳選手和不運動的人來做「看到停止訊號就停」的測驗，網球員停得比較快。（後來也有研究沒看到這種差別，所以當參考就好，忍住還是要自己練。）\n\n你是第幾關喊錯的？\n\nShout \"Hit!\" at yellow, stay silent at red and orange 🍋 Shouting is easy, holding back is hard. Same on court: let the ball that's going out go, and the point is yours.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：黃色喊「打」，紅色閉嘴。\n\n我第三關看到橘色就破功了。\n\n打球也是這樣，會出界的球，忍住不打就得一分。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -357,5 +366,10 @@
    "煞車那段是放慢的示意",
    "真的差距是幾十毫秒，片中有寫「放慢示意」"
   ]
- ]
+ ],
+ "zh": "2d0b70996423e459a2bf611cec82e36ab199bc4e",
+ "en": {
+  "title": "Yellow: shout \"Hit!\" Red: not a sound",
+  "ig": "Shout \"Hit!\" at yellow, stay silent at red and orange 🍋 Shouting is easy, holding back is hard. Same on court: let the ball that's going out go, and the point is yours."
+ }
 }
