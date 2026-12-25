@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "5 questions to test your eyes. Your score?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.25,
    "words": 7,
    "text": "五題，考五種眼睛。",
-   "y": null
+   "y": null,
+   "en": "Five questions, five eye skills."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一題，跟球。",
-   "y": null
+   "y": null,
+   "en": "One: follow the ball."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二題，判線。",
-   "y": null
+   "y": null,
+   "en": "Two: call the line."
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三題，猜發球。",
-   "y": null
+   "y": null,
+   "en": "Three: read the serve."
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四題，數球。",
-   "y": null
+   "y": null,
+   "en": "Four: count the balls."
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第五題，找不同。",
-   "y": null
+   "y": null,
+   "en": "Five: spot the odd one."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你對了幾題？",
-   "y": null
+   "y": null,
+   "en": "How many did you get?"
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.75,
    "words": 9,
    "text": "每天挑一種，練一分鐘。",
-   "y": null
+   "y": null,
+   "en": "Pick one a day and do it for a minute."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.0,
    "words": 6,
    "text": "眼睛，也要上課。",
-   "y": null
+   "y": null,
+   "en": "Eyes need class too."
   }
  ],
  "labels": [
@@ -218,7 +228,7 @@
    44.37
   ]
  ],
- "ig": "期末考開始，請安靜。\n\n五題，考五種眼睛：\n跟球、判線、猜發球、數球、找不同。\n\n對一題，業餘。兩題，校隊。三題，職業。四題，冠軍。五題，外星人。\n零題的話，你就是監考老師。\n\n打網球這五種都會用到，每個人弱的那一種不一樣。\n每天挑一種，練一分鐘就好。\n\n你對幾題？錯在哪一題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "期末考開始，請安靜。\n\n五題，考五種眼睛：\n跟球、判線、猜發球、數球、找不同。\n\n對一題，業餘。兩題，校隊。三題，職業。四題，冠軍。五題，外星人。\n零題的話，你就是監考老師。\n\n打網球這五種都會用到，每個人弱的那一種不一樣。\n每天挑一種，練一分鐘就好。\n\n你對幾題？錯在哪一題？\n\nFinal exam, quiet please 📝 Five questions for your eyes: follow the ball, call the line, read the serve, count the balls, spot the odd one. Tennis needs all five. Pick your weakest and practice a minute a day.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰，期末考。\n\n五題：跟球、判線、猜發球、數球、找不同。\n對五題是外星人，對零題是監考老師。\n\n你幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -229,5 +239,10 @@
    "每天挑一種，練一分鐘",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "89cec50b999aeac98226b4d3e3048c2d98990143",
+ "en": {
+  "title": "5 questions to test your eyes. Your score?",
+  "ig": "Final exam, quiet please 📝 Five questions for your eyes: follow the ball, call the line, read the serve, count the balls, spot the odd one. Tennis needs all five. Pick your weakest and practice a minute a day."
+ }
 }

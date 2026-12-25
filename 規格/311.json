@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Swinging hard but missing? Freeze after."
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Final event: the forehand."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "The whole arena holds its breath."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "And a wobble after the swing."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1366,
     1501
-   ]
+   ],
+   "en": "One extra step: minus 0.1."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "You didn't tip over at the end."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "You were already tipping when you hit it."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "Hit, then freeze two seconds."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Freeze on every ball."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Five in a row? Then speed up."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Stick the landing to score."
   }
  ],
  "labels": [],
@@ -232,7 +243,7 @@
    46.88
   ]
  ],
- "ig": "體操落地多踩一步，扣 0.1。打網球也一樣。\n\n打完站不穩，不是最後才歪，是打到球的那一下就歪了。\n下次每打一顆，就停在原地兩秒。連續五顆都站得住，再加快。\n\n你打完，站得住幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正手拍 #站穩",
+ "ig": "體操落地多踩一步，扣 0.1。打網球也一樣。\n\n打完站不穩，不是最後才歪，是打到球的那一下就歪了。\n下次每打一顆，就停在原地兩秒。連續五顆都站得住，再加快。\n\n你打完，站得住幾秒？\n\nIn gymnastics an extra step costs you 0.1. Same in tennis: if you wobble after the swing, you were already off balance when you hit it 🤸 Freeze two seconds after every ball. Five in a row, then speed up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正手拍 #站穩",
  "threads": "教練叫你打完停兩秒，不是在擺姿勢。\n\n站不住，代表打的時候身體已經歪了。先求五顆都站穩，再求快。\n\n你打完站得住嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -251,5 +262,10 @@
    "停兩秒、連續五顆",
    "教學做法（停住結束動作的練習），不是研究數字"
   ]
- ]
+ ],
+ "zh": "89cec50b999aeac98226b4d3e3048c2d98990143",
+ "en": {
+  "title": "Swinging hard but missing? Freeze after.",
+  "ig": "In gymnastics an extra step costs you 0.1. Same in tennis: if you wobble after the swing, you were already off balance when you hit it 🤸 Freeze two seconds after every ball. Five in a row, then speed up."
+ }
 }

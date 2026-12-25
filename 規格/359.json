@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Close your eyes. What did he step on?"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "開聲音，聽腳步。",
-   "y": null
+   "y": null,
+   "en": "Sound on. Listen to the footsteps."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "need": 1.8,
    "words": 5,
    "text": "扎實，很黏腳。",
-   "y": null
+   "y": null,
+   "en": "\"Firm. Very grippy.\""
   },
   {
    "t": [
@@ -117,7 +120,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有沙，尾韻長。",
-   "y": null
+   "y": null,
+   "en": "\"Sandy, with a long finish.\""
   },
   {
    "t": [
@@ -139,7 +143,8 @@
    "need": 1.8,
    "words": 5,
    "text": "清新，有露水。",
-   "y": null
+   "y": null,
+   "en": "\"Fresh. A hint of dew.\""
   },
   {
    "t": [
@@ -161,7 +166,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……冰的。",
-   "y": null
+   "y": null,
+   "en": "\"…Chilled.\""
   },
   {
    "t": [
@@ -183,7 +189,8 @@
    "need": 1.8,
    "words": 4,
    "text": "這支，很痛。",
-   "y": null
+   "y": null,
+   "en": "\"This one hurts.\""
   },
   {
    "t": [
@@ -194,7 +201,8 @@
    "need": 2.5,
    "words": 8,
    "text": "等等，評審沒有耳朵。",
-   "y": null
+   "y": null,
+   "en": "Wait, the judges have no ears."
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "need": 1.8,
    "words": 4,
    "text": "紅土會滑。",
-   "y": null
+   "y": null,
+   "en": "Clay slides."
   },
   {
    "t": [
@@ -216,7 +225,8 @@
    "need": 1.8,
    "words": 5,
    "text": "草地彈得低。",
-   "y": null
+   "y": null,
+   "en": "Grass stays low."
   },
   {
    "t": [
@@ -227,7 +237,8 @@
    "need": 1.8,
    "words": 5,
    "text": "硬地最黏腳。",
-   "y": null
+   "y": null,
+   "en": "Hard court grips the most."
   },
   {
    "t": [
@@ -238,7 +249,8 @@
    "need": 2.0,
    "words": 6,
    "text": "耳朵先到球場。",
-   "y": null
+   "y": null,
+   "en": "Let your ears get to the court first."
   }
  ],
  "labels": [
@@ -420,7 +432,7 @@
    54.5
   ]
  ],
- "ig": "把聲音打開🔊 不准看，用聽的：這是什麼場地？\n\n硬地、紅土、草地、還是其他？\n你選哪一個？先選好，再看答案。\n\n前三關是真的有用：\n👉 紅土會滑，腳步聲是「唰」\n👉 草地彈得低，球是擦過去的\n👉 硬地最黏腳，急停會「吱」\n\n換場地打球，先別急著打。跑兩步、急停一次，聽自己的腳步，就知道今天要滑還是要煞車。\n\n第五關，請不要在家裡試。\n\n你是第幾關聽錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "把聲音打開🔊 不准看，用聽的：這是什麼場地？\n\n硬地、紅土、草地、還是其他？\n你選哪一個？先選好，再看答案。\n\n前三關是真的有用：\n👉 紅土會滑，腳步聲是「唰」\n👉 草地彈得低，球是擦過去的\n👉 硬地最黏腳，急停會「吱」\n\n換場地打球，先別急著打。跑兩步、急停一次，聽自己的腳步，就知道今天要滑還是要煞車。\n\n第五關，請不要在家裡試。\n\n你是第幾關聽錯的？\n\nSound on, eyes closed 🔊 Hard court, clay, grass, or something else? Clay goes \"shhh,\" a hard court squeaks when you stop. On a new court, run two steps, stop, and listen before you play.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰，但是不准用眼睛🔊\n\n聽腳步，猜場地。\n紅土「唰」，硬地「吱」，草地很安靜。\n\n換場地先跑兩步，急停一次，聽自己的腳。\n\n評審都沒有耳朵，但是他們很有自信。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -439,5 +451,10 @@
    "評審沒有耳朵",
    "劇情。這兩個角色本來就沒有耳朵"
   ]
- ]
+ ],
+ "zh": "89cec50b999aeac98226b4d3e3048c2d98990143",
+ "en": {
+  "title": "Close your eyes. What did he step on?",
+  "ig": "Sound on, eyes closed 🔊 Hard court, clay, grass, or something else? Clay goes \"shhh,\" a hard court squeaks when you stop. On a new court, run two steps, stop, and listen before you play."
+ }
 }
