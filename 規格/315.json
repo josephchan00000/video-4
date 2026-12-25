@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why won't your backhand go down the line?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1379,
     1448
-   ]
+   ],
+   "en": "He's on lap five in the revolving door."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1373,
     1454
-   ]
+   ],
+   "en": "Turn too little and you're back again."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "Same with your backhand."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1377,
     1451
-   ]
+   ],
+   "en": "Turn 80 degrees and it goes crosscourt."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1377,
     1451
-   ]
+   ],
+   "en": "Turn 7 or 8 more. It goes down the line."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1373,
     1454
-   ]
+   ],
+   "en": "Let the ball come in a bit more too."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1369,
     1461
-   ]
+   ],
+   "en": "Wait too long and it flies wide."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1373,
     1456
-   ]
+   ],
+   "en": "Drill: point your right shoulder at the net."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1373,
     1454
-   ]
+   ],
+   "en": "They should only see your edge."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1360,
     1472
-   ]
+   ],
+   "en": "…The exit's over here."
   }
  ],
  "labels": [
@@ -303,7 +314,7 @@
    51.21
   ]
  ],
- "ig": "反拍想打直線，球卻一直跑斜線？\n\n你可能只是「轉不夠」🚪\n\n研究量過：打斜線，肩膀轉大約 80 度；打直線，要到 87 度左右。\n就差那七、八度。球也讓它多進來一點點再打。\n\n今天就練：\n右肩指著網子，停一秒，再打。\n請對面的人幫你看：他應該只看到你的「邊」。\n\n（慣用左手的人，左右反過來。）\n\n你的反拍，直線和斜線哪個比較有把握？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #反手拍",
+ "ig": "反拍想打直線，球卻一直跑斜線？\n\n你可能只是「轉不夠」🚪\n\n研究量過：打斜線，肩膀轉大約 80 度；打直線，要到 87 度左右。\n就差那七、八度。球也讓它多進來一點點再打。\n\n今天就練：\n右肩指著網子，停一秒，再打。\n請對面的人幫你看：他應該只看到你的「邊」。\n\n（慣用左手的人，左右反過來。）\n\n你的反拍，直線和斜線哪個比較有把握？\n\nYour backhand won't go down the line because you're not turning enough 🚪 Crosscourt takes about 80 degrees of shoulder turn, down the line about 87. Point your right shoulder at the net, then hit. Lefties, flip it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #反手拍",
  "threads": "反拍打直線一直變斜線，常常只是肩膀少轉了七、八度。\n\n練法：右肩指著網子，停一秒再打。\n對面的人看你，應該只剩一條邊。\n\n直線和斜線，你比較敢打哪個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -322,5 +333,10 @@
    "右肩指著網子",
    "拉拍時肩膀接近 90 度就是側身對網；Sikana：持拍手那邊的肩膀指向網子"
   ]
- ]
+ ],
+ "zh": "8d0beca4c7c021e85ff28bc69b96b290ca87edc7",
+ "en": {
+  "title": "Why won't your backhand go down the line?",
+  "ig": "Your backhand won't go down the line because you're not turning enough 🚪 Crosscourt takes about 80 degrees of shoulder turn, down the line about 87. Point your right shoulder at the net, then hit. Lefties, flip it."
+ }
 }
