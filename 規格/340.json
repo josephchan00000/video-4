@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "His eyes go left. Where will it fly?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.75,
    "words": 9,
    "text": "五個騙子，猜球往哪邊。",
-   "y": null
+   "y": null,
+   "en": "Five liars. Guess where the ball goes."
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那你呢？說過謊嗎？",
-   "y": null
+   "y": null,
+   "en": "And you? Ever told a lie?"
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……沒有。",
-   "y": null
+   "y": null,
+   "en": "…No."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "臉會騙人，拍面不會。",
-   "y": null
+   "y": null,
+   "en": "A face can lie. A racket face can't."
   },
   {
    "t": [
@@ -179,7 +184,8 @@
    "y": [
     489,
     692
-   ]
+   ],
+   "en": "Watch the racket first, the face last."
   }
  ],
  "labels": [],
@@ -205,7 +211,7 @@
    37.67
   ]
  ],
- "ig": "他眼睛看左邊，球會往哪飛？\n\n五個人接上測謊機，眼睛、肩膀、腳都在騙你。\n每一關先選好，再看答案。後面三關，看完就關燈。\n\n線索其實只有一個：拍面。\n拍面朝哪邊，球就往哪邊。\n\n下次接球，先看他的拍面，再看骨盆，臉最後看。\n臉會騙人，拍面不會。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他眼睛看左邊，球會往哪飛？\n\n五個人接上測謊機，眼睛、肩膀、腳都在騙你。\n每一關先選好，再看答案。後面三關，看完就關燈。\n\n線索其實只有一個：拍面。\n拍面朝哪邊，球就往哪邊。\n\n下次接球，先看他的拍面，再看骨盆，臉最後看。\n臉會騙人，拍面不會。\n\n你答對幾關？\n\nHe looks left. Where will the ball go? 🕵️ Five players on a lie detector, and their eyes, shoulders and feet are all trying to fool you. The only real clue is the racket face: wherever it points, that's where the ball goes. How many did you get right?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰\n\n五個騙子接上測謊機。\n眼睛、肩膀、腳都在騙你，只有一樣東西不會說謊。\n\n你答對幾關？第幾關開始被騙？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -220,5 +226,10 @@
    "五關的答案",
    "程式定的：左、右、中、左、右。騙人的方向：第一關頭往右；第二關頭和肩往左；第三關頭往左、肩往右、腳往左；第四關頭、肩、腳、手全部往右；第五關頭往左、肩在中間、腳往左、手偏右前。只有拍面每一關都對"
   ]
- ]
+ ],
+ "zh": "60dbfb7c767328e4b486ab6fc1616706857eb3e6",
+ "en": {
+  "title": "His eyes go left. Where will it fly?",
+  "ig": "He looks left. Where will the ball go? 🕵️ Five players on a lie detector, and their eyes, shoulders and feet are all trying to fool you. The only real clue is the racket face: wherever it points, that's where the ball goes. How many did you get right?"
+ }
 }
