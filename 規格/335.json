@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Only 15 dots left. What's he doing?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "關節上，各貼一個光點。",
-   "y": null
+   "y": null,
+   "en": "One light on every joint."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他在找，隱形眼鏡。",
-   "y": null
+   "y": null,
+   "en": "He's looking for his contact lens."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……球戴走了。",
-   "y": null
+   "y": null,
+   "en": "…The ball is wearing it."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球員，也是這樣猜球的。",
-   "y": null
+   "y": null,
+   "en": "That's how players read a shot, too."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.75,
    "words": 9,
    "text": "不用看臉，看他怎麼轉。",
-   "y": null
+   "y": null,
+   "en": "Not the face. Watch how the body turns."
   }
  ],
  "labels": [
@@ -262,7 +268,7 @@
    40.58
   ]
  ],
- "ig": "只剩十五個光點，他在幹嘛？\n\n先選好，再看答案。\n最後一關，沒有人猜對過。\n\n身體不見了，你還是看得出來，因為你看的是「怎麼動」。\n球員也是這樣猜球的：不用看臉，看他的肩膀和屁股怎麼轉。\n\n你對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "只剩十五個光點，他在幹嘛？\n\n先選好，再看答案。\n最後一關，沒有人猜對過。\n\n身體不見了，你還是看得出來，因為你看的是「怎麼動」。\n球員也是這樣猜球的：不用看臉，看他的肩膀和屁股怎麼轉。\n\n你對了幾關？\n\nOnly 15 dots left. What's he doing? ✨ The body is gone, but you can still tell, because you're reading the movement. Tennis players do the same: watch how the shoulders and hips turn, not the face. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "只剩十五個光點，你猜得出他在幹嘛嗎？五關，最後一關很離譜。\n\n你對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -277,5 +283,10 @@
    "五關答案：發球、正拍、雙手反拍、跳舞、找隱形眼鏡",
    "本片設定；前三關是遊戲裡同一套擊球動作"
   ]
- ]
+ ],
+ "zh": "e317e5243f3d28256563c90f7bab47f87b785dd4",
+ "en": {
+  "title": "Only 15 dots left. What's he doing?",
+  "ig": "Only 15 dots left. What's he doing? ✨ The body is gone, but you can still tell, because you're reading the movement. Tennis players do the same: watch how the shoulders and hips turn, not the face. How many of the five did you get?"
+ }
 }
