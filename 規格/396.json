@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Always in the net? Check 3 things"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1382,
     1505
-   ]
+   ],
+   "en": "Boss, it's clogged."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1382,
     1514
-   ]
+   ],
+   "en": "All tennis balls?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1382,
     1505
-   ]
+   ],
+   "en": "Always hitting the net?"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1382,
     1509
-   ]
+   ],
+   "en": "Check these three spots."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1382,
     1499
-   ]
+   ],
+   "en": "One:"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     546,
     1488
-   ]
+   ],
+   "en": "aim a meter above the net."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1382,
     1491
-   ]
+   ],
+   "en": "Two: your knees are too straight."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1382,
     1491
-   ]
+   ],
+   "en": "Bend them, like a pipe."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1391,
     1483
-   ]
+   ],
+   "en": "Three: drop the racket head first,"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1382,
     1499
-   ]
+   ],
+   "en": "then brush up."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1382,
     1505
-   ]
+   ],
+   "en": "Fix all three at once."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1398,
     1493
-   ]
+   ],
+   "en": "Today: ten balls, all through the hoop."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1382,
     1506
-   ]
+   ],
+   "en": "Unclogged."
   }
  ],
  "labels": [],
@@ -282,7 +296,7 @@
    46.79
   ]
  ],
- "ig": "師傅，塞住了。都是網球🎾🚽\n\n球一直掛網，先看這三個地方：\n\n1 瞄太低：站在底線，瞄網子上面一公尺\n2 膝蓋太直：彎下去，像水管一樣\n3 拍頭沒有先掉下去：先低，再往上刷\n\n三個一起修，球就過去了。\n\n今天就練：在網子上面一公尺掛一個圈（水管圈、呼拉圈都可以），十顆都要穿過去。\n\n你最常卡在第幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "師傅，塞住了。都是網球🎾🚽\n\n球一直掛網，先看這三個地方：\n\n1 瞄太低：站在底線，瞄網子上面一公尺\n2 膝蓋太直：彎下去，像水管一樣\n3 拍頭沒有先掉下去：先低，再往上刷\n\n三個一起修，球就過去了。\n\n今天就練：在網子上面一公尺掛一個圈（水管圈、呼拉圈都可以），十顆都要穿過去。\n\n你最常卡在第幾個？\n\nAlways hitting the net? Check three things: aim a meter above it, bend your knees like a pipe, and drop the racket head before you brush up 🎾 Hang a hoop above the net and send ten balls through.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "球一直掛網，像馬桶一直塞住。\n\n先看三個地方：\n1 瞄網子上面一公尺\n2 膝蓋彎下去\n3 拍頭先掉下去，再往上刷\n\n你最常卡在第幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -301,5 +315,10 @@
    "浴室球場",
    "距離縮短的劇情場地，球照重力飛；網子中間 91.4 公分是真的"
   ]
- ]
+ ],
+ "zh": "c7fb1b43a242021e3cc9892b85bf508934f6b26b",
+ "en": {
+  "title": "Always in the net? Check 3 things",
+  "ig": "Always hitting the net? Check three things: aim a meter above it, bend your knees like a pipe, and drop the racket head before you brush up 🎾 Hang a hoop above the net and send ten balls through."
+ }
 }
