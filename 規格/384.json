@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How do you switch grips fast?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "Cube solvers don't look at their hands."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "One hand holds, the other one turns."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "Switch with your right hand only,"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "and the ball's already here."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1384,
     1476
-   ]
+   ],
+   "en": "Right hand loose. Left hand on the throat."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1379,
     1484
-   ]
+   ],
+   "en": "Give it a quarter turn."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Do it while your shoulders turn."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Left or right, no thinking needed."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1387,
     1472
-   ]
+   ],
+   "en": "Do it 100 times while you watch TV."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "All switched."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1379,
     1482
-   ]
+   ],
+   "en": "And you're still watching TV."
   }
  ],
  "labels": [
@@ -295,7 +307,7 @@
    49.92
   ]
  ],
- "ig": "正拍要換反拍，很多人是低頭看著右手，手指一格一格爬過去。\n\n其實不用右手換。右手鬆一點，左手扶著拍喉，轉四分之一圈，喀，好了。\n\n肩膀往反拍那邊轉的時候順便做，球還在路上就換完了。\n\n在家看電視就能練，一百次，眼睛不要看手。\n\n你換握拍的時候會偷看手嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #反拍",
+ "ig": "正拍要換反拍，很多人是低頭看著右手，手指一格一格爬過去。\n\n其實不用右手換。右手鬆一點，左手扶著拍喉，轉四分之一圈，喀，好了。\n\n肩膀往反拍那邊轉的時候順便做，球還在路上就換完了。\n\n在家看電視就能練，一百次，眼睛不要看手。\n\n你換握拍的時候會偷看手嗎？\n\nStill looking down to switch from forehand to backhand? 🧩 Loosen your right hand, hold the throat with your left, and give the racket a quarter turn as your shoulders turn. Try it 100 times in front of the TV. Do you peek at your hand?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #握拍 #反拍",
  "threads": "轉方塊的人不看手，換握拍也一樣。\n\n右手放鬆，左手扶拍喉，轉四分之一圈。\n\n看電視的時候練一百次，比在球場上想快多了。你家遙控器旁邊有球拍嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -310,5 +322,10 @@
    "一百次是建議的練習量，不是研究數字",
    "練習建議"
   ]
- ]
+ ],
+ "zh": "8d0beca4c7c021e85ff28bc69b96b290ca87edc7",
+ "en": {
+  "title": "How do you switch grips fast?",
+  "ig": "Still looking down to switch from forehand to backhand? 🧩 Loosen your right hand, hold the throat with your left, and give the racket a quarter turn as your shoulders turn. Try it 100 times in front of the TV. Do you peek at your hand?"
+ }
 }
