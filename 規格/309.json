@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One degree off. How far does it go?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "16 cannons, each one degree more open."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "An open racket face tilts up."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1328,
     1427
-   ]
+   ],
+   "en": "One degree is over a meter."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Sixteen shots. Only five go in."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Learn this today"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1329,
     1427
-   ]
+   ],
+   "en": "Too long? Close the face a touch."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1317,
     1438
-   ]
+   ],
+   "en": "Off by a degree? Go get the balls."
   }
  ],
  "labels": [
@@ -272,7 +280,7 @@
    48.25
   ]
  ],
- "ig": "拍面只差一度，球會差多遠？💥\n\n十六門砲，從關五度到開十度，一門比一門多打開一度，用一樣的力氣打。\n\n結果：每差一度，落點就差一公尺多。\n十六個人，掛網五個、出界六個，只進五個。\n\n今天就學這個：\n打太長？不用變小力，拍面關一點點（上緣往前一點點）就好。\n一直掛網？反過來，打開一點點。\n\n差一度的，去撿球。🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #拍面",
+ "ig": "拍面只差一度，球會差多遠？💥\n\n十六門砲，從關五度到開十度，一門比一門多打開一度，用一樣的力氣打。\n\n結果：每差一度，落點就差一公尺多。\n十六個人，掛網五個、出界六個，只進五個。\n\n今天就學這個：\n打太長？不用變小力，拍面關一點點（上緣往前一點點）就好。\n一直掛網？反過來，打開一點點。\n\n差一度的，去撿球。🎾\n\nSame swing, one degree more open, and the ball lands over a meter further 💥 Hitting long? Don't swing softer. Just close the racket face a touch.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #拍面",
  "threads": "拍面多打開一度，球就飛遠一公尺多。\n\n十六門砲一起打，只有五顆進。\n\n打太長，先不要變小力，拍面上緣往前一點點就好。\n\n差一度的，去撿球。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -287,5 +295,10 @@
    "掛網和太長是深度的失誤，跟出手角度和旋轉有關",
    "H. Brody「Unforced errors and error reduction in tennis」Br J Sports Med 2006（PMC2577482）"
   ]
- ]
+ ],
+ "zh": "e40ccab04e6f537d3d6aa6f3328ba4f53e85dbb5",
+ "en": {
+  "title": "One degree off. How far does it go?",
+  "ig": "Same swing, one degree more open, and the ball lands over a meter further 💥 Hitting long? Don't swing softer. Just close the racket face a touch."
+ }
 }
