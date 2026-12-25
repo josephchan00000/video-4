@@ -78,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，業餘。",
-   "y": null
+   "y": null,
+   "en": "Round 1: Rookie."
   },
   {
    "t": [
@@ -101,7 +102,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，校隊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: Varsity."
   },
   {
    "t": [
@@ -124,7 +126,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，職業。",
-   "y": null
+   "y": null,
+   "en": "Round 3: Pro."
   },
   {
    "t": [
@@ -159,7 +162,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，冠軍。",
-   "y": null
+   "y": null,
+   "en": "Round 4: Champion."
   },
   {
    "t": [
@@ -182,7 +186,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，外星人。",
-   "y": null
+   "y": null,
+   "en": "Final round: Alien."
   },
   {
    "t": [
