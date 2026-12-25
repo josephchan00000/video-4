@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Twelve shadows. Which one is fake?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "有一個影子，不是他的。",
-   "y": null
+   "y": null,
+   "en": "One of these shadows isn't his."
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，方向。",
-   "y": null
+   "y": null,
+   "en": "Level 1: direction."
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，姿勢。",
-   "y": null
+   "y": null,
+   "en": "Level 2: pose."
   },
   {
    "t": [
@@ -98,7 +102,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，慢半拍。",
-   "y": null
+   "y": null,
+   "en": "Level 3: half a beat late."
   },
   {
    "t": [
@@ -109,7 +114,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，長短。",
-   "y": null
+   "y": null,
+   "en": "Level 4: length."
   },
   {
    "t": [
@@ -120,7 +126,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，不提示。",
-   "y": null
+   "y": null,
+   "en": "Last level: no hints."
   },
   {
    "t": [
@@ -131,7 +138,8 @@
    "need": 2.25,
    "words": 7,
    "text": "影子，自己下班了。",
-   "y": null
+   "y": null,
+   "en": "The shadow clocked out."
   },
   {
    "t": [
@@ -145,7 +153,8 @@
    "y": [
     401,
     488
-   ]
+   ],
+   "en": "Shadow behind you? The sun's in front."
   },
   {
    "t": [
@@ -156,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "往太陽拋，看不到。",
-   "y": null
+   "y": null,
+   "en": "Toss into the sun, and you can't see it."
   },
   {
    "t": [
@@ -167,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "拋旁邊一點，看到了。",
-   "y": null
+   "y": null,
+   "en": "Toss a bit to the side, and you can."
   },
   {
    "t": [
@@ -181,7 +192,8 @@
    "y": [
     394,
     496
-   ]
+   ],
+   "en": "It came back."
   },
   {
    "t": [
@@ -195,7 +207,8 @@
    "y": [
     394,
     496
-   ]
+   ],
+   "en": "Before you serve, check your shadow."
   }
  ],
  "labels": [
@@ -293,7 +306,7 @@
    48.33
   ]
  ],
- "ig": "十二個人，十二個影子，有一個是假的👤\n\n你選幾號？先選好，再看答案。\n\n一共五關：方向、姿勢、慢半拍、長短，\n最後一關不提示。（那個影子後來自己下班了。）\n\n打球也要看影子。\n發球前低頭看一眼：影子在你後面，太陽就在你前面，\n往上拋，球會直接消失在太陽裡。\n\n拋旁邊一點，或沿著底線換個位置再發。\n\n你是第幾關找不到的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "十二個人，十二個影子，有一個是假的👤\n\n你選幾號？先選好，再看答案。\n\n一共五關：方向、姿勢、慢半拍、長短，\n最後一關不提示。（那個影子後來自己下班了。）\n\n打球也要看影子。\n發球前低頭看一眼：影子在你後面，太陽就在你前面，\n往上拋，球會直接消失在太陽裡。\n\n拋旁邊一點，或沿著底線換個位置再發。\n\n你是第幾關找不到的？\n\nIf your shadow falls behind you, the sun is right in front, and your toss will vanish into it ☀️ Toss a little to the side, or move along the baseline before you serve.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰👤\n\n十二個影子，一個是假的。\n最後那個影子，自己下班了。\n\n傍晚打球，發球前先看自己的影子。\n影子在後面＝太陽在前面，拋旁邊一點，不然球會不見。\n\n你是第幾關找不到的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -312,5 +325,10 @@
    "影子自己下班、又跑回來",
    "劇情"
   ]
- ]
+ ],
+ "zh": "e011280efd3c3e72d9ff013614850a4976718753",
+ "en": {
+  "title": "Twelve shadows. Which one is fake?",
+  "ig": "If your shadow falls behind you, the sun is right in front, and your toss will vanish into it ☀️ Toss a little to the side, or move along the baseline before you serve."
+ }
 }
