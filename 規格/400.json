@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Weak backhand? It's not your arm"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1386,
     1473
-   ]
+   ],
+   "en": "Twist a towel a little: no water."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "A backhand with just your arm has no power."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Twist it all the way and the water flies."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1382,
     1481
-   ]
+   ],
+   "en": "Turn first. Point your shoulder at the ball."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1386,
     1474
-   ]
+   ],
+   "en": "One-handed? Turn even more."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1374,
     1490
-   ]
+   ],
+   "en": "Small turn: into the net."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Big turn: the power comes by itself."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1386,
     1476
-   ]
+   ],
+   "en": "Today: stand facing the side fence,"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "get set, then hit ten balls."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1374,
     1489
-   ]
+   ],
+   "en": "One more drop."
   }
  ],
  "labels": [],
@@ -248,7 +259,7 @@
    48.5
   ]
  ],
- "ig": "毛巾只轉一點，擰不出水。\n反拍只用手，也打不出力。\n\n力氣是先轉身存起來的：\n① 雙手反拍，肩膀轉到大約 85 度，等於側面對著球\n② 單手反拍再多一點，大約 120 度，背會露出來\n\n今天就練：先面對旁邊的圍網站好，再打，十顆。\n一站好，身體就已經轉好了。\n\n你是單手反拍還是雙手反拍？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球反拍 #擰毛巾",
+ "ig": "毛巾只轉一點，擰不出水。\n反拍只用手，也打不出力。\n\n力氣是先轉身存起來的：\n① 雙手反拍，肩膀轉到大約 85 度，等於側面對著球\n② 單手反拍再多一點，大約 120 度，背會露出來\n\n今天就練：先面對旁邊的圍網站好，再打，十顆。\n一站好，身體就已經轉好了。\n\n你是單手反拍還是雙手反拍？\n\nA backhand is like wringing out a towel: the power comes from the twist. Two hands, turn your shoulders about 85°. One hand, about 120°, until your back shows 💧\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球反拍 #擰毛巾",
  "threads": "反拍沒力，不是手的問題。\n\n毛巾只轉一點擰不出水，轉到底才會噴。\n雙手反拍肩膀轉 85 度，單手反拍要轉到 120 度。\n\n懶人練法：先面對旁邊的圍網站好，再打。\n\n你是單手還是雙手？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -263,5 +274,10 @@
    "面對旁邊的圍網再打",
    "側面圍網和底線垂直，面對它站好，肩膀剛好轉了 90 度"
   ]
- ]
+ ],
+ "zh": "fb3d1405061b8a4957b21e9cfae8cc005814ecd6",
+ "en": {
+  "title": "Weak backhand? It's not your arm",
+  "ig": "A backhand is like wringing out a towel: the power comes from the twist. Two hands, turn your shoulders about 85°. One hand, about 120°, until your back shows 💧"
+ }
 }
