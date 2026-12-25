@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shoulder-high ball: step in or back up?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1365,
     1482
-   ]
+   ],
+   "en": "He can't reach the top-shelf cookies."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1365,
     1482
-   ]
+   ],
+   "en": "A shoulder-high bounce is the same."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1352,
     1495
-   ]
+   ],
+   "en": "Force it, and it flies."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     1365,
     1491
-   ]
+   ],
+   "en": "But it passes your waist twice."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     1360,
     1484
-   ]
+   ],
+   "en": "Once going up, once coming down."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     1352,
     1492
-   ]
+   ],
+   "en": "Option one: step in."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1368,
     1478
-   ]
+   ],
+   "en": "0.2 seconds up. Swing small."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     1352,
     1492
-   ]
+   ],
+   "en": "Option two: back up."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1361,
     1485
-   ]
+   ],
+   "en": "Wait 0.9 s, and it's waist-high again."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1360,
     1484
-   ]
+   ],
+   "en": "No time for either? Then jump."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1370,
     1466
-   ]
+   ],
+   "en": "In to rush them. Back to save energy."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1365,
     1482
-   ]
+   ],
+   "en": "Today: have someone toss you high balls."
   },
   {
    "t": [
@@ -256,7 +269,8 @@
    "y": [
     1360,
     1486
-   ]
+   ],
+   "en": "No backing up. Hit it at your waist."
   },
   {
    "t": [
@@ -270,7 +284,8 @@
    "y": [
     1352,
     1504
-   ]
+   ],
+   "en": "Tiptoes don't count."
   }
  ],
  "labels": [
@@ -416,7 +431,7 @@
    58.71
   ]
  ],
- "ig": "最上層的餅乾拿不到，跟彈到肩膀的球打不好，是同一件事🍪\n\n可是，一顆高球會經過你的腰兩次：\n上去一次，下來一次。\n\n往前踩：球彈起來 0.2 秒就到腰。時間很短，揮拍小一點，可以搶對手的時間。\n往後退：等 0.9 秒，它自己掉回腰。最省力，不過對手也多了時間。\n都來不及，才跳起來打。\n\n今天就練：站發球線，請人拋高球給你，不准往後退，在腰的高度打出去。\n\n踮腳，不算辦法。\n\n你是往前派還是往後派？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高球",
+ "ig": "最上層的餅乾拿不到，跟彈到肩膀的球打不好，是同一件事🍪\n\n可是，一顆高球會經過你的腰兩次：\n上去一次，下來一次。\n\n往前踩：球彈起來 0.2 秒就到腰。時間很短，揮拍小一點，可以搶對手的時間。\n往後退：等 0.9 秒，它自己掉回腰。最省力，不過對手也多了時間。\n都來不及，才跳起來打。\n\n今天就練：站發球線，請人拋高球給你，不准往後退，在腰的高度打出去。\n\n踮腳，不算辦法。\n\n你是往前派還是往後派？\n\nA high ball passes your waist twice: once on the way up, once on the way down 🍪 Step in and take it early, or back up and let it drop. Tiptoes don't count.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #高球",
  "threads": "球彈到肩膀那麼高，不用硬打。\n\n它會經過你的腰兩次：彈起來 0.2 秒一次，0.9 秒掉下來再一次。\n想搶快就往前，想省力就往後。\n\n踮腳不算辦法。你是往前派還是往後派？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -435,5 +450,10 @@
    "練習：站發球線，請人拋高球，在腰的高度打，不要往後退",
    "Scott Murphy〈The High Ball〉TennisPlayer.net"
   ]
- ]
+ ],
+ "zh": "f3546a7da04a5bff54ca81d46555f6dab45622f5",
+ "en": {
+  "title": "Shoulder-high ball: step in or back up?",
+  "ig": "A high ball passes your waist twice: once on the way up, once on the way down 🍪 Step in and take it early, or back up and let it drop. Tiptoes don't count."
+ }
 }
