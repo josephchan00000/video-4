@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Your ball keeps flying out. What's wrong?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "\"Next.\""
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "\"I keep flying out.\""
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1375,
     1486
-   ]
+   ],
+   "en": "Every hit goes out."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "One: your racket faces the sky."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Close it a little."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "2 degrees lower, 2 meters shorter."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Two: you hit it too late."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1375,
     1488
-   ]
+   ],
+   "en": "Hit it out in front of you."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Three: you don't brush the ball."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1375,
     1485
-   ]
+   ],
+   "en": "Brush up, low to high."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1378,
     1481
-   ]
+   ],
+   "en": "Whichever works, that was it."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1375,
     1484
-   ]
+   ],
+   "en": "Hit ten of each."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1390,
     1473
-   ]
+   ],
+   "en": "\"Take this for 3 days. It'll come back.\""
   }
  ],
  "labels": [
@@ -305,7 +319,7 @@
    48.67
   ]
  ],
- "ig": "球場門診，下一位：一直出界的網球。\n\n照順序看，一個一個試：\n\n一、拍面朝天 → 蓋一點點。\n二、打太晚 → 在身體前面打到。\n三、沒有刷到球 → 由下往上刷。\n\n球往上多飛兩度，落地就遠兩公尺，所以先看拍面。\n\n處方：每一種打十顆，哪一個有用，就是哪一個。\n\n你最近的球，生的是哪一種病？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球場門診",
+ "ig": "球場門診，下一位：一直出界的網球。\n\n照順序看，一個一個試：\n\n一、拍面朝天 → 蓋一點點。\n二、打太晚 → 在身體前面打到。\n三、沒有刷到球 → 由下往上刷。\n\n球往上多飛兩度，落地就遠兩公尺，所以先看拍面。\n\n處方：每一種打十顆，哪一個有用，就是哪一個。\n\n你最近的球，生的是哪一種病？\n\nThe doctor is in 🩺 If your ball keeps flying out, check in this order: racket face pointing up, hitting too late, not brushing up on the ball. Hit ten of each and see which one cures it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #球場門診",
  "threads": "球一直出界，照順序看病：\n\n拍面太朝天、打太晚、沒有往上刷。\n\n每一種打十顆，哪一個有用就是哪一個。\n\n你的球生的是哪一種病？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -324,5 +338,10 @@
    "出界兩公尺、痊癒",
    "劇情"
   ]
- ]
+ ],
+ "zh": "69317ed4e0f6fff22bb1bb1472b8274366ecaa67",
+ "en": {
+  "title": "Your ball keeps flying out. What's wrong?",
+  "ig": "The doctor is in 🩺 If your ball keeps flying out, check in this order: racket face pointing up, hitting too late, not brushing up on the ball. Hit ten of each and see which one cures it."
+ }
 }
