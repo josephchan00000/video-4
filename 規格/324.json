@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serving underhand. Is that legal?"
   },
   {
    "t": [
@@ -92,7 +93,8 @@
    "y": [
     864,
     955
-   ]
+   ],
+   "en": "Legal advice show. Go ahead, caller."
   },
   {
    "t": [
@@ -106,7 +108,8 @@
    "y": [
     335,
     444
-   ]
+   ],
+   "en": "Can I serve underhand?"
   },
   {
    "t": [
@@ -120,7 +123,8 @@
    "y": [
     286,
     533
-   ]
+   ],
+   "en": "Yes."
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "y": [
     348,
     431
-   ]
+   ],
+   "en": "Hit it before it lands and it counts."
   },
   {
    "t": [
@@ -148,7 +153,8 @@
    "y": [
     512,
     627
-   ]
+   ],
+   "en": "When should I use it?"
   },
   {
    "t": [
@@ -162,7 +168,8 @@
    "y": [
     512,
     627
-   ]
+   ],
+   "en": "When he's standing way back."
   },
   {
    "t": [
@@ -176,7 +183,8 @@
    "y": [
     344,
     435
-   ]
+   ],
+   "en": "8 meters in 2 seconds? He won't make it."
   },
   {
    "t": [
@@ -190,7 +198,8 @@
    "y": [
     351,
     428
-   ]
+   ],
+   "en": "Same grip as always. He can't tell."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "y": [
     348,
     431
-   ]
+   ],
+   "en": "Open the racket face and slice under it."
   },
   {
    "t": [
@@ -218,7 +228,8 @@
    "y": [
     344,
     435
-   ]
+   ],
+   "en": "35 tries, 27 points won."
   },
   {
    "t": [
@@ -232,7 +243,8 @@
    "y": [
     355,
     424
-   ]
+   ],
+   "en": "Today: two bounces inside the service box."
   },
   {
    "t": [
@@ -246,7 +258,8 @@
    "y": [
     700,
     809
-   ]
+   ],
+   "en": "So can I hang up now?"
   },
   {
    "t": [
@@ -260,7 +273,8 @@
    "y": [
     696,
     853
-   ]
+   ],
+   "en": "Yes. Next caller."
   }
  ],
  "labels": [
@@ -519,7 +533,7 @@
    45.71
   ]
  ],
- "ig": "法律諮詢節目「這樣可以嗎？」☎️\n\n來電：從下面發球，可以嗎？\n律師：可以。\n（球落地以前打到，就算發球）\n\n來電：什麼時候用最好？\n律師：他站很後面的時候。\n\n怎麼發：\n・握法跟平常一樣，先裝成要從上面發\n・球放低，拍面打開，從下面切過去\n\n有人算過 35 次職業比賽的下手發球，發的人拿下 27 分。\n\n今天就練：發過網以後，彈兩下都要在發球格裡。\n\n被人這樣發過的，你當時有跑到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "法律諮詢節目「這樣可以嗎？」☎️\n\n來電：從下面發球，可以嗎？\n律師：可以。\n（球落地以前打到，就算發球）\n\n來電：什麼時候用最好？\n律師：他站很後面的時候。\n\n怎麼發：\n・握法跟平常一樣，先裝成要從上面發\n・球放低，拍面打開，從下面切過去\n\n有人算過 35 次職業比賽的下手發球，發的人拿下 27 分。\n\n今天就練：發過網以後，彈兩下都要在發球格裡。\n\n被人這樣發過的，你當時有跑到嗎？\n\nIs an underhand serve legal? Yes. Hit it before it lands and it counts. ☎️ Use it when your opponent stands way back: same grip, open face, slice under the ball.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "從下面發球，可以嗎？\n\n可以。規則只管一件事：球落地以前要打到。\n他站很後面的時候最好用，八公尺，兩秒鐘，很難跑到。\n\n你被這樣發過嗎？有跑到嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -542,5 +556,9 @@
    "八公尺、兩秒鐘",
    "自己算的：接球站底線後 3 公尺，球第一次落在網後 3 公尺（1.4 秒）、第二次在網後 6.4 公尺（2.1 秒）；到那裡大約 8.5 公尺"
   ]
- ]
+ ],
+ "en": {
+  "title": "Serving underhand. Is that legal?",
+  "ig": "Is an underhand serve legal? Yes. Hit it before it lands and it counts. ☎️ Use it when your opponent stands way back: same grip, open face, slice under the ball."
+ }
 }
