@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Into the tunnel. When will it come out?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 3.0,
    "words": 10,
    "text": "出來那一刻，心裡喊「現在」。",
-   "y": null
+   "y": null,
+   "en": "Say \"now\" in your head when it comes out."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，直直走。",
-   "y": null
+   "y": null,
+   "en": "Round one: a straight line."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 1.8,
    "words": 4,
    "text": "早了？晚了？",
-   "y": null
+   "y": null,
+   "en": "Early? Late?"
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，變長了。",
-   "y": null
+   "y": null,
+   "en": "Round two: it's longer."
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，往上爬。",
-   "y": null
+   "y": null,
+   "en": "Round three: uphill."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第四關，飛進雲裡。",
-   "y": null
+   "y": null,
+   "en": "Round four: into a cloud."
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後，裡面會彈一下。",
-   "y": null
+   "y": null,
+   "en": "Last one: it bounces in there."
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 1.8,
    "words": 5,
    "text": "再送你一顆。",
-   "y": null
+   "y": null,
+   "en": "Here's a bonus one."
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這顆，是火車。",
-   "y": null
+   "y": null,
+   "en": "This one's a train."
   },
   {
    "t": [
@@ -160,7 +170,8 @@
    "need": 2.5,
    "words": 8,
    "text": "時速一百公里的球，",
-   "y": null
+   "y": null,
+   "en": "On a 100 km/h ball,"
   },
   {
    "t": [
@@ -174,7 +185,8 @@
    "y": [
     1229,
     1356
-   ]
+   ],
+   "en": "0.1 seconds off means 2.8 meters off."
   },
   {
    "t": [
@@ -185,7 +197,8 @@
    "need": 2.5,
    "words": 8,
    "text": "落地唸彈，打到唸打。",
-   "y": null
+   "y": null,
+   "en": "Say \"bounce,\" then \"hit.\""
   },
   {
    "t": [
@@ -196,7 +209,8 @@
    "need": 2.75,
    "words": 9,
    "text": "旁邊的人看你？讓他看。",
-   "y": null
+   "y": null,
+   "en": "People staring at you? Let them."
   }
  ],
  "labels": [
@@ -418,7 +432,7 @@
    39.83
   ]
  ],
- "ig": "球進了隧道，什麼時候會出來？🚂\n\n看不到的那一段，在心裡喊「現在」。先喊，再看答案。\n\n一共五關：直直走、變長、往上爬、飛進雲裡，\n最後一關，球會在裡面彈一下。\n\n為什麼要練這個？\n時速 100 公里的球，差 0.1 秒就差 2.8 公尺，\n人都站對了，還是會打空。\n\n下次打球試試看：球落地，嘴巴唸「彈」；打到，唸「打」。\n真的唸出聲。旁邊的人會看你，讓他看。\n\n你五關中了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球進了隧道，什麼時候會出來？🚂\n\n看不到的那一段，在心裡喊「現在」。先喊，再看答案。\n\n一共五關：直直走、變長、往上爬、飛進雲裡，\n最後一關，球會在裡面彈一下。\n\n為什麼要練這個？\n時速 100 公里的球，差 0.1 秒就差 2.8 公尺，\n人都站對了，還是會打空。\n\n下次打球試試看：球落地，嘴巴唸「彈」；打到，唸「打」。\n真的唸出聲。旁邊的人會看你，讓他看。\n\n你五關中了幾關？\n\nThe ball goes into the tunnel. When will it come out? 🚂 Say \"now\" before you see it. At 100 km/h, being 0.1 seconds off means 2.8 meters. In your next match, say \"bounce\" when it lands and \"hit\" when you hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🚂\n\n球進隧道，看不到。\n什麼時候出來，心裡喊一聲「現在」。\n\n五關，最後一關球會在裡面彈一下。\n我自己做的，還是喊早了。\n\n打球也是差這一點點：時速 100 公里，差 0.1 秒就是 2.8 公尺。\n\n你五關中了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -437,5 +451,10 @@
    "小火車頭上裝一顆網球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "e4269f67c4a8ff18a75c778edd22e0c773dddcea",
+ "en": {
+  "title": "Into the tunnel. When will it come out?",
+  "ig": "The ball goes into the tunnel. When will it come out? 🚂 Say \"now\" before you see it. At 100 km/h, being 0.1 seconds off means 2.8 meters. In your next match, say \"bounce\" when it lands and \"hit\" when you hit."
+ }
 }

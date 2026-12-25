@@ -4,12 +4,12 @@
  "ep": 133,
  "cap": 2,
  "color": "#00F0FF",
- "name": "發球的窗口_只有一條縫",
- "file": "影片/318_發球的窗口_只有一條縫.mp4",
- "cover": "首圖/318_發球的窗口_只有一條縫.jpg",
- "music": "音軌/318_發球的窗口_只有一條縫_音樂.m4a",
- "sfx": "音軌/318_發球的窗口_只有一條縫_音效.m4a",
- "key": "這條縫",
+ "name": "發球能過網的縫_只有這麼窄",
+ "file": "影片/318_發球能過網的縫_只有這麼窄.mp4",
+ "cover": "首圖/318_發球能過網的縫_只有這麼窄.jpg",
+ "music": "音軌/318_發球能過網的縫_只有這麼窄_音樂.m4a",
+ "sfx": "音軌/318_發球能過網的縫_只有這麼窄_音效.m4a",
+ "key": "這麼窄",
  "size": [
   1080,
   1920
@@ -78,11 +78,12 @@
    ],
    "need": 4.0,
    "words": 14,
-   "text": "發球一直失誤／你對準這條縫了嗎？",
+   "text": "發球能過網的縫／只有這麼窄？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Your serve has to fit a gap this thin?"
   },
   {
    "t": [
@@ -96,7 +97,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "To mail a letter, you aim for the slot."
   },
   {
    "t": [
@@ -110,7 +112,8 @@
    "y": [
     1386,
     1461
-   ]
+   ],
+   "en": "A serve has a slot too, above the net."
   },
   {
    "t": [
@@ -124,7 +127,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Too low: into the net."
   },
   {
    "t": [
@@ -138,7 +142,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Too high: out."
   },
   {
    "t": [
@@ -152,7 +157,8 @@
    "y": [
     1158,
     1462
-   ]
+   ],
+   "en": "Hit it flat and the slot is just 30 cm."
   },
   {
    "t": [
@@ -166,7 +172,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "Brush up and the ball spins."
   },
   {
    "t": [
@@ -180,7 +187,8 @@
    "y": [
     1378,
     1469
-   ]
+   ],
+   "en": "A spinning ball curves down."
   },
   {
    "t": [
@@ -194,7 +202,8 @@
    "y": [
     1146,
     1466
-   ]
+   ],
+   "en": "Same speed, and now it's 60 cm."
   },
   {
    "t": [
@@ -208,7 +217,8 @@
    "y": [
     1394,
     1453
-   ]
+   ],
+   "en": "Today: brush up and clear the net higher."
   },
   {
    "t": [
@@ -222,7 +232,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "\"A little curve and it's in.\""
   }
  ],
  "labels": [
@@ -320,7 +331,7 @@
    51.0
   ]
  ],
- "ig": "發球就像投信，要對準網子上面那條縫。\n\n太低，掛網。太高，出界。\n平平打，這條縫只有 30 公分高。\n\n一樣的速度，由下往上刷，讓球轉起來，球會自己往下彎。縫就變成 60 公分，大了一倍。\n\n今天就練：往上刷，球過網高一點。先求進，再求快。\n\n（30 和 60 公分是我們自己算的：從 2.7 公尺高、時速 160 公里發出去，把空氣阻力和旋轉都算進去。）\n\n你的第二發，是輕輕推，還是敢往上刷？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #上旋發球",
+ "ig": "發球就像投信，要對準網子上面那條縫。\n\n太低，掛網。太高，出界。\n平平打，這條縫只有 30 公分高。\n\n一樣的速度，由下往上刷，讓球轉起來，球會自己往下彎。縫就變成 60 公分，大了一倍。\n\n今天就練：往上刷，球過網高一點。先求進，再求快。\n\n（30 和 60 公分是我們自己算的：從 2.7 公尺高、時速 160 公里發出去，把空氣阻力和旋轉都算進去。）\n\n你的第二發，是輕輕推，還是敢往上刷？\n\nA serve is like mailing a letter: you have to hit the slot 📮 Flat, the slot above the net is about 30 cm. Brush up for topspin and at the same speed it doubles to 60. Get it in first, then go faster.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #上旋發球",
  "threads": "發球其實是在投信。\n\n平平打，網子上面的縫只有 30 公分。\n讓球轉起來，一樣快，縫變成 60 公分。\n\n你第二發都怎麼打？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -335,5 +346,10 @@
    "發球線離網 6.40 公尺、網中間高 91.4 公分",
    "ITF 網球規則"
   ]
- ]
+ ],
+ "zh": "8f5ae830b64f64585546481f37c8ab3b1e155a0b",
+ "en": {
+  "title": "Your serve has to fit a gap this thin?",
+  "ig": "A serve is like mailing a letter: you have to hit the slot 📮 Flat, the slot above the net is about 30 cm. Brush up for topspin and at the same speed it doubles to 60. Get it in first, then go faster."
+ }
 }
