@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Missing short balls? You're standing still."
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1383,
     1485
-   ]
+   ],
+   "en": "Flash sale! Three seconds left!"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     193,
     1485
-   ]
+   ],
+   "en": "A short ball is a flash sale too."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1388,
     1483
-   ]
+   ],
+   "en": "Stand and wait, and it keeps dropping."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1023,
     1486
-   ]
+   ],
+   "en": "At your feet, it's sold out."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1388,
     1480
-   ]
+   ],
+   "en": "See it short? Three steps in, right away."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1382,
     1486
-   ]
+   ],
+   "en": "Hit it at the top!"
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1383,
     1485
-   ]
+   ],
+   "en": "Short backswing. No big swing."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     193,
     1485
-   ]
+   ],
+   "en": "Today: a friend tosses you short balls."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1382,
     1485
-   ]
+   ],
+   "en": "Step three, hit. Do ten."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1382,
     1490
-   ]
+   ],
+   "en": "Sold out."
   }
  ],
  "labels": [
@@ -403,7 +414,7 @@
    45.54
   ]
  ],
- "ig": "短球老是打不好？因為你站著等🛒\n\n短球就是限時特賣。\n球彈起來，到最高點，再掉到地上，只有 0.9 秒。\n站在底線等它過來，它已經掉到你腳邊了。\n\n這樣做：\n① 看到短，馬上往前三步，不要等它落地才動\n② 邊跑邊轉肩，拍子拉短就好\n③ 第三步踩穩，在最高點打\n\n今天就練：請朋友站在網子旁邊丟短球。\n踩一步喊一聲，一、二、三，踩到三就打，一次十顆。\n\n（右手打正拍的人，最後一步是左腳；左撇子反過來）\n\n你遇到短球，是往前衝，還是站著等？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球步伐",
+ "ig": "短球老是打不好？因為你站著等🛒\n\n短球就是限時特賣。\n球彈起來，到最高點，再掉到地上，只有 0.9 秒。\n站在底線等它過來，它已經掉到你腳邊了。\n\n這樣做：\n① 看到短，馬上往前三步，不要等它落地才動\n② 邊跑邊轉肩，拍子拉短就好\n③ 第三步踩穩，在最高點打\n\n今天就練：請朋友站在網子旁邊丟短球。\n踩一步喊一聲，一、二、三，踩到三就打，一次十顆。\n\n（右手打正拍的人，最後一步是左腳；左撇子反過來）\n\n你遇到短球，是往前衝，還是站著等？\n\nA short ball is a flash sale 🛒 It's only up for 0.9 seconds, so waiting at the baseline means it's already at your feet. Take three steps in, keep the backswing short, and hit it at the top.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球步伐",
  "threads": "短球老是打不好？因為你站著等。\n\n短球就是限時特賣：彈起來再掉到地上，只有 0.9 秒。\n看到短就往前三步，拍子拉短，在最高點打。\n\n今天練：朋友丟短球，喊一、二、三，踩到三就打，十顆。\n\n你遇到短球，是往前衝還是站著等？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -430,5 +441,10 @@
    "最後一步左腳在前（右手正拍）",
    "TennisOne〈Running Forehand〉：往前揮的時候踩的是左腳（拿拍手的另一邊），用側身站姿打到球"
   ]
- ]
+ ],
+ "zh": "c6f5b14cefb374048cd6f8ae841e6a2110056e5f",
+ "en": {
+  "title": "Missing short balls? You're standing still.",
+  "ig": "A short ball is a flash sale 🛒 It's only up for 0.9 seconds, so waiting at the baseline means it's already at your feet. Take three steps in, keep the backswing short, and hit it at the top."
+ }
 }
