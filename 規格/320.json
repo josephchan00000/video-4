@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serve on and off? You skipped a step"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1372,
     1484
-   ]
+   ],
+   "en": "Before you serve, don't rush."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1372,
     1484
-   ]
+   ],
+   "en": "He does it differently every time,"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1372,
     1484
-   ]
+   ],
+   "en": "so the ball goes anywhere."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1362,
     1493
-   ]
+   ],
+   "en": "Bounce it three times."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1383,
     1473
-   ]
+   ],
+   "en": "Any number works. Just keep it the same."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1362,
     1493
-   ]
+   ],
+   "en": "Breathe out."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1362,
     1493
-   ]
+   ],
+   "en": "Pick your target."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1362,
     1493
-   ]
+   ],
+   "en": "Then toss."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1389,
     1467
-   ]
+   ],
+   "en": "It helps when you're nervous, too."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1383,
     1473
-   ]
+   ],
+   "en": "Today: do the whole routine ten times."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1336,
     1519
-   ]
+   ],
+   "en": "Please enjoy."
   }
  ],
  "labels": [
@@ -300,7 +312,7 @@
    52.83
   ]
  ],
- "ig": "發球忽好忽壞，先不要改動作，先把「前面」固定下來。\n\n一、球彈三下。幾下都行，每次要一樣。\n二、吐一口氣，肩膀放下來。\n三、想好要打哪裡，看一眼那個地方。\n四、才拋球。\n\n有研究把一百一十二個實驗結果放在一起看：上場前有固定動作的人表現比較好，有壓力的時候也有用，新手、高手都一樣。\n\n今天就練：不求進，整套做十次，十次要長得一樣。\n\n你發球前會彈幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
+ "ig": "發球忽好忽壞，先不要改動作，先把「前面」固定下來。\n\n一、球彈三下。幾下都行，每次要一樣。\n二、吐一口氣，肩膀放下來。\n三、想好要打哪裡，看一眼那個地方。\n四、才拋球。\n\n有研究把一百一十二個實驗結果放在一起看：上場前有固定動作的人表現比較好，有壓力的時候也有用，新手、高手都一樣。\n\n今天就練：不求進，整套做十次，十次要長得一樣。\n\n你發球前會彈幾下？\n\nBounce, breathe out, pick a target, toss 🍵 The number of bounces doesn't matter. Doing the same thing every time does.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球",
  "threads": "發球忽好忽壞，先固定「前面」：\n\n球彈三下、吐一口氣、想好打哪裡、才拋球。\n幾下都行，重點是每次都一樣。\n\n你發球前會彈幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -311,5 +323,10 @@
    "「球彈三下」是示範，次數沒有標準；重點是固定",
    "同上：不受動作種類影響"
   ]
- ]
+ ],
+ "zh": "69317ed4e0f6fff22bb1bb1472b8274366ecaa67",
+ "en": {
+  "title": "Serve on and off? You skipped a step",
+  "ig": "Bounce, breathe out, pick a target, toss 🍵 The number of bounces doesn't matter. Doing the same thing every time does."
+ }
 }

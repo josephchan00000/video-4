@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It lands by the line. In or out?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看落地，進還是出？",
-   "y": null
+   "y": null,
+   "en": "Watch the bounce. In or out?"
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 5,
    "text": "差二十公分。",
-   "y": null
+   "y": null,
+   "en": "Out by 20 cm."
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 5,
    "text": "壓到三公分。",
-   "y": null
+   "y": null,
+   "en": "In by 3 cm."
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 2.0,
    "words": 6,
    "text": "壓線的是影子。",
-   "y": null
+   "y": null,
+   "en": "Out. That was only its shadow."
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 5,
    "text": "壓到四公釐。",
-   "y": null
+   "y": null,
+   "en": "In by 4 mm."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 5,
    "text": "壓到兩公釐。",
-   "y": null
+   "y": null,
+   "en": "In by 2 mm."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 1.8,
    "words": 5,
    "text": "線審下班了。",
-   "y": null
+   "y": null,
+   "en": "The line judge is off duty."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 1.8,
    "words": 5,
    "text": "線，也收走了。",
-   "y": null
+   "y": null,
+   "en": "He took the line home, too."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 2.0,
    "words": 6,
    "text": "線審也會看歪：",
-   "y": null
+   "y": null,
+   "en": "Line judges get it wrong too:"
   },
   {
    "t": [
@@ -215,7 +225,8 @@
    "need": 3.0,
    "words": 10,
    "text": "八成四，是把進的看成出。",
-   "y": null
+   "y": null,
+   "en": "84% of their misses call an in ball out."
   },
   {
    "t": [
@@ -226,7 +237,8 @@
    "need": 3.0,
    "words": 10,
    "text": "差一點出界，常常是進的。",
-   "y": null
+   "y": null,
+   "en": "\"Just out\" is very often in."
   }
  ],
  "labels": [
@@ -320,7 +332,7 @@
    47.75
   ]
  ],
- "ig": "這顆球，進？還是出？\n\n五顆球，只看一次，馬上喊。\n第一顆差二十公分，最後一顆只差兩公釐。\n\n會喊錯不是你眼睛不好。球在飛，眼睛會往球飛的方向多看一點，所以進的球常常看起來像出界。\n職業線審也一樣：研究溫布頓的誤判，八成四都是把進的看成出的。\n\n所以下次覺得「差一點出界」，先想一下，它常常是進的。\n\n五顆你對幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這顆球，進？還是出？\n\n五顆球，只看一次，馬上喊。\n第一顆差二十公分，最後一顆只差兩公釐。\n\n會喊錯不是你眼睛不好。球在飛，眼睛會往球飛的方向多看一點，所以進的球常常看起來像出界。\n職業線審也一樣：研究溫布頓的誤判，八成四都是把進的看成出的。\n\n所以下次覺得「差一點出界」，先想一下，它常常是進的。\n\n五顆你對幾顆？\n\nYour eyes push a moving ball a bit further along its path, so balls that are in often look out 👀 Even line judges do it: 84% of their misses called an in ball out.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "考你當線審：五顆球，進還是出。\n\n最後一顆只差兩公釐，我自己喊錯。\n\n職業線審看錯的，八成四是把進的看成出。覺得差一點出界，常常是進的。\n\n你對幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -339,5 +351,10 @@
    "線審把線帶回家",
    "劇情"
   ]
- ]
+ ],
+ "zh": "053f14c71933cb46958eb8d4a37a7d817f30908c",
+ "en": {
+  "title": "It lands by the line. In or out?",
+  "ig": "Your eyes push a moving ball a bit further along its path, so balls that are in often look out 👀 Even line judges do it: 84% of their misses called an in ball out."
+ }
 }
