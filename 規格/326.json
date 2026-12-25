@@ -4,12 +4,12 @@
  "ep": 141,
  "cap": 2,
  "color": "#00F0FF",
- "name": "讓球死在網前_接雞蛋的手",
- "file": "影片/326_讓球死在網前_接雞蛋的手.mp4",
- "cover": "首圖/326_讓球死在網前_接雞蛋的手.jpg",
- "music": "音軌/326_讓球死在網前_接雞蛋的手_音樂.m4a",
- "sfx": "音軌/326_讓球死在網前_接雞蛋的手_音效.m4a",
- "key": "接雞蛋",
+ "name": "放小球不要用力_像接一顆生雞蛋",
+ "file": "影片/326_放小球不要用力_像接一顆生雞蛋.mp4",
+ "cover": "首圖/326_放小球不要用力_像接一顆生雞蛋.jpg",
+ "music": "音軌/326_放小球不要用力_像接一顆生雞蛋_音樂.m4a",
+ "sfx": "音軌/326_放小球不要用力_像接一顆生雞蛋_音效.m4a",
+ "key": "生雞蛋",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "放小球總是太長／你會接雞蛋嗎？",
+   "text": "放小球不要用力／像接一顆生雞蛋",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Drop shots: soft, like catching an egg"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Stiff hand, broken egg."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "Give with your hand, and it's fine."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Same at the net."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1378,
     1471
-   ]
+   ],
+   "en": "Stiff hand, and it flies to the baseline."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1386,
     1461
-   ]
+   ],
+   "en": "Loosen your hand right at contact."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1383,
     1465
-   ]
+   ],
+   "en": "Let the racket give. Only 40% speed left."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1383,
     1467
-   ]
+   ],
+   "en": "It drops behind the net, out of reach."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1392,
     1456
-   ]
+   ],
+   "en": "Try this: toss a ball up, catch it softly."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1373,
     1476
-   ]
+   ],
+   "en": "…This one broke."
   }
  ],
  "labels": [
@@ -290,7 +300,7 @@
    47.46
   ]
  ],
- "ig": "有人丟一顆雞蛋給你，你會怎麼接？\n手一硬，蛋就破。手跟著往後，蛋就沒事。\n\n網前放小球，就是同一隻手。\n\n實驗量過：一般截擊，球來多快，就回多快。放小球，回去的速度只剩四成，球就軟軟掉在網子後面。\n\n碰球那一刻，手放鬆一點，讓拍子往後讓一點點。\n\n今天就練：把球往上丟，用拍子軟軟接住，不讓它彈起來。學會了，換真的雞蛋。\n\n先不要在客廳練。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #放小球 #截擊",
+ "ig": "有人丟一顆雞蛋給你，你會怎麼接？\n手一硬，蛋就破。手跟著往後，蛋就沒事。\n\n網前放小球，就是同一隻手。\n\n實驗量過：一般截擊，球來多快，就回多快。放小球，回去的速度只剩四成，球就軟軟掉在網子後面。\n\n碰球那一刻，手放鬆一點，讓拍子往後讓一點點。\n\n今天就練：把球往上丟，用拍子軟軟接住，不讓它彈起來。學會了，換真的雞蛋。\n\n先不要在客廳練。\n\nHow would you catch an egg? With a soft hand 🥚 Same with a drop shot: loosen your grip at contact and let the racket give a little. The ball keeps only about 40% of its speed. Practice with a ball first. Not in the living room.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #放小球 #截擊",
  "threads": "放小球的手，就是接雞蛋的手。\n\n手硬，球來多快回多快。\n手一軟，速度只剩四成。\n\n你敢用拍子接真的雞蛋嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -301,5 +311,10 @@
    "手放鬆、拍子往後讓",
    "同一篇：放小球時前臂肌肉用力比較少、拍頭往前移動比較少，碰球後拍子被往後推；論文自己也用「徒手接生雞蛋」來形容"
   ]
- ]
+ ],
+ "zh": "c6f5b14cefb374048cd6f8ae841e6a2110056e5f",
+ "en": {
+  "title": "Drop shots: soft, like catching an egg",
+  "ig": "How would you catch an egg? With a soft hand 🥚 Same with a drop shot: loosen your grip at contact and let the racket give a little. The ball keeps only about 40% of its speed. Practice with a ball first. Not in the living room."
+ }
 }
