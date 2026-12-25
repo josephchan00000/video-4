@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Backhand: one hand or two?"
   },
   {
    "t": [
@@ -100,7 +101,8 @@
    "y": [
     1374,
     1485
-   ]
+   ],
+   "en": "Backhand: how many hands?"
   },
   {
    "t": [
@@ -114,7 +116,8 @@
    "y": [
     1374,
     1485
-   ]
+   ],
+   "en": "Four questions will tell you."
   },
   {
    "t": [
@@ -128,7 +131,8 @@
    "y": [
     1379,
     1480
-   ]
+   ],
+   "en": "Q1: Do high balls scare you?"
   },
   {
    "t": [
@@ -142,7 +146,8 @@
    "y": [
     466,
     1486
-   ]
+   ],
+   "en": "Yes? Go with two."
   },
   {
    "t": [
@@ -156,7 +161,8 @@
    "y": [
     1374,
     1485
-   ]
+   ],
+   "en": "Two hands can hold it off."
   },
   {
    "t": [
@@ -170,7 +176,8 @@
    "y": [
     1379,
     1480
-   ]
+   ],
+   "en": "Q2: Is it steady in one hand?"
   },
   {
    "t": [
@@ -184,7 +191,8 @@
    "y": [
     466,
     1486
-   ]
+   ],
+   "en": "Shaky? Two hands again."
   },
   {
    "t": [
@@ -198,7 +206,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Q3: Always just out of reach?"
   },
   {
    "t": [
@@ -212,7 +221,8 @@
    "y": [
     926,
     1484
-   ]
+   ],
+   "en": "Yes? Go with one."
   },
   {
    "t": [
@@ -226,7 +236,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "One arm reaches farther."
   },
   {
    "t": [
@@ -240,7 +251,8 @@
    "y": [
     1374,
     1486
-   ]
+   ],
+   "en": "Q4: Do you love to slice?"
   },
   {
    "t": [
@@ -254,7 +266,8 @@
    "y": [
     926,
     1486
-   ]
+   ],
+   "en": "Love it? One hand again."
   },
   {
    "t": [
@@ -268,7 +281,8 @@
    "y": [
     1374,
     1481
-   ]
+   ],
+   "en": "Two all. It's a tie."
   },
   {
    "t": [
@@ -282,7 +296,8 @@
    "y": [
     1389,
     1462
-   ]
+   ],
+   "en": "Studies agree: same speed, same accuracy."
   },
   {
    "t": [
@@ -296,7 +311,8 @@
    "y": [
     225,
     1477
-   ]
+   ],
+   "en": "Today: hit ten of each."
   },
   {
    "t": [
@@ -310,7 +326,8 @@
    "y": [
     1379,
     1481
-   ]
+   ],
+   "en": "Whichever goes in more is yours."
   },
   {
    "t": [
@@ -324,7 +341,8 @@
    "y": [
     1374,
     1485
-   ]
+   ],
+   "en": "Result: you need to warm up first."
   }
  ],
  "labels": [
@@ -561,7 +579,7 @@
    58.04
   ]
  ],
- "ig": "反拍要用幾隻手？走四題就知道📖\n\nQ1 球彈到肩膀高，你會怕嗎？會怕，雙手 +1\nQ2 只用一隻手，拿得穩嗎？會抖，雙手 +1\nQ3 跑到了還是差一點搆不到？常常，單手 +1\nQ4 你愛切球嗎？超愛，單手 +1\n\n算出來平手怎麼辦？\n研究找了 20 個選手來打，兩種反拍的球速和準度沒有明顯差別，所以沒有誰比較高級。\n今天就練：兩種各打十顆，進比較多的那個就是你的。\n\n小提醒：選雙手的人，也要早點學單手切球，搆不到的時候救你一命。\n\n打之前記得先暖身，不然結果會跟她一樣。\n\n你走出來是幾比幾？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反拍 #網球教學",
+ "ig": "反拍要用幾隻手？走四題就知道📖\n\nQ1 球彈到肩膀高，你會怕嗎？會怕，雙手 +1\nQ2 只用一隻手，拿得穩嗎？會抖，雙手 +1\nQ3 跑到了還是差一點搆不到？常常，單手 +1\nQ4 你愛切球嗎？超愛，單手 +1\n\n算出來平手怎麼辦？\n研究找了 20 個選手來打，兩種反拍的球速和準度沒有明顯差別，所以沒有誰比較高級。\n今天就練：兩種各打十顆，進比較多的那個就是你的。\n\n小提醒：選雙手的人，也要早點學單手切球，搆不到的時候救你一命。\n\n打之前記得先暖身，不然結果會跟她一樣。\n\n你走出來是幾比幾？\n\nOne hand or two? Four quick questions: high balls, a shaky wrist, reach, and slices. If it's a tie, research found about the same speed and accuracy, so hit ten of each and keep the one that goes in more 📖\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反拍 #網球教學",
  "threads": "反拍要單手還是雙手？四題就知道📖\n\n怕高球、一隻手會抖：雙手。\n老是搆不到、愛切球：單手。\n平手的話，兩種各打十顆，進比較多的就是你的。\n\n你走出來是幾比幾？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -580,5 +598,10 @@
    "科學上沒有說哪一種比較強；選雙手的人要早點學單手切球",
    "Genevois、Reid、Rogowski、Crespo 2015（Journal of Sports Science and Medicine 14, 194–202）"
   ]
- ]
+ ],
+ "zh": "2f80fc4815a3c5da43f118d0f0a78362725bf428",
+ "en": {
+  "title": "Backhand: one hand or two?",
+  "ig": "One hand or two? Four quick questions: high balls, a shaky wrist, reach, and slices. If it's a tie, research found about the same speed and accuracy, so hit ten of each and keep the one that goes in more 📖"
+ }
 }
