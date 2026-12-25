@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 mistakes in this forehand. Find them?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "這個正拍，有三個錯。",
-   "y": null
+   "y": null,
+   "en": "This forehand has three mistakes."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.25,
    "words": 7,
    "text": "你是教練，找出來。",
-   "y": null
+   "y": null,
+   "en": "You're the coach. Find them."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 2.25,
    "words": 7,
    "text": "慢動作，看第一次。",
-   "y": null
+   "y": null,
+   "en": "Slow motion, first look."
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 2.25,
    "words": 7,
    "text": "換一邊，再看一次。",
-   "y": null
+   "y": null,
+   "en": "Now from the other side."
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 2.25,
    "words": 7,
    "text": "找到幾個？先記住。",
-   "y": null
+   "y": null,
+   "en": "How many so far? Remember your answer."
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第一個，頭先抬起來了。",
-   "y": null
+   "y": null,
+   "en": "One: the head comes up too soon."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛，留在擊球點。",
-   "y": null
+   "y": null,
+   "en": "Keep your eyes on the contact point."
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二個，左手垂著。",
-   "y": null
+   "y": null,
+   "en": "Two: the left hand just hangs there."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.75,
    "words": 9,
    "text": "先指著球，再收到胸口。",
-   "y": null
+   "y": null,
+   "en": "Point at the ball, then tuck it in."
   },
   {
    "t": [
@@ -176,7 +186,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第三個，重心往後倒。",
-   "y": null
+   "y": null,
+   "en": "Three: the weight falls backward."
   },
   {
    "t": [
@@ -187,7 +198,8 @@
    "need": 2.5,
    "words": 8,
    "text": "後腳推出去，往前踩。",
-   "y": null
+   "y": null,
+   "en": "Push off the back foot and step in."
   },
   {
    "t": [
@@ -198,7 +210,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三個都改好，再看一次。",
-   "y": null
+   "y": null,
+   "en": "All three fixed. One more look."
   },
   {
    "t": [
@@ -209,7 +222,8 @@
    "need": 2.25,
    "words": 7,
    "text": "下一件作品，是你。",
-   "y": null
+   "y": null,
+   "en": "The next exhibit is you."
   },
   {
    "t": [
@@ -220,7 +234,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拍下來，慢動作看。",
-   "y": null
+   "y": null,
+   "en": "Film yourself and watch in slow motion."
   },
   {
    "t": [
@@ -231,7 +246,8 @@
    "need": 2.5,
    "words": 8,
    "text": "三個錯，一次改一個。",
-   "y": null
+   "y": null,
+   "en": "Three mistakes? Fix one at a time."
   }
  ],
  "labels": [
@@ -269,7 +285,7 @@
    57.71
   ]
  ],
- "ig": "這個正拍有三個錯，你找得到幾個？🏛️\n\n慢動作放三次，先記住你的答案，再看導覽員的雷射筆。\n\n1 頭先抬起來了 → 眼睛留在擊球點\n2 左手垂著 → 先指著球，再收到胸口\n3 重心往後倒 → 後腳推出去，往前踩\n\n今天就練：手機架好，拍自己打十顆，慢動作看一遍。\n三個錯，一次改一個，不要一起改。\n\n下一件作品，是你。\n\n你最常犯哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這個正拍有三個錯，你找得到幾個？🏛️\n\n慢動作放三次，先記住你的答案，再看導覽員的雷射筆。\n\n1 頭先抬起來了 → 眼睛留在擊球點\n2 左手垂著 → 先指著球，再收到胸口\n3 重心往後倒 → 後腳推出去，往前踩\n\n今天就練：手機架好，拍自己打十顆，慢動作看一遍。\n三個錯，一次改一個，不要一起改。\n\n下一件作品，是你。\n\n你最常犯哪一個？\n\nThis forehand has three mistakes. How many can you find? 🏛️ You get slow motion from two sides. Then film ten of your own and look for the same three. Fix one at a time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "美術館裡有一座正拍，三個錯。你找得到幾個？🏛️\n\n答案都很常見，我自己就中兩個。\n手機架起來拍自己，慢動作看，一次改一個就好。\n\n你最常犯哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -288,5 +304,10 @@
    "動作",
    "遊戲裡的正拍動作，三個錯是另外加上去的，改好的那一次把三個都拿掉"
   ]
- ]
+ ],
+ "zh": "2a27db52d802b9b674e0db35e5fb4e3100cc6926",
+ "en": {
+  "title": "3 mistakes in this forehand. Find them?",
+  "ig": "This forehand has three mistakes. How many can you find? 🏛️ You get slow motion from two sides. Then film ten of your own and look for the same three. Fix one at a time."
+ }
 }

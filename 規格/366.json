@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One flash of lightning. Who moved?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "亮一秒，誰換位置？",
-   "y": null
+   "y": null,
+   "en": "One second of light. Who moved?"
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰換了位置？",
-   "y": null
+   "y": null,
+   "en": "Who moved?"
   },
   {
    "t": [
@@ -109,7 +112,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰換了位置？",
-   "y": null
+   "y": null,
+   "en": "Who moved?"
   },
   {
    "t": [
@@ -131,7 +135,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰換了位置？",
-   "y": null
+   "y": null,
+   "en": "Who moved?"
   },
   {
    "t": [
@@ -153,7 +158,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰換了位置？",
-   "y": null
+   "y": null,
+   "en": "Who moved?"
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰換了位置？",
-   "y": null
+   "y": null,
+   "en": "Who moved?"
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.75,
    "words": 9,
    "text": "沒有人動，動的是球網。",
-   "y": null
+   "y": null,
+   "en": "Nobody moved. The net did."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 2.75,
    "words": 9,
    "text": "兩分中間，有二十五秒。",
-   "y": null
+   "y": null,
+   "en": "You get 25 seconds between points."
   },
   {
    "t": [
@@ -208,7 +217,8 @@
    "need": 2.5,
    "words": 8,
    "text": "花一秒，看他站哪裡。",
-   "y": null
+   "y": null,
+   "en": "Use one to see where they stand."
   },
   {
    "t": [
@@ -219,7 +229,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一秒，夠你看一眼對面。",
-   "y": null
+   "y": null,
+   "en": "One second is enough for a look."
   }
  ],
  "labels": [
@@ -281,7 +292,7 @@
    54.42
   ]
  ],
- "ig": "閃電只亮一秒，誰換了位置？⚡\n\n先看清楚，黑一秒，再亮的時候選一個號碼。\n\n一共五關，從四個人到十二個人。\n最後一關很多人會選錯，先不要往下看留言。\n\n打球也一樣：兩分中間有二十五秒，\n大部分的人都在看自己的球拍。\n下一分開始前，抬頭看對面一秒就好：\n他站在哪裡、誰守在網前。\n\n你最後一關選了幾號？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "閃電只亮一秒，誰換了位置？⚡\n\n先看清楚，黑一秒，再亮的時候選一個號碼。\n\n一共五關，從四個人到十二個人。\n最後一關很多人會選錯，先不要往下看留言。\n\n打球也一樣：兩分中間有二十五秒，\n大部分的人都在看自己的球拍。\n下一分開始前，抬頭看對面一秒就好：\n他站在哪裡、誰守在網前。\n\n你最後一關選了幾號？\n\nLightning shows you everyone for one second. Then it's dark, then another flash. Who moved? ⚡ Between points most people look at their strings. Look up for one second and see where your opponents are standing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "閃電亮一秒，誰換了位置？⚡\n\n四個人、六個人、八個人、十個人、十二個人。\n最後一關我自己也沒看出來。\n\n每一分開始前，抬頭看對面一秒就夠。\n\n你最後一關選了幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -300,5 +311,10 @@
    "球網自己走路",
    "劇情"
   ]
- ]
+ ],
+ "zh": "acdae2b78aaf9d421a721228763a9acad856063f",
+ "en": {
+  "title": "One flash of lightning. Who moved?",
+  "ig": "Lightning shows you everyone for one second. Then it's dark, then another flash. Who moved? ⚡ Between points most people look at their strings. Look up for one second and see where your opponents are standing."
+ }
 }
