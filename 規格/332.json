@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Down the pipe. Which hole does it exit?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球從哪個洞出來？",
-   "y": null
+   "y": null,
+   "en": "Which hole will it come out of?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 4,
    "text": "選 A 到 F。",
-   "y": null
+   "y": null,
+   "en": "Pick A to F."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 2,
    "text": "是 E！",
-   "y": null
+   "y": null,
+   "en": "It's E!"
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 3,
    "text": "堵住了。",
-   "y": null
+   "y": null,
+   "en": "It's clogged."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 2,
    "text": "通了。",
-   "y": null
+   "y": null,
+   "en": "Unclogged."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 3.25,
    "words": 11,
    "text": "太快的球，眼睛追不完全程。",
-   "y": null
+   "y": null,
+   "en": "Your eyes can't follow a fast ball all the way."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 3.5,
    "words": 12,
    "text": "頂尖打者，先看它會彈的地方。",
-   "y": null
+   "y": null,
+   "en": "Top batters look ahead to the bounce."
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 2.75,
    "words": 9,
    "text": "追不到，就先去出口等。",
-   "y": null
+   "y": null,
+   "en": "Can't keep up? Go wait at the exit."
   }
  ],
  "labels": [
@@ -247,7 +256,7 @@
    53.79
   ]
  ],
- "ig": "球鑽進水管，會從哪個洞出來？\n\n你選幾號？先選好，再看答案。\n\n一共五關，三根水管變成九根，\n會繞圈、會交叉，還有三根是死路。\n\n是不是一直追，追一追就跟丟了？\n打球也是這樣：太快的球，眼睛追不完全程。\n\n研究人員拍過頂尖板球打者的眼睛，\n他們不是從頭追到尾，\n是先把眼睛跳到球會彈的地方，在那裡等它。\n\n下次接快一點的球，試試看：\n對手一碰到球，先看它會落在哪裡。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球鑽進水管，會從哪個洞出來？\n\n你選幾號？先選好，再看答案。\n\n一共五關，三根水管變成九根，\n會繞圈、會交叉，還有三根是死路。\n\n是不是一直追，追一追就跟丟了？\n打球也是這樣：太快的球，眼睛追不完全程。\n\n研究人員拍過頂尖板球打者的眼睛，\n他們不是從頭追到尾，\n是先把眼睛跳到球會彈的地方，在那裡等它。\n\n下次接快一點的球，試試看：\n對手一碰到球，先看它會落在哪裡。\n\n你是第幾關跟丟的？\n\nThe ball drops into the pipes. Which hole does it come out of? 🚿 Lose it halfway? Everyone does. Researchers filmed top cricket batters, and their eyes jump ahead to where the ball will bounce.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：球從哪個洞出來？\n\n五關，三根水管變九根。\n最後一關，答案出來之後還有事。\n\n打球也一樣，太快的球追不完全程，頂尖打者會先看它要彈的地方。\n\n你選 A 到 F 哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -262,5 +271,10 @@
    "馬桶噴球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f87d3d95db0315d21a80668b9718c77667d35b25",
+ "en": {
+  "title": "Down the pipe. Which hole does it exit?",
+  "ig": "The ball drops into the pipes. Which hole does it come out of? 🚿 Lose it halfway? Everyone does. Researchers filmed top cricket batters, and their eyes jump ahead to where the ball will bounce."
+ }
 }
