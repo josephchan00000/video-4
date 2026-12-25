@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One flash, and someone's gone. Who?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1390,
     1493
-   ]
+   ],
+   "en": "With every flash, one disappears."
   },
   {
    "t": [
@@ -112,7 +114,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "The penguin is gone."
   },
   {
    "t": [
@@ -140,7 +143,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "The sunflower is gone."
   },
   {
    "t": [
@@ -168,7 +172,8 @@
    "y": [
     1390,
     1498
-   ]
+   ],
+   "en": "The dinosaur is gone."
   },
   {
    "t": [
@@ -196,7 +201,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "The snowman is gone."
   },
   {
    "t": [
@@ -224,7 +230,8 @@
    "y": [
     1488,
     1593
-   ]
+   ],
+   "en": "It was the bench."
   },
   {
    "t": [
@@ -238,7 +245,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "They were helping with the photo."
   },
   {
    "t": [
@@ -252,7 +260,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Grab a ball: eyes down, two seconds."
   },
   {
    "t": [
@@ -266,7 +275,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Pick it up, then check on him again."
   }
  ],
  "labels": [
@@ -356,7 +366,7 @@
    48.83
   ]
  ],
- "ig": "這張全家福，少了誰？📸\n\n快門一閃，就會少一個。\n第一關六個人，最後一關五十個人。\n（最後一關，少的不是人）\n\n明明就在眼前，為什麼看不到？\n因為畫面一閃，你的眼睛就抓不到變化。\n這不是你眼睛不好，做實驗的人也一樣，有的畫面要找二十秒。\n\n打球也會遇到：\n低頭撿個球，不過兩秒，\n對手可能已經從底線走到網前。\n\n所以撿完球，先抬頭看他一眼，再決定怎麼打。\n\n你是第幾關開始找不到的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這張全家福，少了誰？📸\n\n快門一閃，就會少一個。\n第一關六個人，最後一關五十個人。\n（最後一關，少的不是人）\n\n明明就在眼前，為什麼看不到？\n因為畫面一閃，你的眼睛就抓不到變化。\n這不是你眼睛不好，做實驗的人也一樣，有的畫面要找二十秒。\n\n打球也會遇到：\n低頭撿個球，不過兩秒，\n對手可能已經從底線走到網前。\n\n所以撿完球，先抬頭看他一眼，再決定怎麼打。\n\n你是第幾關開始找不到的？\n\nOne flash, and someone in the family photo is gone. Who? 📸 Six in the first level, fifty in the last. When the picture blinks, your eyes can't catch the change. In tennis, you look down for a ball, and two seconds later he's at the net. So look up first. At which level did you give up?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰📸 這張全家福，少了誰？\n\n六個人 → 十二個 → 二十五個 → 三十六個 → 五十個。\n最後一關，少的不是人。\n\n打球也一樣：低頭撿球兩秒，對手可能已經走到網前。\n撿完球，再看他一眼。\n\n你是第幾關找不到的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -371,5 +381,10 @@
    "兩秒可以從底線走到網前",
    "用算的：底線到網前約 10 公尺，兩秒＝每秒 5 公尺，是小跑步的速度"
   ]
- ]
+ ],
+ "zh": "a4a8f4c9f2d4d3d249d674c0338e69404edf15fb",
+ "en": {
+  "title": "One flash, and someone's gone. Who?",
+  "ig": "One flash, and someone in the family photo is gone. Who? 📸 Six in the first level, fifty in the last. When the picture blinks, your eyes can't catch the change. In tennis, you look down for a ball, and two seconds later he's at the net. So look up first. At which level did you give up?"
+ }
 }
