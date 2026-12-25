@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A blister on your hand. Will you pop it?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     293,
     366
-   ]
+   ],
+   "en": "Bubble wrap in front of you. Don't pop it."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     152,
     380
-   ]
+   ],
+   "en": "A blister on your hand is the same."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     287,
     372
-   ]
+   ],
+   "en": "Tear off the skin, and germs get in."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     283,
     1447
-   ]
+   ],
+   "en": "Don't tear it. Wash it, cover it."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     279,
     380
-   ]
+   ],
+   "en": "Tape the spots that rub before you play."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     269,
     390
-   ]
+   ],
+   "en": "Dry your hands."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     270,
     389
-   ]
+   ],
+   "en": "Put on a fresh grip."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     292,
     367
-   ]
+   ],
+   "en": "Today: tape the red spots before you play."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     258,
     541
-   ]
+   ],
+   "en": "Pop."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     270,
     389
-   ]
+   ],
+   "en": "…Sorry."
   }
  ],
  "labels": [
@@ -300,7 +311,7 @@
    40.33
   ]
  ],
- "ig": "泡泡紙在你面前，忍住，不要按🫧\n手上的水泡，也是一樣。\n\n那層皮是身體自己做的繃帶。撕掉，細菌就進去了。\n洗乾淨、貼起來，中間留一點空。\n\n打之前先做三件事：\n1 會磨的地方先貼膠帶\n2 手擦乾\n3 握把布換新的\n\n今天就做：看一下自己的手，紅紅的地方先貼好再打。\n（很大很痛、變紅變熱或流膿，就去看醫生。）\n\n你的水泡都長在哪裡：大拇指、食指下面，還是手掌？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #水泡",
+ "ig": "泡泡紙在你面前，忍住，不要按🫧\n手上的水泡，也是一樣。\n\n那層皮是身體自己做的繃帶。撕掉，細菌就進去了。\n洗乾淨、貼起來，中間留一點空。\n\n打之前先做三件事：\n1 會磨的地方先貼膠帶\n2 手擦乾\n3 握把布換新的\n\n今天就做：看一下自己的手，紅紅的地方先貼好再打。\n（很大很痛、變紅變熱或流膿，就去看醫生。）\n\n你的水泡都長在哪裡：大拇指、食指下面，還是手掌？\n\nA blister is a bandage your body made. Don't tear it: wash it, cover it, leave a little gap 🫧 If it's big, very sore, hot, red or oozing, see a doctor.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #水泡",
  "threads": "手上起水泡，忍住，不要按。\n\n那層皮是身體自己做的繃帶，撕掉細菌就進去。洗乾淨、貼起來。下次打之前，會磨的地方先貼膠帶。\n\n你的水泡都長在哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -319,5 +330,10 @@
    "很大很痛、有感染的樣子要給醫生看",
    "AAD、Cleveland Clinic 同上"
   ]
- ]
+ ],
+ "zh": "38f11d0893f4d10fd9875faf18626023e4c58c68",
+ "en": {
+  "title": "A blister on your hand. Will you pop it?",
+  "ig": "A blister is a bandage your body made. Don't tear it: wash it, cover it, leave a little gap 🫧 If it's big, very sore, hot, red or oozing, see a doctor."
+ }
 }

@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Count the yellow ball over the net"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "只數黃色那顆。",
-   "y": null
+   "y": null,
+   "en": "Only count the yellow one."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.25,
    "words": 7,
    "text": "過網一次，算一次。",
-   "y": null
+   "y": null,
+   "en": "Every net crossing counts as one."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 1.8,
    "words": 1,
    "text": "停。",
-   "y": null
+   "y": null,
+   "en": "Stop."
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 1.8,
    "words": 4,
    "text": "過網幾次？",
-   "y": null
+   "y": null,
+   "en": "How many times?"
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 1.8,
    "words": 3,
    "text": "十七次！",
-   "y": null
+   "y": null,
+   "en": "Seventeen!"
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 2.5,
    "words": 8,
    "text": "那你有看到恐龍嗎？",
-   "y": null
+   "y": null,
+   "en": "But did you see the dinosaur?"
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 2.25,
    "words": 7,
    "text": "牠從這裡走過去。",
-   "y": null
+   "y": null,
+   "en": "He walked right through here."
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一半的人都沒看到。",
-   "y": null
+   "y": null,
+   "en": "Half of all people miss him."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.0,
    "words": 6,
    "text": "還跳了一段舞。",
-   "y": null
+   "y": null,
+   "en": "He even did a little dance."
   },
   {
    "t": [
@@ -176,7 +186,8 @@
    "need": 2.75,
    "words": 9,
    "text": "還有，球場本來是綠的。",
-   "y": null
+   "y": null,
+   "en": "Also, the court used to be green."
   },
   {
    "t": [
@@ -187,7 +198,8 @@
    "need": 1.8,
    "words": 5,
    "text": "打球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same on court."
   },
   {
    "t": [
@@ -198,7 +210,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球打出去，就看對手。",
-   "y": null
+   "y": null,
+   "en": "After you hit, watch your opponent."
   },
   {
    "t": [
@@ -209,7 +222,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球看得太緊，人就不見了。",
-   "y": null
+   "y": null,
+   "en": "Stare at the ball, and people vanish."
   }
  ],
  "labels": [
@@ -281,7 +295,7 @@
    55.79
   ]
  ],
- "ig": "場上有兩顆球，只數黃色那顆🟡\n\n十五秒，過網幾次？你先選好，再看答案。\nA 15　B 16　C 17　D 18\n\n答對的先別高興。\n那你有看到恐龍嗎？\n\n倒回去看，牠從場中間走過去，還停下來跳了一段。\n還有，球場本來是綠的。\n\n這不是你眼睛不好。一九九九年有一個很有名的實驗，專心數傳球的人，大約一半沒看到走過去的大猩猩。\n\n打球也一樣：球來的時候看球，球打出去以後，就把眼睛移到對手身上。他往哪跑、拍子怎麼拿，答案都在那裡。\n\n老實說，你第一次有看到恐龍嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "場上有兩顆球，只數黃色那顆🟡\n\n十五秒，過網幾次？你先選好，再看答案。\nA 15　B 16　C 17　D 18\n\n答對的先別高興。\n那你有看到恐龍嗎？\n\n倒回去看，牠從場中間走過去，還停下來跳了一段。\n還有，球場本來是綠的。\n\n這不是你眼睛不好。一九九九年有一個很有名的實驗，專心數傳球的人，大約一半沒看到走過去的大猩猩。\n\n打球也一樣：球來的時候看球，球打出去以後，就把眼睛移到對手身上。他往哪跑、拍子怎麼拿，答案都在那裡。\n\n老實說，你第一次有看到恐龍嗎？\n\nYou counted the yellow ball. Did you see the dinosaur? 🦖 Watch the ball when it comes, then watch your opponent once you've hit it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "只數黃色那顆，過網幾次？🟡\n\n數完再回答我第二題：你有看到恐龍嗎？\n\n專心數球的人，大約一半沒看到。\n打球也是：球打出去以後，眼睛就要換去看對手。\n\n老實說，你有看到嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -308,5 +322,10 @@
    "球場從綠色慢慢變成藍色",
    "從第 0.5 秒到第 14.7 秒，每一格都差一點點"
   ]
- ]
+ ],
+ "zh": "38f11d0893f4d10fd9875faf18626023e4c58c68",
+ "en": {
+  "title": "Count the yellow ball over the net",
+  "ig": "You counted the yellow ball. Did you see the dinosaur? 🦖 Watch the ball when it comes, then watch your opponent once you've hit it."
+ }
 }
