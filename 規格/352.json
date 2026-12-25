@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four marks on clay. Which isn't a ball?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "有人，打了一球就跑。",
-   "y": null
+   "y": null,
+   "en": "Somebody hit a ball and ran."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 2.75,
    "words": 9,
    "text": "哪一顆從最高掉下來？",
-   "y": null
+   "y": null,
+   "en": "Which one fell from the highest?"
   },
   {
    "t": [
@@ -109,7 +112,8 @@
    "need": 2.25,
    "words": 7,
    "text": "哪一顆打得最平？",
-   "y": null
+   "y": null,
+   "en": "Which one was hit the flattest?"
   },
   {
    "t": [
@@ -131,7 +135,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這顆球，從哪邊來？",
-   "y": null
+   "y": null,
+   "en": "Which side did this ball come from?"
   },
   {
    "t": [
@@ -142,7 +147,8 @@
    "need": 2.75,
    "words": 9,
    "text": "毛毛那頭，是來的方向。",
-   "y": null
+   "y": null,
+   "en": "The fuzzy end is where it came from."
   },
   {
    "t": [
@@ -164,7 +170,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪一顆，從反方向來？",
-   "y": null
+   "y": null,
+   "en": "Which one came from the other side?"
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "哪一個，不是球？",
-   "y": null
+   "y": null,
+   "en": "Which one isn't a ball?"
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是鞋印。",
-   "y": null
+   "y": null,
+   "en": "It's a shoe print."
   },
   {
    "t": [
@@ -208,7 +217,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……她自己的。",
-   "y": null
+   "y": null,
+   "en": "...Her own."
   },
   {
    "t": [
@@ -219,7 +229,8 @@
    "need": 2.75,
    "words": 9,
    "text": "印子越長，球來得越平。",
-   "y": null
+   "y": null,
+   "en": "The longer the mark, the flatter the ball."
   },
   {
    "t": [
@@ -230,7 +241,8 @@
    "need": 2.75,
    "words": 9,
    "text": "圓的，是從高處掉下來。",
-   "y": null
+   "y": null,
+   "en": "Round means it fell from up high."
   },
   {
    "t": [
@@ -241,7 +253,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球走了，印子還在。",
-   "y": null
+   "y": null,
+   "en": "The ball is gone. The mark stays."
   }
  ],
  "labels": [
@@ -302,7 +315,7 @@
    56.46
   ]
  ],
- "ig": "紅土上四個印子，有一個不是球🔍\n\n先選好，再往下看。\n\n球印其實會說話：\n印子越長，球來得越平\n圓圓的，是從高處掉下來的\n毛毛的那一頭，是球來的方向\n\n下次在紅土打球，換邊的時候低頭看一眼。\n一整排長長的印子，表示他打得又平又快，下一球早點準備。\n\n你是第幾關看錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "紅土上四個印子，有一個不是球🔍\n\n先選好，再往下看。\n\n球印其實會說話：\n印子越長，球來得越平\n圓圓的，是從高處掉下來的\n毛毛的那一頭，是球來的方向\n\n下次在紅土打球，換邊的時候低頭看一眼。\n一整排長長的印子，表示他打得又平又快，下一球早點準備。\n\n你是第幾關看錯的？\n\nSomebody hit a ball and ran. All that's left is marks on the clay. 🕵️ Long ones came in flat, round ones fell from up high, and one of them isn't a ball at all. How many did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🔍\n\n紅土上四個印子，有一個不是球。\n\n印子越長，球來得越平。\n圓的，是從高處掉下來。\n\n換邊的時候看一眼，就知道對面都怎麼打。\n\n你選幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -321,5 +334,10 @@
    "腳印是偵探自己的",
    "劇情"
   ]
- ]
+ ],
+ "zh": "24c22557bc617fcedb2ef5d0749464c66c4001fe",
+ "en": {
+  "title": "Four marks on clay. Which isn't a ball?",
+  "ig": "Somebody hit a ball and ran. All that's left is marks on the clay. 🕵️ Long ones came in flat, round ones fell from up high, and one of them isn't a ball at all. How many did you get?"
+ }
 }

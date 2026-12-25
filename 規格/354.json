@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How far is this ball from the line?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "這顆球離線，幾公分？",
-   "y": null
+   "y": null,
+   "en": "How many cm from the line?"
   },
   {
    "t": [
@@ -150,7 +152,8 @@
    "y": [
     557,
     635
-   ]
+   ],
+   "en": "Waist: 21 cm."
   },
   {
    "t": [
@@ -161,7 +164,8 @@
    "need": 1.8,
    "words": 3,
    "text": "褲長，零。",
-   "y": null
+   "y": null,
+   "en": "Leg length: zero."
   },
   {
    "t": [
@@ -172,7 +176,8 @@
    "need": 3.0,
    "words": 10,
    "text": "一顆快七公分，三顆二十。",
-   "y": null
+   "y": null,
+   "en": "One ball is almost 7 cm. Three are 20."
   },
   {
    "t": [
@@ -186,7 +191,8 @@
    "y": [
     1196,
     1270
-   ]
+   ],
+   "en": "A line is 5 cm wide at most."
   },
   {
    "t": [
@@ -197,7 +203,8 @@
    "need": 3.25,
    "words": 11,
    "text": "今天練：撿球先猜，再拿球量。",
-   "y": null
+   "y": null,
+   "en": "Today: guess first, then measure with a ball."
   }
  ],
  "labels": [
@@ -379,7 +386,7 @@
    51.5
   ]
  ],
- "ig": "這顆球離線幾公分？五關，先猜再看答案。\n\n看不準不是你眼睛不好，是球場上沒有尺。\n\n其實有，就是球自己。一顆快七公分，三顆排起來二十公分。邊線最寬五公分，底線可以到十公分。\n\n今天撿球的時候玩一下：先猜它離線幾公分，再拿球一顆一顆量。練幾次，喊界外就不會心虛了。\n\n你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這顆球離線幾公分？五關，先猜再看答案。\n\n看不準不是你眼睛不好，是球場上沒有尺。\n\n其實有，就是球自己。一顆快七公分，三顆排起來二十公分。邊線最寬五公分，底線可以到十公分。\n\n今天撿球的時候玩一下：先猜它離線幾公分，再拿球一顆一顆量。練幾次，喊界外就不會心虛了。\n\n你猜對幾關？\n\nHow far is it from the line? You already have a ruler: one ball is almost 7 cm, three in a row are 20. 📏 Next time you pick one up, guess first, then measure. How many were you within 3 cm?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "五顆球，猜離線幾公分。\n\n前兩關大家都會，第三關換一個角度看，馬上就亂了。\n\n最後一關只有一公分，你敢喊界外嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -398,5 +405,10 @@
    "腰圍 21 公分",
    "圓周＝3.1416 × 6.7＝21.0 公分"
   ]
- ]
+ ],
+ "zh": "24c22557bc617fcedb2ef5d0749464c66c4001fe",
+ "en": {
+  "title": "How far is this ball from the line?",
+  "ig": "How far is it from the line? You already have a ruler: one ball is almost 7 cm, three in a row are 20. 📏 Next time you pick one up, guess first, then measure. How many were you within 3 cm?"
+ }
 }
