@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Did this serve touch the net?"
   },
   {
    "t": [
@@ -97,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球，有沒有擦到網？",
-   "y": null
+   "y": null,
+   "en": "Did the serve touch the net?"
   },
   {
    "t": [
@@ -119,7 +121,8 @@
    "need": 1.8,
    "words": 4,
    "text": "有！八公分。",
-   "y": null
+   "y": null,
+   "en": "Yes! By 8 cm."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "need": 1.8,
    "words": 4,
    "text": "有！兩公分。",
-   "y": null
+   "y": null,
+   "en": "Yes! By 2 cm."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，用聽的。",
-   "y": null
+   "y": null,
+   "en": "Level 3: just listen."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 1.8,
    "words": 5,
    "text": "沒有。很安靜。",
-   "y": null
+   "y": null,
+   "en": "No. Very quiet."
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第四關，只看影子。",
-   "y": null
+   "y": null,
+   "en": "Level 4: only the shadow."
   },
   {
    "t": [
@@ -185,7 +192,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有！影子抖了。",
-   "y": null
+   "y": null,
+   "en": "Yes! The shadow shook."
   },
   {
    "t": [
@@ -207,7 +215,8 @@
    "need": 1.8,
    "words": 5,
    "text": "沒有。是蚊子。",
-   "y": null
+   "y": null,
+   "en": "No. That was a mosquito."
   },
   {
    "t": [
@@ -218,7 +227,8 @@
    "need": 1.8,
    "words": 5,
    "text": "牠也在偷聽。",
-   "y": null
+   "y": null,
+   "en": "It was listening, too."
   },
   {
    "t": [
@@ -229,7 +239,8 @@
    "need": 2.0,
    "words": 6,
    "text": "擦網又進，重發。",
-   "y": null
+   "y": null,
+   "en": "Net, then in? Serve again."
   },
   {
    "t": [
@@ -240,7 +251,8 @@
    "need": 2.0,
    "words": 6,
    "text": "別看球，看網子。",
-   "y": null
+   "y": null,
+   "en": "Don't watch the ball. Watch the net."
   }
  ],
  "labels": [
@@ -393,7 +405,7 @@
    52.54
   ]
  ],
- "ig": "這顆發球，有沒有擦到網？🎧\n\n五顆發球，有，還是沒有？先選好，再看答案。\n\n第一關看得到，第二關只抖兩公分，\n第三關只能用聽的，第四關只剩影子。\n第五關，連我都被騙。\n\n大家會猜錯，是因為眼睛一直跟著球跑。\n球不會告訴你答案，網子上面那條白帶才會。\n\n下次站在旁邊幫忙看發球：\n眼睛先放在白帶上，等球過去。\n白帶有抖、球又落在發球區裡，就喊重發，那一發不算失誤。\n\n你答對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這顆發球，有沒有擦到網？🎧\n\n五顆發球，有，還是沒有？先選好，再看答案。\n\n第一關看得到，第二關只抖兩公分，\n第三關只能用聽的，第四關只剩影子。\n第五關，連我都被騙。\n\n大家會猜錯，是因為眼睛一直跟著球跑。\n球不會告訴你答案，網子上面那條白帶才會。\n\n下次站在旁邊幫忙看發球：\n眼睛先放在白帶上，等球過去。\n白帶有抖、球又落在發球區裡，就喊重發，那一發不算失誤。\n\n你答對幾題？\n\nDid it touch the net or not? Watch the tape, not the ball: 8 cm, 2 cm, then only the sound, then only the shadow. 👂 If a serve touches the net and still lands in, you serve again. Did you catch the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🎧 這顆發球，有沒有擦到網？\n\n五關：看得到 → 抖兩公分 → 用聽的 → 只看影子 → 最後一關有內鬼。\n\n小技巧：別看球，看網子上面那條白帶。\n有擦到又落在發球區，就重發。\n\n你答對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -412,5 +424,10 @@
    "放慢 8 倍",
    "用算的：球過網時每秒 27.5 公尺（約時速 99 公里），過網到落地 0.14～0.17 秒，不放慢看不到"
   ]
- ]
+ ],
+ "zh": "a6038181f811822795046b781bdb92ace825db6d",
+ "en": {
+  "title": "Did this serve touch the net?",
+  "ig": "Did it touch the net or not? Watch the tape, not the ball: 8 cm, 2 cm, then only the sound, then only the shadow. 👂 If a serve touches the net and still lands in, you serve again. Did you catch the last one?"
+ }
 }
