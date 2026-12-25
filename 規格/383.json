@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "該打平還是該轉_看高度不看心情",
- "file": "影片/383_該打平還是該轉_看高度不看心情.mp4",
- "cover": "首圖/383_該打平還是該轉_看高度不看心情.jpg",
- "music": "音軌/383_該打平還是該轉_看高度不看心情_音樂.m4a",
- "sfx": "音軌/383_該打平還是該轉_看高度不看心情_音效.m4a",
- "key": "還是該轉",
+ "name": "球比網子還低_你一打就掛網",
+ "file": "影片/383_球比網子還低_你一打就掛網.mp4",
+ "cover": "首圖/383_球比網子還低_你一打就掛網.jpg",
+ "music": "音軌/383_球比網子還低_你一打就掛網_音樂.m4a",
+ "sfx": "音軌/383_球比網子還低_你一打就掛網_音效.m4a",
+ "key": "一打就掛網",
  "size": [
   1080,
   1920
@@ -58,11 +58,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "這顆該打平／還是該轉？",
+   "text": "球比網子還低／你一打就掛網？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball below the net? Don't hit it flat."
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1401,
     1502
-   ]
+   ],
+   "en": "Two weapons. Which one do you pick?"
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Go by the height, not your mood."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "This one's below the net."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Hit it flat and the net keeps it."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Low ball: use spin."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Brush up. It clears the net, then drops."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Above the net, and you're inside the court?"
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Hit it flat."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1411,
     1497
-   ]
+   ],
+   "en": "Try this today: call high or low first."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Low, spin. High, flat."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Call it, then swing."
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Weapon changed."
   }
  ],
  "labels": [
@@ -350,7 +363,7 @@
    45.96
   ]
  ],
- "ig": "這顆該打平，還是該轉？看高度，不看心情。\n\n想像網子的高度往你這邊延伸過來，像一片玻璃，大概在 91 公分，差不多是腰的高度。\n\n球比它低：用轉的。拍子從下往上刷，球先飛高、過了網才往下掉。\n球比它高，而且你人站在場內：可以打平一點，球會飛得比較快。\n球很低還硬打平，網子會幫你收下。\n\n今天就練這個：球彈起來的時候先喊「高」或「低」，喊完再揮。\n\n最讓你手癢、最不該打平的是哪一種球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
+ "ig": "這顆該打平，還是該轉？看高度，不看心情。\n\n想像網子的高度往你這邊延伸過來，像一片玻璃，大概在 91 公分，差不多是腰的高度。\n\n球比它低：用轉的。拍子從下往上刷，球先飛高、過了網才往下掉。\n球比它高，而且你人站在場內：可以打平一點，球會飛得比較快。\n球很低還硬打平，網子會幫你收下。\n\n今天就練這個：球彈起來的時候先喊「高」或「低」，喊完再揮。\n\n最讓你手癢、最不該打平的是哪一種球？\n\nFlat or spin? Go by the height, not your mood ⚔️ Below the net: brush up so it clears and then drops. Above the net and you're inside the court: flatten it out. Call \"high\" or \"low\" before every swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #正拍 #網球教學",
  "threads": "這顆該打平，還是該轉？\n\n看高度，不看心情。\n\n比網子低就轉，比網子高、人又在場內，才打平。\n\n我以前都看心情，網子收了我好多顆。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -369,5 +382,10 @@
    "「比網子低就轉」是簡單的判斷法，不是絕對",
    "說明：高手低球也會打平一點，片子教的是一般人用的原則"
   ]
- ]
+ ],
+ "zh": "5218b7a8019547bbb8c24e4003427937735f62d7",
+ "en": {
+  "title": "Ball below the net? Don't hit it flat.",
+  "ig": "Flat or spin? Go by the height, not your mood ⚔️ Below the net: brush up so it clears and then drops. Above the net and you're inside the court: flatten it out. Call \"high\" or \"low\" before every swing."
+ }
 }

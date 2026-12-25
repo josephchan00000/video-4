@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Serving: feet together or apart?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     807,
     893
-   ]
+   ],
+   "en": "\"Feet together! Jump higher!\""
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1397,
     1483
-   ]
+   ],
+   "en": "\"Over here! Feet apart! Stay steady!\""
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1405,
     1475
-   ]
+   ],
+   "en": "Back foot joins the front, then both push up."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1400,
     1479
-   ]
+   ],
+   "en": "You push off with 2.1 times your weight."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1401,
     1475
-   ]
+   ],
+   "en": "Feet stay put: steadier, easier to learn."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     938,
     1252
-   ]
+   ],
+   "en": "Ball speed? Same at both places."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     220,
     1487
-   ]
+   ],
+   "en": "Wobbly? Order feet apart first."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     286,
     1484
-   ]
+   ],
+   "en": "Want more height? Add feet together."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     953,
     1013
-   ]
+   ],
+   "en": "Today: ten each. Only clean landings count."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1392,
     1487
-   ]
+   ],
+   "en": "\"So, which one will it be?\""
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1268,
     1491
-   ]
+   ],
+   "en": "\"I'll have both.\""
   }
  ],
  "labels": [
@@ -281,7 +293,7 @@
    50.71
   ]
  ],
- "ig": "發球有兩種站法，職業選手兩種都有人用。\n\n① 併腳：後腳跟上來，兩腳一起往上蹬。研究量到，蹬地的力氣最大到體重的 2.1 倍，碰球點也比較高\n② 分腳：兩腳不動，蹬地大約體重的 1.5 倍，少一個動作，比較穩，也比較好學\n\n球速呢？研究比過，兩種沒有差別。\n\n所以不用跟風：常常站不穩，先用分腳。發得穩了、想跳高一點，再試併腳。\n\n今天就練：兩種各發十球，落地站得住才算一球。哪一種算得比較多，就先用哪一種。\n\n你是併腳派，還是分腳派？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #併腳發球",
+ "ig": "發球有兩種站法，職業選手兩種都有人用。\n\n① 併腳：後腳跟上來，兩腳一起往上蹬。研究量到，蹬地的力氣最大到體重的 2.1 倍，碰球點也比較高\n② 分腳：兩腳不動，蹬地大約體重的 1.5 倍，少一個動作，比較穩，也比較好學\n\n球速呢？研究比過，兩種沒有差別。\n\n所以不用跟風：常常站不穩，先用分腳。發得穩了、想跳高一點，再試併腳。\n\n今天就練：兩種各發十球，落地站得住才算一球。哪一種算得比較多，就先用哪一種。\n\n你是併腳派，還是分腳派？\n\nTwo ways to serve, and pros use both 🍗 Feet together: more push, higher contact. Feet apart: steadier and easier to learn. Ball speed? Studies found no difference. If you wobble, start with feet apart.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球 #併腳發球",
  "threads": "發球併腳還是分腳？\n\n併腳蹬地比較大力（體重的 2.1 倍，分腳 1.5 倍），分腳比較穩、比較好學，球速沒有差別。兩種各發十球，落地站得住才算，算得多的那種先用。\n\n你點哪一家？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -304,5 +316,10 @@
    "各發十球、落地站好才算",
    "練習用的次數，不是論文數字"
   ]
- ]
+ ],
+ "zh": "5218b7a8019547bbb8c24e4003427937735f62d7",
+ "en": {
+  "title": "Serving: feet together or apart?",
+  "ig": "Two ways to serve, and pros use both 🍗 Feet together: more push, higher contact. Feet apart: steadier and easier to learn. Ball speed? Studies found no difference. If you wobble, start with feet apart."
+ }
 }
