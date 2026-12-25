@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This shot wins nothing. So why hit it?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     296,
     406
-   ]
+   ],
+   "en": "This first move doesn't score."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     291,
     412
-   ]
+   ],
+   "en": "It's all about the next one."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     312,
     712
-   ]
+   ],
+   "en": "Slice it low, deep to his backhand."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     301,
     401
-   ]
+   ],
+   "en": "It stays low, so he has to hit up."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     305,
     398
-   ]
+   ],
+   "en": "If your slice floats, don't go in."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     304,
     1253
-   ]
+   ],
+   "en": "It flies slowly. That's two extra steps."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     309,
     1521
-   ]
+   ],
+   "en": "The second move is the one that scores."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     312,
     392
-   ]
+   ],
+   "en": "Today: slice, two steps, stop."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     234,
     468
-   ]
+   ],
+   "en": "Check…"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     234,
     468
-   ]
+   ],
+   "en": "Wrong game. Surround."
   }
  ],
  "labels": [
@@ -370,7 +381,7 @@
    43.5
   ]
  ],
- "ig": "圍棋老師說：先下這一手，不得分，是為了下一手⚫⚪\n\n第一手：切一顆低的，到他反拍角落。\n彈得比網子低，他只能往上打。\n\n第二手：球還在飛，跟上去兩步，站到網前。\n他往上打過來，這一手才得分。\n\n注意：切高了浮在那裡，就別上。\n職業男子用反拍切球上網，大約一半的分數才拿得到，所以要切得夠低、夠深才跟。\n\n今天就練：切完，跟兩步，停。\n\n你切完球，都是往前，還是站著看？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #切球",
+ "ig": "圍棋老師說：先下這一手，不得分，是為了下一手⚫⚪\n\n第一手：切一顆低的，到他反拍角落。\n彈得比網子低，他只能往上打。\n\n第二手：球還在飛，跟上去兩步，站到網前。\n他往上打過來，這一手才得分。\n\n注意：切高了浮在那裡，就別上。\n職業男子用反拍切球上網，大約一半的分數才拿得到，所以要切得夠低、夠深才跟。\n\n今天就練：切完，跟兩步，停。\n\n你切完球，都是往前，還是站著看？\n\nIn Go, the first move doesn't win anything. It sets up the next one ⚫⚪ Slice it low to his backhand, take two steps in, and stop. He has to hit up, and that's your point. If it floats, stay back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #切球",
  "threads": "有一種球不得分，是為了下一球。\n\n切一顆低的到他反拍角落，他只能往上打；球飛得慢，你剛好多走兩步到網前。切高了就別上。\n\n你切完是往前，還是站著看？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -393,5 +404,10 @@
    "ATP 用反拍切球上網，得分率 50.4%；上旋反拍 67.9%",
    "Tennis Abstract「Where Should You Hit An Approach Shot?」（2026-10-15），所以片裡提醒切高了就別上"
   ]
- ]
+ ],
+ "zh": "0dc517fc6683b4831b1d34558c758ac0a587c820",
+ "en": {
+  "title": "This shot wins nothing. So why hit it?",
+  "ig": "In Go, the first move doesn't win anything. It sets up the next one ⚫⚪ Slice it low to his backhand, take two steps in, and stop. He has to hit up, and that's your point. If it floats, stay back."
+ }
 }

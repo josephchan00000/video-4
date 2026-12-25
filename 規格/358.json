@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three hits. Which one is dead center?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪一下，打在正中間？",
-   "y": null
+   "y": null,
+   "en": "Which one hit the center?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打中間，短短一聲。",
-   "y": null
+   "y": null,
+   "en": "Dead center: one short, clean sound."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打到框，喀的一聲。",
-   "y": null
+   "y": null,
+   "en": "Off the frame: a clack."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "練十顆，都用聽的。",
-   "y": null
+   "y": null,
+   "en": "Hit ten balls just by listening."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "好球，是聽得出來的。",
-   "y": null
+   "y": null,
+   "en": "You can hear a good shot."
   }
  ],
  "labels": [
@@ -210,7 +216,7 @@
    57.5
   ]
  ],
- "ig": "這題要用耳朵玩，先打開聲音👂\n\n三下擊球聲，只有一下打在正中間。\n你選第幾下？先選好，再看答案。\n\n一共五關：打到框、差五公分、三公分、兩公分，最後一關只差一公分。\n\n打在正中間，是短短、乾淨的一聲。\n越偏，拍框抖得越久，聲音就越悶。\n\n下次練球，打完先別看球，先聽。\n聽得出來，就知道自己有沒有打準。\n\n你是第幾關聽不出來的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這題要用耳朵玩，先打開聲音👂\n\n三下擊球聲，只有一下打在正中間。\n你選第幾下？先選好，再看答案。\n\n一共五關：打到框、差五公分、三公分、兩公分，最後一關只差一公分。\n\n打在正中間，是短短、乾淨的一聲。\n越偏，拍框抖得越久，聲音就越悶。\n\n下次練球，打完先別看球，先聽。\n聽得出來，就知道自己有沒有打準。\n\n你是第幾關聽不出來的？\n\nSound on 👂 Three hits, and only one is dead center. A clean hit is one short sound. The farther off, the longer the frame shakes, and the duller it gets. Next practice, listen before you look.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這題眼睛沒有用，先打開聲音。\n\n三下擊球聲，哪一下打在正中間？\n最後一關，只差一公分。\n\n好球，是聽得出來的。\n\n你是第幾關聽不出來的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -229,5 +235,10 @@
    "五關的答案",
    "第一下、第三下、第一下、第二下、第一下"
   ]
- ]
+ ],
+ "zh": "33530ad8fa76b2628b5235c534a7635c7f2fb9f6",
+ "en": {
+  "title": "Three hits. Which one is dead center?",
+  "ig": "Sound on 👂 Three hits, and only one is dead center. A clean hit is one short sound. The farther off, the longer the frame shakes, and the duller it gets. Next practice, listen before you look."
+ }
 }
