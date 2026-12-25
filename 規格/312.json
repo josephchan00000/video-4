@@ -65,7 +65,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No power? Your weight hasn't moved."
   },
   {
    "t": [
@@ -79,7 +80,8 @@
    "y": [
     1397,
     1489
-   ]
+   ],
+   "en": "Weight Movers here. The sofa is your weight."
   },
   {
    "t": [
@@ -93,7 +95,8 @@
    "y": [
     265,
     1489
-   ]
+   ],
+   "en": "Racket back: weight on the back foot."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "y": [
     1392,
     1494
-   ]
+   ],
+   "en": "Forgot to move it and swung anyway?"
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "y": [
     1388,
     1513
-   ]
+   ],
+   "en": "Floaty and short."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "y": [
     265,
     1513
-   ]
+   ],
+   "en": "Move it to the front foot first."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     1388,
     1523
-   ]
+   ],
+   "en": "Heave-ho!"
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     1388,
     1498
-   ]
+   ],
+   "en": "That forward push"
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     1401,
     1485
-   ]
+   ],
+   "en": "explains a quarter of the speed difference."
   },
   {
    "t": [
@@ -191,7 +200,8 @@
    "y": [
     265,
     1516
-   ]
+   ],
+   "en": "After the hit, lift your back foot."
   },
   {
    "t": [
@@ -205,7 +215,8 @@
    "y": [
     1401,
     1485
-   ]
+   ],
+   "en": "Stand for two seconds, and the job's done."
   },
   {
    "t": [
@@ -219,7 +230,8 @@
    "y": [
     1392,
     1519
-   ]
+   ],
+   "en": "Your sofa's here. Please sign."
   }
  ],
  "labels": [
@@ -310,7 +322,7 @@
    47.62
   ]
  ],
- "ig": "體重搬家公司，您好🛋️\n\n拉拍的時候，體重先放後腳。\n忘了搬就打出去？球又飄，又短。\n\n揮拍之前，嘿咻，先搬到前腳。\n\n今天就練：\n打完，後腳離地，前腳站兩秒。\n不會倒，才算搬完。\n\n沙發到了，請簽收。\n\n你的沙發，現在在哪一隻腳？\n\n（研究量了九位選手的正拍：腳往前後推的力氣，可以解釋 26% 的球速差別，是所有方向裡最多的）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
+ "ig": "體重搬家公司，您好🛋️\n\n拉拍的時候，體重先放後腳。\n忘了搬就打出去？球又飄，又短。\n\n揮拍之前，嘿咻，先搬到前腳。\n\n今天就練：\n打完，後腳離地，前腳站兩秒。\n不會倒，才算搬完。\n\n沙發到了，請簽收。\n\n你的沙發，現在在哪一隻腳？\n\n（研究量了九位選手的正拍：腳往前後推的力氣，可以解釋 26% 的球速差別，是所有方向裡最多的）\n\nWeight Movers, hello 🛋️ Racket back, weight on the back foot. Swing without moving it, and the ball is floaty and short. Move it to the front foot first. After the hit, lift the back foot and stand for two seconds. Which foot is your sofa on right now?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #正拍",
  "threads": "球又飄又短，通常是體重還在後腳。\n\n把體重想成一張沙發：拉拍放後腳，揮拍之前搬到前腳。\n打完後腳離地，站兩秒不倒，才算搬完。\n\n你的沙發，現在在哪一隻腳？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -325,5 +337,10 @@
    "打完抬起後腳，檢查體重有沒有過去",
    "Sportplan〈Weight Transfer〉練習：打完把後腳抬起來，感覺重心轉移；拉拍時把力存在後腳，擊球前移到前腳"
   ]
- ]
+ ],
+ "zh": "88cc8a22f315877bb2b2d01fbc0e73461a2c89c9",
+ "en": {
+  "title": "No power? Your weight hasn't moved.",
+  "ig": "Weight Movers, hello 🛋️ Racket back, weight on the back foot. Swing without moving it, and the ball is floaty and short. Move it to the front foot first. After the hit, lift the back foot and stand for two seconds. Which foot is your sofa on right now?"
+ }
 }
